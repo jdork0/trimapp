@@ -1,0 +1,8 @@
+xcuserdata/
+DerivedData/
+.DS_Store
+__pycache__/
+# Raw Health Canada CNF CSVs. The built Trim/Resources/cnf.sqlite is committed.
+tools/cnf-csv/
+# Backups made during the design review
+*.bak

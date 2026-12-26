@@ -1,0 +1,36 @@
+{
+ "code": "0000000000017",
+ "errors": [],
+ "product": {
+  "brands": "Brand A, Brand B",
+  "code": "0000000000017",
+  "nutriments": {
+   "carbohydrates_100g": 8.4,
+   "carbohydrates_serving": 21,
+   "energy-kcal_100g": 48,
+   "energy-kcal_serving": 120,
+   "energy-kj_100g": 201,
+   "energy-kj_modifier": "~",
+   "fat_100g": 1.0,
+   "fat_serving": 2.5,
+   "proteins_100g": 1.2,
+   "proteins_serving": 3
+  },
+  "nutrition_data": "on",
+  "nutrition_data_prepared_per": "100g",
+  "product_name": "Test oat drink",
+  "product_quantity": 1890,
+  "product_quantity_unit": "ml",
+  "quantity": "1.89 L",
+  "serving_quantity": 250,
+  "serving_quantity_unit": "ml",
+  "serving_size": "1 cup (250 mL)"
+ },
+ "result": {
+  "id": "product_found",
+  "lc_name": "Product found",
+  "name": "Product found"
+ },
+ "status": "success",
+ "warnings": []
+}

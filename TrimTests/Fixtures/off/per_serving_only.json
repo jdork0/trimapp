@@ -1,0 +1,52 @@
+{
+ "code": "0061077771217",
+ "errors": [],
+ "product": {
+  "brands": "POM",
+  "code": "0061077771217",
+  "nutriments": {
+   "added-sugars_serving": 0,
+   "calcium_serving": 0.075,
+   "carbohydrates_serving": 35,
+   "cholesterol_serving": 0,
+   "choline_serving": 0,
+   "energy-kcal_serving": 211,
+   "energy-kj_serving": 847,
+   "energy_serving": 847,
+   "fat_serving": 2.5,
+   "fiber_serving": 3,
+   "iron_serving": 0.00237,
+   "magnesium_serving": 0.05,
+   "manganese_serving": 0.00115,
+   "nova-group_serving": 4,
+   "pantothenic-acid_serving": 0.0005,
+   "phosphorus_serving": 0.125,
+   "potassium_serving": 0.175,
+   "proteins_serving": 8,
+   "salt_serving": 1.08,
+   "saturated-fat_serving": 0.4,
+   "sodium_serving": 0.32,
+   "starch_serving": 0,
+   "sugars_serving": 3,
+   "trans-fat_serving": 0,
+   "vitamin-b1_serving": 0.000175,
+   "vitamin-b2_serving": 7.5e-05,
+   "vitamin-b6_serving": 0.0001,
+   "zinc_serving": 0.00125
+  },
+  "nutrition_data": "on",
+  "nutrition_data_prepared_per": "100g",
+  "product_name": "Superclub sandwich",
+  "quantity": "675",
+  "serving_quantity": 79,
+  "serving_quantity_unit": "g",
+  "serving_size": "2 slices (79 g)"
+ },
+ "result": {
+  "id": "product_found",
+  "lc_name": "Product found",
+  "name": "Product found"
+ },
+ "status": "success",
+ "warnings": []
+}

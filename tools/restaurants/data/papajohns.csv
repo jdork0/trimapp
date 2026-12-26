@@ -1,0 +1,155 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Pizzas,"Cheese Pizza, Pizza for One Original Crust (1 slice of 4)",,200,7,3.5,0,20,500,25,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Small Original Crust (1 slice of 6)",,180,6,2.5,0,15,440,25,1,3,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Medium Original Crust (1 slice of 8)",,210,7,3.5,0,20,520,27,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Large Original Crust (1 slice of 8)",,290,10,4.5,0,25,710,38,2,5,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Extra Large Original Crust (1 slice of 10)",,300,10,4.5,0,25,730,40,2,5,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Epic Stuffed Crust (1 slice of 8)",,360,14,8,0,35,900,40,2,4,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Thin Crust (1 slice of 8)",,210,11,4.5,0,25,490,20,1,2,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Cheese Pizza, Gluten Free (1 slice of 8)",,290,11,4.5,0,25,680,36,2,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Pizza for One Original Crust (1 slice of 4)",,220,10,4,0,25,580,25,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Small Original Crust (1 slice of 6)",,210,8,3.5,0,20,530,25,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Medium Original Crust (1 slice of 8)",,230,9,4,0,20,570,26,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Large Original Crust (1 slice of 8)",,320,13,6,0,30,810,38,2,5,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Extra Large Original Crust (1 slice of 10)",,330,13,6,0,30,840,40,2,5,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Epic Stuffed Crust (1 slice of 8)",,390,17,8,0,45,980,40,2,4,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Thin Crust (1 slice of 8)",,250,14,5,0,30,590,20,1,2,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni Pizza, Gluten Free (1 slice of 8)",,340,16,6,0,35,820,36,2,3,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Pizza for One Original Crust (1 slice of 4)",,230,10,4.5,0,20,580,25,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Small Original Crust (1 slice of 6)",,220,10,4,0,20,540,25,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Medium Original Crust (1 slice of 8)",,240,11,4.5,0,20,580,27,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Large Original Crust (1 slice of 8)",,330,14,6,0,30,810,38,2,5,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Extra Large Original Crust (1 slice of 10)",,340,15,6,0,30,840,40,2,5,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Epic Stuffed Crust (1 slice of 8)",,400,19,9,0,45,1000,40,2,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Thin Crust (1 slice of 8)",,260,16,6,0,30,590,20,1,2,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Sausage Pizza, Gluten Free (1 slice of 8)",,340,16,6,0,30,780,36,2,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Pizza for One Original Crust (1 slice of 4)",,240,8,3.5,0,30,740,30,1,8,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Small Original Crust (1 slice of 6)",,230,7,3.5,0,25,660,30,1,7,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Medium Original Crust (1 slice of 8)",,240,8,3.5,0,25,730,32,1,8,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Large Original Crust (1 slice of 8)",,340,11,5,0,40,1020,45,2,11,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Extra Large Original Crust (1 slice of 10)",,360,11,5,0,40,1070,48,2,11,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Epic Stuffed Crust (1 slice of 8)",,400,15,8,0,50,1090,45,2,10,20,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Thin Crust (1 slice of 8)",,270,12,5,0,40,800,27,1,8,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"BBQ Chicken Bacon Pizza, Gluten Free (1 slice of 8)",,340,12,4.5,0,30,950,42,2,9,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Pizza for One Original Crust (1 slice of 4)",,210,4,3,0,25,520,26,0,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Small Original Crust (1 slice of 6)",,200,4,3,0,20,510,26,0,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Medium Original Crust (1 slice of 8)",,280,4,4,0,30,700,36,0,4,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Large Original Crust (1 slice of 8)",,300,4,4,0,30,750,38,0,6,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Extra Large Original Crust (1 slice of 10)",,310,5,4,0,30,780,41,1,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Epic Stuffed Crust (1 slice of 8)",,370,10,7,0,45,930,39,0,5,23,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Thin Crust (1 slice of 8)",,220,6,4,0,30,540,20,1,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Butter Chicken Pizza, Gluten Free (1 slice of 8)",,130,3,3,0,15,280,14,1,2,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Epic Pepperoni Stuffed Crust Pizza - Cheese Only, Large (1 slice of 8)",,380,17,9,0,45,1000,39,0,4,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Epic Pepperoni Stuffed Crust Pizza - Pepperoni Only, Large (1 slice of 8)",,410,21,10,0.5,50,1090,39,0,4,17,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Epic Pepperoni Stuffed Crust Pizza - Sausage Only, Large (1 slice of 8)",,430,22,10,0.5,50,1100,39,0,5,17,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Pizza for One Original Crust (1 slice of 4)",,220,9,5,0,25,520,24,1,2,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Small Original Crust (1 slice of 6)",,210,9,4.5,0,25,500,25,1,2,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Medium Original Crust (1 slice of 8)",,230,10,5,0,25,550,26,1,2,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Large Original Crust (1 slice of 8)",,320,13,7,0,35,750,37,1,3,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Extra Large Original Crust (1 slice of 10)",,330,13,7,0,35,760,39,1,4,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Epic Stuffed Crust (1 slice of 8)",,390,18,9,0.5,50,970,39,1,3,18,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Thin Crust (1 slice of 8)",,260,14,7,0,35,530,19,0,1,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Extra Cheesy Alfredo Pizza, Gluten Free (1 slice of 8)",,180,9,5,0,20,350,18,1,2,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Pizza for One Original Crust (1 slice of 4)",,230,9,4,0,30,840,26,1,3,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Small Original Crust (1 slice of 6)",,220,8,3.5,0,25,780,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Medium Original Crust (1 slice of 8)",,230,9,3.5,0,25,820,27,1,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Large Original Crust (1 slice of 8)",,330,12,5,0,40,1190,38,2,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Extra Large Original Crust (1 slice of 10)",,350,13,5,0,40,1250,40,2,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Epic Stuffed Crust (1 slice of 8)",,390,16,8,0,50,1320,40,2,4,20,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Thin Crust (1 slice of 8)",,260,14,5,0,40,980,20,1,2,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fiery Buffalo Chicken Pizza, Gluten Free (1 slice of 8)",,160,8,3.5,0,25,540,16,1,1,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Pizza for One Original Crust (1 slice of 4)",,190,7,3,0,20,470,26,1,4,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Small Original Crust (1 slice of 6)",,190,6,2.5,0,15,440,26,1,3,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Medium Original Crust (1 slice of 8)",,200,7,3,0,20,470,27,1,4,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Large Original Crust (1 slice of 8)",,280,10,4,0,25,690,39,2,5,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Extra Large Original Crust (1 slice of 10)",,300,10,4,0,25,440,41,2,6,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Epic Stuffed Crust (1 slice of 8)",,350,14,7,0,40,890,39,2,4,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Thin Crust (1 slice of 8)",,210,11,4,0,25,,21,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Fresh Spinach & Tomato Alfredo Pizza, Gluten Free (1 slice of 8)",,280,10,4,0,25,,37,2,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Pizza for One Original Crust (1 slice of 4)",,190,6,3,0,15,470,26,1,4,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Small Original Crust (1 slice of 6)",,190,6,2.5,0,15,450,26,1,3,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Medium Original Crust (1 slice of 8)",,200,7,3,0,15,480,27,1,4,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Large Original Crust (1 slice of 8)",,280,9,4,0,20,680,39,2,5,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Extra Large Original Crust (1 slice of 10)",,300,9,4,0,20,710,41,2,6,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Epic Stuffed Crust (1 slice of 8)",,350,14,7,0,35,870,41,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Thin Crust (1 slice of 8)",,210,10,4,0,20,460,21,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garden Fresh Pizza, Gluten Free (1 slice of 8)",,280,10,4,0,20,640,37,2,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Garlic Epic Stuffed Crust Pizza, Large (1 slice of 8)",,370,16,8,0,35,990,39,0,4,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Heart Shaped Pizza, Thin Crust (1 slice)",,170,8,3,3,15,350,19,1,1,6,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Jack O' Lantern Pizza, Thin Crust Pizza (1 serving of 8)",93,240,14,5,0,30,580,20,1,2,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Pizza for One Original Crust (1 slice of 4)",,240,10,4.5,0,25,600,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Small Original Crust (1 slice of 6)",,230,10,4.5,0,25,580,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Medium Original Crust (1 slice of 8)",,240,10,4.5,0,25,600,27,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Large Original Crust (1 slice of 8)",,360,15,7,0,40,880,38,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Extra Large Original Crust (1 slice of 10)",,370,16,7,0,40,920,41,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Epic Stuffed Crust (1 slice of 8)",,430,20,10,0.5,55,1080,41,2,4,19,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Thin Crust (1 slice of 8)",,280,17,4,0,40,660,20,1,2,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Meatball Pepperoni Pizza, Gluten Free (1 slice of 8)",,180,10,4.5,0,25,420,16,1,1,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"New York Style Pizza, Large Original Crust (1 slice of 8)",,310,11,6,0,25,770,40,2,5,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pan Crust Pizza, Large (1 slice of 8)",,350,20,8,0,40,960,27,0,3,17,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Pizza for One Original Crust (1 slice of 4)",,280,15,6,0,35,670,24,1,2,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Small Original Crust (1 slice of 6)",,260,13,6,0,30,620,24,1,2,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Medium Original Crust (1 slice of 8)",,280,14,6,0,30,650,25,1,2,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Large Original Crust (1 slice of 8)",,390,20,9,0,45,920,36,1,3,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Extra Large Original Crust (1 slice of 10)",,410,21,9,0,45,960,38,1,3,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Epic Stuffed Crust (1 slice of 8)",,480,26,12,0,60,1220,40,2,5,20,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pepperoni, Sausage & Six Cheese Pizza, Thin Crust (1 slice of 8)",,320,22,9,0,45,700,18,0,1,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Pizza for One Original Crust (1 slice of 4)",,230,9,4,0,30,840,26,1,3,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Small Original Crust (1 slice of 6)",,220,8,3.5,0,25,780,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Medium Original Crust (1 slice of 8)",,230,9,3.5,0,25,820,27,1,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Large Original Crust (1 slice of 8)",,330,12,5,0,40,1190,38,2,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Extra Large Original Crust (1 slice of 10)",,350,13,5,0,40,1250,40,2,5,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Epic Stuffed Crust (1 slice of 8)",,430,21,9,0,45,1050,40,2,4,19,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Thin Crust (1 slice of 8)",,260,14,5,0,40,980,20,1,2,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Philly Cheesesteak Pizza, Gluten Free (1 slice of 8)",,160,8,3.5,0,25,540,16,1,1,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Pizza My Heart (Canada), Thin Crust (1 slice)",,170,8,24.47,3,15,350,19,1,1,6,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Shaq-A-Roni Pizza, Large Original Crust (1 slice of 8)",,390,18,8,0,5,1010,39,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Pizza for One Original Crust (1 slice of 4)",,230,9,4,0,25,630,27,1,5,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Small Original Crust (1 slice of 6)",,230,8,3.5,0,25,610,27,1,4,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Medium Original Crust (1 slice of 8)",,230,9,4,0,25,630,28,1,5,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Large Original Crust (1 slice of 8)",,340,13,6,0,35,920,40,2,7,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Extra Large Original Crust (1 slice of 10)",,360,13,6,0,35,970,42,2,4,16,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Epic Stuffed Crust (1 slice of 8)",,400,17,8,0,50,1060,42,2,6,19,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Thin Crust (1 slice of 8)",,260,14,5,0,35,700,22,1,4,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Super Hawaiian Pizza, Gluten Free (1 slice of 8)",,170,8,4,0,25,450,17,1,3,8,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Pizza for One Original Crust (1 slice of 4)",,260,12,5,0,30,720,26,1,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Small Original Crust (1 slice of 6)",,250,12,5,0,30,700,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Medium Original Crust (1 slice of 8)",,260,11,5,0,30,710,27,1,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Large Original Crust (1 slice of 8)",,380,17,7,0,45,1040,38,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Extra Large Original Crust (1 slice of 10)",,410,19,8,0,45,1130,41,2,5,17,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Epic Stuffed Crust (1 slice of 8)",,440,22,10,0,55,1200,40,2,5,20,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Thin Crust (1 slice of 8)",,300,19,7,0,45,820,20,1,2,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Meats Pizza, Gluten Free (1 slice of 8)",,340,15,6,0,35,870,36,2,3,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Pizza for One Original Crust (1 slice of 4)",,230,10,4,0,25,610,26,1,4,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Small Original Crust (1 slice of 6)",,230,9,4,0,20,590,26,1,3,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Medium Original Crust (1 slice of 8)",,230,9,4,0,25,620,27,1,4,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Large Original Crust (1 slice of 8)",,340,14,6,0,35,890,39,2,5,13,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Extra Large Original Crust (1 slice of 10)",,360,15,6,0,35,940,41,2,6,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Epic Stuffed Crust (1 slice of 8)",,410,19,9,0,45,1080,41,2,5,18,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Pan Crust (1 slice of 8)",,290,16,6,0,30,780,25,0,2,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Thin Crust (1 slice of 8)",,270,15,6,0,35,670,21,1,3,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"The Works Pizza, Gluten Free (1 slice of 8)",,320,13,5,0,30,780,37,2,3,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Pizza for One Original Crust (1 slice of 4)",,220,9,4,0,20,550,25,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Small Original Crust (1 slice of 6)",,220,8,4,0,20,530,26,1,3,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Medium Original Crust (1 slice of 8)",,230,9,4.5,0,20,560,27,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Large Original Crust (1 slice of 8)",,320,12,6,0,30,780,38,2,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Extra Large Original Crust (1 slice of 10)",,330,12,6,0,30,810,40,2,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Epic Stuffed Crust (1 slice of 8)",,390,17,9,0,45,980,40,2,4,18,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Thin Crust (1 slice of 8)",,250,13,6,0,30,560,20,1,2,11,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Tuscan Six Cheese Pizza, Gluten Free (1 slice of 8)",,310,13,5,0,25,720,36,2,3,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Pizza for One Original Crust (1 slice of 4)",,250,12,5,0,30,660,26,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Small Original Crust (1 slice of 6)",,240,10,4.5,0,25,600,26,1,3,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Medium Original Crust (1 slice of 8)",,250,11,5,0,25,650,27,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Large Original Crust (1 slice of 8)",,360,16,7,0,40,930,38,2,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Extra Large Original Crust (1 slice of 10)",,370,16,7,0,40,940,40,2,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Epic Stuffed Crust (1 slice of 8)",,410,20,9,0,50,1060,40,2,4,17,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Thin Crust (1 slice of 8)",,290,17,7,0,40,710,20,1,2,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Ultimate Pepperoni Pizza, Gluten Free (1 slice of 8)",,180,10,4.5,0,25,440,16,1,1,7,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Pizza for One Original Crust (1 slice of 4)",,250,11,5,0,25,680,25,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Small Original Crust (1 slice of 6)",,240,11,4.5,0,25,660,25,1,3,9,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Medium Original Crust (1 slice of 8)",,260,12,5,0,30,710,27,1,3,10,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Large Original Crust (1 slice of 8)",,370,17,7,0,40,1020,38,2,5,14,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Extra Large Original Crust (1 slice of 10)",,390,18,7,0,40,1070,40,2,5,15,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Epic Stuffed Crust (1 slice of 8)",,440,22,10,0,55,1230,41,2,5,19,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Thin Crust (1 slice of 8)",,300,19,7,0,40,810,20,1,2,12,,,,,,,Papa Johns' US nutrition information.
+Pizzas,"Zesty Italian Trio Pizza, Gluten Free (1 slice of 8)",,180,11,5,0,25,500,16,1,1,7,,,,,,,Papa Johns' US nutrition information.

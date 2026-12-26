@@ -1,0 +1,7 @@
+{"version":1,"meal":{"name":"Brunch","items":[
+{"quantity":1.5,"unit":"portion","portion":"1 medium","food":{"name":"Apple","brand":"Orchard","source":"cnf","cnfID":1001,"basis":"g","portions":[{"label":"1 medium","amount":182}],"nutrients":{"kcal":52,"protein":0.3,"fat":0.2,"carbs":14,"saturatedFat":0.1,"transFat":0,"cholesterol":0,"sodium":1,"fibre":2.4,"sugars":10,"potassium":107,"calcium":6,"iron":0.12,"vitaminA":3,"vitaminD":0,"vitaminC":4.6,"folate":3,"vitaminB12":0}}},
+{"quantity":2,"unit":"serving","recipe":{"name":"Pancakes","servings":4,"items":[
+{"quantity":200,"unit":"base","food":{"name":"Milk","source":"off","barcode":"0012345678905","basis":"ml","portions":[],"nutrients":{"kcal":50}}},
+{"quantity":1,"unit":"serving","food":{"name":"Mix","source":"manual","basis":"serving","servingLabel":"1 bag","portions":[],"nutrients":{"kcal":900,"protein":20}}}
+]}}
+]}}

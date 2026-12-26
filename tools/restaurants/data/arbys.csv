@@ -1,0 +1,62 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Slow Roasted Beef,Classic Beef ‘n Cheddar,195,450,21,6,1,50,1270,33,2,9,23,,,,,,"Milk, Wheat, Mustard",
+Slow Roasted Beef,Double Beef ‘n Cheddar,280,610,31,11,1.5,100,1910,34,2,9,38,,,,,,"Milk, Wheat, Mustard",
+Slow Roasted Beef,Half Pound Beef ‘n Cheddar,337,710,37,14,2,130,2330,34,2,9,48,,,,,,"Milk, Wheat, Mustard",
+Slow Roasted Beef,Classic Roast Beef,154,350,14,5,1,50,960,35,1,5,22,,,,,,"Sesame Seeds, Wheat",
+Slow Roasted Beef,Double Roast Beef,239,500,24,9,1.5,95,1590,36,1,5,38,,,,,,"Sesame Seeds, Wheat",
+Slow Roasted Beef,Half Pound Roast Beef,295,610,30,12,2,130,2020,36,1,5,48,,,,,,"Sesame Seeds, Wheat",
+Slow Roasted Beef,French Dip ‘n Swiss Sandwich/Au Jus,332,590,22,10,1,85,2640,59,2,4,37,,,,,,"Milk, Soya, Wheat, Sulphites",
+Slow Roasted Beef,Half Pound French Dip ‘n Swiss Sandwich/Au Jus,445,790,36,16,2,150,3490,60,2,4,57,,,,,,"Milk, Soya, Wheat, Sulphites",
+Slow Roasted Beef,Three Cheese & Bacon,272,760,42,16,1.5,120,2230,51,2,3,44,,,,,,"Egg, Milk, Soya, Wheat",
+Crispy Juicy Chicken,Chicken Bacon Swiss,276,630,29,7,0.3,80,1300,60,4,9,35,,,,,,"Egg, Milk, Soya, Mustard, Wheat; cooked in the same oil as items with Fish (where available)",
+Crispy Juicy Chicken,Crispy Chicken,248,490,18,3,0.1,55,1040,57,4,7,26,,,,,,"Egg, Mustard, Soya, Wheat; cooked in the same oil as items with Milk, Fish (where available)",
+Crispy Juicy Chicken,3 Piece Chicken Strips,131,410,19,1.5,0.1,60,870,36,2,0,25,,,,,,"Wheat; cooked in the same oil as items with Egg, Milk, Soya, Fish (where available)",
+Crispy Juicy Chicken,5 Piece Chicken Strips,219,680,31,3,0.2,100,1440,59,3,0,42,,,,,,"Wheat; cooked in the same oil as items with Egg, Milk, Soya, Fish (where available)",
+Crispy Juicy Chicken,Barbeque Dip,28,40,0,0,0,0,290,9,0,7,1,,,,,,,
+Crispy Juicy Chicken,Honey Mustard Dip,28,60,0,0,0,0,85,14,0,12,0,,,,,,Mustard,
+Savoury Selections,Turkey Ranch & Bacon,342,780,34,9,0.5,85,2280,77,5,13,43,,,,,,"Egg, Milk, Wheat",
+Savoury Selections,Reuben,296,610,26,6,0.5,70,1840,59,4,5,34,,,,,,"Egg, Milk, Soya, Wheat, Mustard",
+Savoury Selections,Triple Cheese Turkey BLT,380,770,47,17,0,145,890,37,3,4,49,,,,,,,"The guide prints no allergens for this item, though it has cheese."
+Loaded Fries,Curly Fries Poutine,241,640,39,12,1,60,1460,56,5,1,20,,,,,,"Milk, Soya, Wheat",
+Loaded Fries,Montreal Smoked Meat Poutine,298,760,48,15,1,85,2110,56,5,2,27,,,,,,"Egg, Milk, Soya, Wheat; cooked in the same oil as items with Fish (where available)",
+Loaded Fries,Loaded Curly Fries,233,620,37,8,0.4,30,1610,59,5,2,14,,,,,,"Milk, Wheat; cooked in the same oil as items with Egg, Soya, Fish (where available)",
+Everyday Value,Jr Roast Beef,90,210,7,3,0.4,25,520,24,1,2,13,,,,,,"Sesame Seeds, Wheat",
+Everyday Value,Jr Beef ‘n Cheddar,131,240,14,5,0.4,40,1010,28,1,3,18,,,,,,"Milk, Sesame Seeds, Wheat","The table prints 240 Calories, but its fat, carbs and protein add up to about 310."
+Everyday Value,Jr Buffalo Chicken,107,310,13,1.5,0.1,25,960,34,2,1,13,,,,,,"Egg, Milk, Soya, Wheat; cooked in the same oil as items with Fish (where available)",
+Sides & Snacks,Curly Fries – Regular,128,410,22,2,0.1,0,750,51,4,0,5,,,,,,"Wheat; cooked in the same oil as items with Egg, Milk, Soya, Fish (where available)",Values are for the recommended portion; the actual one varies by restaurant.
+Sides & Snacks,Curly Fries – Large,170,550,29,2.5,0.2,0,1000,68,6,0,7,,,,,,"Wheat; cooked in the same oil as items with Egg, Milk, Soya, Fish (where available)",Values are for the recommended portion; the actual one varies by restaurant.
+Sides & Snacks,Beef Gravy,85,35,0.4,0.1,0,0,510,6,0,1,1,,,,,,"Milk, Soya, Wheat, Sulphites",
+Sides & Snacks,Mozzarella Sticks - Snack (2),69,230,12,5,0.2,25,690,20,1,1,11,,,,,,"Milk, Soya, Wheat; cooked in the same oil as items with Egg, Fish (where available)",
+Sides & Snacks,Mozzarella Sticks – Regular (4),137,450,24,10,0.5,50,1370,39,2,2,21,,,,,,"Milk, Soya, Wheat; cooked in the same oil as items with Egg, Fish (where available)",
+Sides & Snacks,Marinara Sauce,35,20,0,0.1,0,0,85,,1,2,1,,,,,,,"The table prints 1 g of carbs, less than its 1 g of fibre and 2 g of sugars; it's left empty."
+Sides & Snacks,Ranch Dip,24,120,12,1,0.3,10,190,2,0,2,0,,,,,,"Egg, Milk",
+Desserts,Chocolate Shake 16 oz,423,550,17,10,0.5,70,340,88,1,69,12,,,,,,Milk,
+Desserts,Orange Cream Shake 16 oz,420,540,17,10,0.5,70,280,84,0,74,11,,,,,,Milk,
+Desserts,Vanilla Shake 16 oz,401,470,18,10,0.5,75,240,64,0,59,,,,,,,Milk,"The table prints 1 g of protein; the other shakes, from the same mix, have 11 and 12 g. It's left empty."
+Desserts,Blueberry Turnover (no icing),89,270,15,7,0.1,0,220,31,1,9,4,,,,,,"Soya, Wheat",
+Desserts,Apple Turnover (no icing),89,280,16,8,0.1,0,220,30,1,8,3,,,,,,"Soya, Wheat",
+Desserts,Icing,21,70,0.5,0.4,0,0,2,17,0,16,0,,,,,,Sulphites,
+Kids Meals,Jr Roast Beef ‘n Cheese,86,220,9,3,0.4,25,580,22,1,1,12,,,,,,"Milk, Soya, Wheat",
+Kids Meals,Fries – Small,91,280,16,2.5,0.1,0,140,33,3,0,3,,,,,,"Wheat; cooked in the same oil as items with Egg, Milk, Soya, Fish (where available)",Values are for the recommended portion; the actual one varies by restaurant.
+Beverages,Fruitopia® Strawberry Passion - Regular (22 oz),,310,0,0,0,0,65,81,0,79,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Fruitopia® Strawberry Passion - Large (30 oz),,425,0,0,0,0,90,110,0,108,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Minute Maid® Lemonade - Regular (22 oz),,260,0,0,0,0,175,70,0,70,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Minute Maid® Lemonade - Large (30 oz),,350,0,0,0,0,240,95,0,95,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Sprite® - Regular (22 oz),,260,0,0,0,0,120,70,0,70,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Sprite® - Large (30 oz),,350,0,0,0,0,160,95,0,95,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Gold Peak® Lemon Iced Tea - Regular (22 oz),,200,0,0,0,0,80,51,0,51,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Gold Peak® Lemon Iced Tea - Large (30 oz),,275,0,0,0,0,110,70,0,70,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Gold Peak® Raspberry Iced Tea - Regular (22 oz),,200,0,0,0,0,80,51,0,51,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Gold Peak® Raspberry Iced Tea - Large (30 oz),,275,0,0,0,0,110,70,0,70,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Barq’s® Root Beer - Regular (22 oz),,290,0,0,0,0,120,83,0,83,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Barq’s® Root Beer - Large (30 oz),,400,0,0,0,0,160,113,0,113,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® - Regular (22 oz),,260,0,0,0,0,65,72,0,72,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® - Large (30 oz),,350,0,0,0,0,100,98,0,98,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® Cherry - Regular (22 oz),,260,0,0,0,0,110,72,0,72,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® Cherry - Large (30 oz),,350,0,0,0,0,150,98,0,98,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® Zero Sugar - Regular (22 oz),,2,0,0,0,0,70,0,0,0,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Coca-Cola® Zero Sugar - Large (30 oz),,2.5,0,0,0,0,100,0,0,0,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Diet Coke® - Regular (22 oz),,0,0,0,0,0,90,0,0,0,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Diet Coke® - Large (30 oz),,0,0,0,0,0,125,0,0,0,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Fanta® Orange - Regular (22 oz),,275,0,0,0,0,70,75,0,75,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.
+Beverages,Fanta® Orange - Large (30 oz),,375,0,0,0,0,100,103,0,103,0,,,,,,,Values are for a full cup with no ice. The sodium varies with the local water supply.

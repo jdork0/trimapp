@@ -1,0 +1,46 @@
+term,food_id
+# Everyday words that should find one CNF food first. food_id is the
+# Food_Code from Food_Name.csv (CNF 2026). Add a row whenever a search
+# misses the food you expected, then rebuild cnf.sqlite.
+egg,125
+banana,1704
+apple,1696
+orange,1722
+grapes,1718
+blueberries,1705
+strawberries,1749
+avocado,1511
+milk,61
+milk 2%,61
+skim milk,114
+whole milk,113
+yogurt,6961
+greek yogurt,6979
+cheddar,7737
+butter,118
+oatmeal,1464
+oats,1464
+bread,4066
+white bread,4066
+whole wheat bread,4067
+rice,4523
+white rice,4523
+brown rice,4497
+pasta,4464
+spaghetti,4464
+potato,2478
+carrot,2380
+broccoli,2374
+tomato,2460
+lettuce,2116
+cucumber,2363
+onion,2401
+chicken breast,842
+ground beef,2683
+salmon,3183
+tofu,3418
+almonds,2534
+peanut butter,3414
+olive oil,422
+coffee,2873
+sugar,4318
