@@ -24,7 +24,7 @@ final class AboutViewTests: XCTestCase {
     func testLicenceLinksUseHTTPS() {
         for url in [AboutView.openGovernmentLicence, AboutView.cnfDataset, AboutView.odbl, AboutView.openFoodFacts,
                     AboutView.sourceCode, AboutView.issues, AboutView.offlineCopy] + NutrientTarget.sources.map(\.url)
-            + CalorieSuggestion.sources.map(\.url) {
+            + CalorieSuggestion.sources.map(\.url) + LicencesView.libraries.map(\.url) {
             XCTAssertEqual(url.scheme, "https", url.absoluteString)
         }
     }

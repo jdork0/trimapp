@@ -173,7 +173,7 @@ final class OFFClientTests: XCTestCase {
         XCTAssertEqual(
             fields,
             "code,product_name,brands,nutriments,serving_size,serving_quantity,quantity,product_quantity_unit,serving_quantity_unit")
-        XCTAssertEqual(request.value(forHTTPHeaderField: "User-Agent"), "Trim/1.0")
+        XCTAssertEqual(request.value(forHTTPHeaderField: "User-Agent"), "Trim/1.0 (+https://github.com/jdork0/trimapp)")
     }
 
     // MARK: Search
@@ -194,7 +194,7 @@ final class OFFClientTests: XCTestCase {
         XCTAssertEqual(query["json"], "1")
         XCTAssertEqual(query["page_size"], "20")
         XCTAssertEqual(query["fields"], OFFClient.fields.joined(separator: ","))
-        XCTAssertEqual(request.value(forHTTPHeaderField: "User-Agent"), "Trim/1.0")
+        XCTAssertEqual(request.value(forHTTPHeaderField: "User-Agent"), "Trim/1.0 (+https://github.com/jdork0/trimapp)")
     }
 
     func testSearchReplyIsReadWithTheProductDecoder() async throws {

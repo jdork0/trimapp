@@ -27,9 +27,10 @@ protocol OFFLookup: Sendable {
 
 /// The Open Food Facts API v3 product endpoint, and the v1 full-text search
 /// (the only one that matches on names). Only the barcode or the typed text
-/// is sent; the User-Agent carries no contact details.
+/// is sent. The User-Agent says which app is asking and where to reach its
+/// author, as Open Food Facts asks; nothing in it is about the user.
 struct OFFClient: OFFLookup {
-    static let userAgent = "Trim/1.0"
+    static let userAgent = "Trim/1.0 (+https://github.com/jdork0/trimapp)"
     static let fields = [
         "code", "product_name", "brands", "nutriments", "serving_size", "serving_quantity",
         "quantity", "product_quantity_unit", "serving_quantity_unit",

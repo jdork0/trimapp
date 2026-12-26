@@ -310,5 +310,9 @@ has its own terms:
   Restaurant and product names are trademarks of their owners, who aren't
   affiliated with Trim and don't endorse it.
 
+The app uses [GRDB](https://github.com/groue/GRDB.swift) and
+[GRDBQuery](https://github.com/groue/GRDBQuery) by Gwendal Roué, both under the
+MIT License. Their notices are in About > Licences in the app.
+
 The Trim name and app icon aren't covered by the MIT License. Please use your
 own if you publish an app based on this code.

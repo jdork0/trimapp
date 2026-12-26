@@ -1253,8 +1253,8 @@ are in file 31.
 barcode and returns found, not found, or a network error. A network error is
 temporary: the user can retry, and a food saved after one can later be
 refreshed. v3 is the current version; the reasons, and the fallback to v2
-after the Open Question 2 check, are in A23. The User-Agent carries no
-contact details, and the whole call has a 4-second limit. The URL, reply
+after the Open Question 2 check, are in A23. The User-Agent links to
+Trim's GitHub page, and the whole call has a 4-second limit. The URL, reply
 format and status mapping are in files 32 and 33.
 
 `OFFClient` also searches by name, added by the author on 2026-12-08. Only
@@ -1629,7 +1629,8 @@ A `TabView` with four tabs: **Day**, **Week**, **Foods** and **Settings**. While
     attribution, the Open Food Facts ODbL attribution, with the offer of the
     modified offline copy, and the CNF edition from `cnf_meta`. Restaurants
     aren't listed. **Privacy policy** opens the policy as a sheet, which works
-    offline (added 2026-12-19).
+    offline (added 2026-12-19). **Licences** opens `LicencesView`, the
+    licence texts of GRDB and GRDBQuery (added 2026-12-26).
 
 ## Alternatives Considered
 
@@ -1939,10 +1940,10 @@ and "Not chosen" repeat the brief's own wording.
     *   The only network requests go to Open Food Facts: the product lookup,
         which sends a barcode the bundled copy doesn't have, and the online
         name search, which sends the typed search text. Both send a
-        User-Agent with no personal details, and the online search runs only
+        User-Agent with nothing about the user, and the online search runs only
         when the user taps it. Open Food Facts asks apps to
-        put a contact email in the User-Agent. This app leaves it out on
-        purpose (see Risks & Mitigations).
+        put a contact in the User-Agent. Trim gives its public GitHub page
+        rather than an email address (since 2026-12-26).
     *   There is no analytics, crash reporting or third-party SDK beyond GRDB
         and GRDBQuery.
     *   Camera access is requested on the first scan, with the explanation
@@ -2012,7 +2013,7 @@ and "Not chosen" repeat the brief's own wording.
 | An undo days after an import | Everything logged since the import is lost | The confirmation says so | Undo, file 49 |
 | The exported file is unencrypted SQLite in iCloud Drive | Dietary data is readable by anyone with access to that iCloud account | **Accepted.** It relies on iCloud Drive's own protection | Privacy |
 | Open Food Facts API v3 is still changing: v3.5 made a breaking change to the nutrition-facts structure, and the docs say the schema "may change frequently" | A change to `nutriments` could make lookups return wrong or missing values | Only `OFFClient` and `OFFMapper` (files 33 and 34) know the format. Fixtures are real v3 replies saved during the Open Question 2 pantry lookup, and that lookup decides v3 or v2 (A23). A reply the mapper can't read is treated as "not found", never as zero values. **Accepted** that a future API change needs a code update | Files 33, 34 and 65 |
-| The User-Agent has no contact email, which Open Food Facts asks for | Open Food Facts could throttle or block the app's requests | **Accepted** for privacy. Lookups are rare (one per new product); the API documentation's limits are 15 product reads and 10 searches a minute per IP address. A search runs only on a tap, and busy replies (429, 503) say to try again in a minute | Privacy, file 33 |
+| The User-Agent has a link to Trim's GitHub page rather than the contact email Open Food Facts asks for | Open Food Facts could throttle or block the app's requests | **Accepted** for privacy. Lookups are rare (one per new product); the API documentation's limits are 15 product reads and 10 searches a minute per IP address. A search runs only on a tap, and busy replies (429, 503) say to try again in a minute | Privacy, file 33 |
 | The name search uses the v1 `/cgi/search.pl` endpoint, which the Open Food Facts docs call not recommended for new integrations | It could change or be removed | **Accepted.** It is the only endpoint that matches on names without a second service. A reply it can't read shows a network error, and barcode lookup is unaffected | Open Food Facts section |
 | The CNF nutrient IDs, file names or encoding differ from what is expected | The build produces wrong or missing values | The build script finds nutrients by name, checks column headers, and checks food counts and an "apple" search | Bundled CNF database, file 53 |
 | `backup(to:)` may not trigger GRDB's change notifications **(unverified)** | Screens could show stale data after an import | Every screen is rebuilt by increasing `AppState.dataGeneration`, which the root view is keyed on | Import step 6, file 22 |
@@ -2058,7 +2059,7 @@ and "Not chosen" repeat the brief's own wording.
 | Personal database path | `Application Support/CalTrack/personal.sqlite` |
 | Undo snapshot path | `Application Support/CalTrack/pre-import.sqlite` |
 | `application_id` | `0x43414C54` ("CALT") |
-| Open Food Facts User-Agent | `Trim/1.0` |
+| Open Food Facts User-Agent | `Trim/1.0 (+https://github.com/jdork0/trimapp)` |
 | Open Food Facts timeout | 4 seconds for the whole request |
 | Default settings on a new database | No goal; the Day screen shows "Set a daily goal" instead of "remaining". `exercise_mode = adds_to_budget`, but since 2026-12-21 a new install and a factory reset save `off` for the welcome screen. `alcohol_enabled` off. `week_start = rolling` ("7 days ago"). `nutrients_enabled` off, nothing hidden. No exercise percentage or maximum. Weight off, with body fat hidden, weight's Health switch off, and no starting date |
 
@@ -2853,8 +2854,8 @@ re-creates the child and its query.
         OFFLookupResult }`.
     *   The request is `GET
         https://world.openfoodfacts.org/api/v3/product/{key}?fields=code,product_name,brands,nutriments,serving_size,serving_quantity,quantity,product_quantity_unit,serving_quantity_unit`,
-        with the User-Agent `Trim/1.0` and no contact
-        details.
+        with the User-Agent
+        `Trim/1.0 (+https://github.com/jdork0/trimapp)`.
     *   `struct OFFClient: OFFLookup, Sendable` has a `URLSession` built with
         `timeoutIntervalForRequest = 4` and `timeoutIntervalForResource = 4`,
         plus `waitsForConnectivity = false`. It also races the request
@@ -3250,6 +3251,9 @@ re-creates the child and its query.
     *   The CNF edition and build date from `cnf_meta`, and the app version.
     *   A **Privacy policy** button, which opens `PrivacyPolicyView` as a
         sheet (added 2026-12-19).
+    *   A **Licences** link, which opens `LicencesView`: the copyright notice
+        and MIT License of each library, which must ship with the app (added
+        2026-12-26).
 
 ##### 47. `CalTrack/Features/Foods/SavedFoodsView.swift` (Create)
 

@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// Health advice for the whole app, the sources of suggested calories, attributions for the bundled Canadian Nutrient File, Health Canada's nutrient targets and Open Food Facts,
-/// their editions, the privacy policy and the app version.
+/// their editions, the privacy policy, the libraries' licences and the app version.
 struct AboutView: View {
     @Environment(\.cnfDatabase) private var cnf
     @Environment(\.scanLookup) private var scanLookup
@@ -79,6 +79,7 @@ struct AboutView: View {
                 Link("Help and feedback on GitHub", destination: Self.issues)
                 Link("Source code on GitHub", destination: Self.sourceCode)
                 Button("Privacy policy") { showsPrivacyPolicy = true }
+                NavigationLink("Licences") { LicencesView() }
                 LabeledContent("Version", value: Self.version())
             }
         }
