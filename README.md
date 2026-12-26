@@ -3,8 +3,7 @@
 **Track what matters to you. Trim the rest.**
 
 Trim is a free, simple calorie tracker for iPhone. Scan, search or quick-add
-your food, and see only the numbers you're interested in. No ads, no account,
-no subscription.
+your food, and see only what matters to you. No ads, no account, no subscription.
 
 <p align="center">
   <img src="docs/screenshots/day.png" width="32%" alt="The Day screen: a line drawing of a plate with 1,078 calories remaining, the day's totals, and breakfast">
