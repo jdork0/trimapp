@@ -7,9 +7,9 @@ your food, and see only the numbers you're interested in. No ads, no account,
 no subscription.
 
 <p align="center">
-  <img src="docs/screenshots/day.png" width="240" alt="The Day screen: a line drawing of a plate with 1,078 calories remaining, the day's totals, and breakfast">
-  <img src="docs/screenshots/add-food.png" width="240" alt="Adding to lunch: search, scan a barcode, quick add calories, and recent foods">
-  <img src="docs/screenshots/week.png" width="240" alt="The Week screen: average calories and a chart of each day against the goal">
+  <img src="docs/screenshots/day.png" width="32%" alt="The Day screen: a line drawing of a plate with 1,078 calories remaining, the day's totals, and breakfast">
+  <img src="docs/screenshots/add-food.png" width="32%" alt="Adding to lunch: search, scan a barcode, quick add calories, and recent foods">
+  <img src="docs/screenshots/week.png" width="32%" alt="The Week screen: average calories and a chart of each day against the goal">
 </p>
 
 Trim is still being tested and isn't on the App Store yet. Until then, you can
@@ -47,9 +47,9 @@ and you can change your mind at any time:
 * **Weight and body fat**, typed in or read from Apple Health.
 
 <p align="center">
-  <img src="docs/screenshots/nutrients.png" width="240" alt="A day's nutrients, with amounts next to daily targets, such as 11 of 25 g of fibre">
-  <img src="docs/screenshots/weight.png" width="240" alt="The Weight screen: the latest weight, the change since the start and a one-month chart">
-  <img src="docs/screenshots/dark.png" width="240" alt="The Day screen in dark mode">
+  <img src="docs/screenshots/nutrients.png" width="32%" alt="A day's nutrients, with amounts next to daily targets, such as 11 of 25 g of fibre">
+  <img src="docs/screenshots/weight.png" width="32%" alt="The Weight screen: the latest weight, the change since the start and a one-month chart">
+  <img src="docs/screenshots/dark.png" width="32%" alt="The Day screen in dark mode">
 </p>
 
 ### See how it adds up
