@@ -51,7 +51,7 @@ extension AppDatabase {
     func hasGroup(named name: String, isRecipe: Bool) throws -> Bool {
         try reader.read { db in
             try !Meal
-                .filter(sql: "name = ? COLLATE NOCASE AND (recipe_food_id IS NOT NULL) = ?", arguments: [name.trimmed, isRecipe])
+                .filter(sql: "name = ? COLLATE NOCASE AND (recipe_food_id IS NOT NULL) = ? AND everyday_slot IS NULL", arguments: [name.trimmed, isRecipe])
                 .isEmpty(db)
         }
     }

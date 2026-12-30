@@ -210,9 +210,11 @@ private struct SelectionOverlay: View {
 
 /// The open ring that marks a reading in the line-art theme.
 private struct Ring: View {
+    @Environment(\.boxContrast) private var boxContrast
+
     var body: some View {
         Circle()
-            .fill(LineArt.paper)
+            .fill(LineArt.box(boxContrast))
             .stroke(LineArt.ink, style: LineArt.stroke)
             .frame(width: 10, height: 10)
     }

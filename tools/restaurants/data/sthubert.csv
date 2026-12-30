@@ -1,0 +1,211 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Sides,Fries (side),198,510,26,2.5,0.1,0,30,67,6,0,6,,,,2,10,,
+Sides,Fries – Kids' meal (side),120,310,16,1.5,0.1,0,20,41,4,0,4,,,,2,6,,
+Sides,"Sweet potato fries, without spread (side)",175,340,15,2,0,0,450,47,3,16,3,,,,4,6,Oats,
+Sides,Seasonal vegetables (side),156,200,17,1.5,0.2,0,340,9,3,2,3,,,,4,6,Soy,
+Sides,Toasted bun (side),31,80,1,0.2,0,0,125,14,1,2,3,,,,2,8,"Soy, Wheat",
+Sides,"Toasted bun (maritimes, side)",30,80,1,0.2,0,0,100,14,1,2,3,,,,2,6,"Soy, Wheat",
+Sides,Poutine (side),398,850,50,16,1.5,80,1230,77,6,1,25,,,,60,10,"Barley, Milk, Soy, Sulphite, Wheat",
+Sides,Mashed potatoes (side),194,120,1.5,0,0,0,690,25,3,0,3,,,,0,0,"Milk, Soy",
+Sides,Vegetable rice (side),170,280,7,0.5,0,0,620,49,1,1,5,,,,2,3,Soy,
+Sides,St-Hubert Caesar salad (side),112,240,23,4,0.2,23,209,5,2,1,4,,,,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",
+Sides,Creamy coleslaw (side),110,158,14,1,0,9,219,9,2,6,1,,,,,,"Egg, Mustard",
+Sides,Traditional coleslaw (side),110,110,9,0.5,0.1,0,220,7,2,5,1,,,,4,2,,
+Sides,Vegetable brochette (side),78,80,0.1,0,0,0,267,13,0.7,9,0.75,,,,,,"Egg, Milk, Soy, Wheat",
+Sides,House salad (side),80,121,11,2,0,0,201,5,1,2.31,2,,,,,,Soy,
+Soups,Saltine crackers,5.6,25,0.5,0.1,0,0,45,5,0,0,0.5,,,,0,2,"Barley, Sulphite, Wheat",Without saltine crackers.
+Soups,Cream of chicken soup,285,160,4,1.5,0,25,710,18,0,5,11,,,,10,6,"Milk, Soy, Wheat",Without saltine crackers.
+Soups,Chicken noodle soup,285,130,2.5,0.5,0,35,780,17,1,2,10,,,,2,8,"Egg, Soy, Wheat",Without saltine crackers.
+Soups,French onion soup,379,360,20,8,0.4,42,1684,33,3,18,18,,,,,,"Barley, Gluten, Milk, Soy, Sulphite, Wheat",Without saltine crackers.
+Autumn Menu,Thai crispy chicken and fried noodles,723,1460,45,5,0.4,40,4800,239,7,137,27,,,,,,"Barley, Egg, Gluten, Milk, Soy, Sulphite, Wheat",
+"Burgers, Sandwiches & Wraps",Club burger - Crispy chicken breast,254,570,35,6,0.3,65,1050,45,3,6,27,,,,15,25,"Egg, Milk, Mustard, Soy, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",Club burger - Grilled chicken breast,245,420,22,5,0.2,95,970,30,1,4,32,,,,10,20,"Egg, Milk, Mustard, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",Original St-Burger,273,560,34,3,0.2,55,1250,48,4,8,21,,,,6,25,"Barley, Egg, Milk, Mustard, Soy, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",Piri-piri St-Burger,323,710,50,4.5,0.2,55,1860,50,5,9,22,,,,10,25,"Barley, Egg, Milk, Mustard, Soy, Sulphite, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Crispy fillets,207,590,37,8,0.4,45,920,45,5,4,22,,,,15,20,"Egg, Milk, Soy, Sulphite, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Grilled chicken breast,232,500,27,8,0.4,90,1000,33,4,1,32,,,,15,15,"Egg, Milk, Sulphite, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Crispy fillets - Caesar,263,861,60,9,0.6,66,1183,56,3,6,27,,,,,,"Egg, Fish, Gluten, Milk, Mustard, Soy, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Grilled chicken breast - Caesar,261,709,47,8,0.5,105,1163,40,2,1,34,,,,,,"Egg, Fish, Milk, Mustard, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Crispy fillets - Thai,263,758,39,7,0.4,52,1372,76,4,24,27,,,,,,"Egg, Gluten, Milk, Soy, Sulphite, Wheat",Without a side.
+"Burgers, Sandwiches & Wraps",St-Hubert wrap - Grilled chicken breast - Thai,261,606,26,7,0.4,91,1352,60,3,20,34,,,,,,"Egg, Milk, Sulphite, Wheat",Without a side.
+Classics,Ribs Poutine,707,1503,95,35,2,219,2581,106,8,13,56,,,,,,"Barley, Milk, Mustard, Rye, Soy, Sulphite, Wheat",Without a side.
+Classics,Club sandwich – White meat (without mayonnaise),342,630,22,4.5,0.1,90,1150,61,3,8,44,,,,15,40,"Milk, Soy, Wheat",Without a side.
+Classics,Club sandwich – Dark meat (without mayonnaise),342,640,26,6,0.1,90,1150,61,3,8,38,,,,15,40,"Milk, Soy, Wheat",Without a side.
+Classics,Crispy chicken breast fillet (1 pc),39,100,6,0.4,0,10,140,6,0,1,5,,,,0,4,"Egg, Milk, Soy, Wheat",Without a side.
+Classics,Hot chicken – White meat,450,440,4.5,1,0,75,1640,58,3,8,38,,,,10,30,"Barley, Soy, Sulphite, Wheat",Without a side.
+Classics,Hot chicken – Dark meat,450,460,9,2.5,0,75,1640,58,3,8,33,,,,10,35,"Barley, Soy, Sulphite, Wheat",Without a side.
+Classics,Chicken pot pie,425,690,34,9,0.3,60,1720,67,3,15,29,,,,20,25,"Barley, Milk, Soy, Sulphite, Wheat",Without a side.
+Classics,Regular poutine,487,950,54,17,1.5,85,1560,90,7,1,26,,,,60,15,"Barley, Milk, Soy, Sulphite, Wheat",Without a side.
+Classics,St-Hubert poutine,596,1210,70,19,1.5,110,2660,110,9,4,36,,,,60,25,"Egg, Gluten, Milk, Mustard, Soy, Sulphite, Wheat",Without a side.
+Classics,Chicken poutine – White meat,627,1240,68,25,2,195,2110,92,7,2,66,,,,69,19,"Barley, Milk, Soy, Sulphite, Wheat",Without a side.
+Classics,Chicken poutine – Dark meat,627,1260,72,26,2,195,2110,92,7,2,61,,,,69,19,"Barley, Milk, Soy, Sulphite, Wheat",Without a side.
+Classics,Chicken vol-au-vent à la jardinière,305,370,16,6,0,45,1270,35,2,11,21,,,,15,15,"Barley, Milk, Soy, Wheat",Without a side.
+Classics,Rotisserie chicken quesadillas,357,903,,21,1.2,163,1627,45,3,4.3,54,,,,,,"Barley, Egg, Milk, Soy, Wheat","Without a side. The page prints 502 g of fat, more than the serving weighs; it's left empty."
+"Condiments, Sauces and Dressings",Spicy soy butter satay dressing,50,200,13,2,0,0,250,18,2,15,2,,,,,,"Gluten, Sesame Seeds, Soy, Sulphite, Wheat",
+"Condiments, Sauces and Dressings",Kikkoman soy sauce,6,4,0,0,0,0,211,0,0,0,0.52,,,,,,"Soy, Wheat",
+"Condiments, Sauces and Dressings",Butter,5.5,40,4.5,3,0.1,10,40,0,0,0,0,,,,0,0,Milk,
+"Condiments, Sauces and Dressings",Sour cream,55,90,8,5,0.1,20,20,3,0,2,2,,,,6,2,Milk,
+"Condiments, Sauces and Dressings",Spicy mayonnaise,40,260,29,4,0.5,5,280,1,0,0,0.2,,,,0,0,"Barley, Egg, Wheat",
+"Condiments, Sauces and Dressings","Mayonnaise, pouch",11,80,8,1,0.2,5,55,0,0,0,0.1,,,,0,0,Egg,
+"Condiments, Sauces and Dressings","Sweet and sour sauce, cup",25,50,0.4,0,0,0,125,11,0,10,0.1,,,,0,1,"Soy, Wheat",
+"Condiments, Sauces and Dressings","Sauce, chicken wings",55,110,2,0.5,0,0,770,21,0,10,0.3,,,,0,2,"Milk, Soy, Sulphite",
+"Condiments, Sauces and Dressings",St-Hubert BBQ sauce,120,60,3.5,1,0,5,940,8,0,1,1,,,,0,2,"Soy, Sulphite, Wheat",
+"Condiments, Sauces and Dressings",Whisky BBQ sauce,55,100,0.1,0,0,0,680,22,1,19,1,,,,1,2,Mustard,
+"Condiments, Sauces and Dressings","BBQ sauce, cup",,35,0,0,0,0,170,8,0,7,0.2,,,,,,"Mustard, Wheat",
+"Condiments, Sauces and Dressings","Fruit sauce, cup",21,30,0,0,0,0,10,7,0,7,0,,,,0,0,,
+"Condiments, Sauces and Dressings","Honey sauce, cup",21,90,0,0,0,0,0,22,0,19,0,,,,,,,
+"Condiments, Sauces and Dressings",Marinara sauce for cheese sticks,55,45,2,0.2,0,0,210,5,1,2,0.4,,,,2,2,,
+"Condiments, Sauces and Dressings","Mustard sauce, cup",,50,2.5,0.4,0,0,230,6,0,5,0.4,,,,,,"Egg, Mustard, Wheat",
+"Condiments, Sauces and Dressings",Piri-piri sauce,55,280,29,2,0,0,640,3,0,0,0,,,,2,0,Wheat,
+"Condiments, Sauces and Dressings",Pepper and brandy sauce for Angus steak,40,15,0.5,0.3,0,0,220,2,0,0,0.4,,,,0,0,"Barley, Milk, Soy, Sulphite",
+"Condiments, Sauces and Dressings",Tartar sauce (fish and chips),55,290,33,3,0.4,35,350,2,0,0,1,,,,2,4,"Egg, Mustard",
+"Condiments, Sauces and Dressings",Thai sauce for mini spring rolls,40,110,0.1,0,0,0,440,28,0,26,0.4,,,,0,0,Sulphite,
+"Condiments, Sauces and Dressings",Tikka masala sauce,55,210,21,1.5,0.2,0,680,6,,3,1,,,,2,8,,
+"Condiments, Sauces and Dressings",St-Hubert veggie sauce (hot chicken),120,35,0.3,0,0,0,500,7,0,1,1,,,,0,2,"Barley, Soy, Sulphite, Wheat",
+"Condiments, Sauces and Dressings",Roasted red pepper spread,55,340,37,3,0.3,45,510,1,0,0,1,,,,1,1,"Egg, Mustard",
+"Condiments, Sauces and Dressings",White balsamic dressing,50,250,25,2,0.3,5,310,6,0,5,0.3,,,,0,0,"Mustard, Sulphite",
+"Condiments, Sauces and Dressings",Caesar dressing,40,240,26,2,0.1,20,180,1,0,0,0.4,,,,2,1,"Egg, Milk, Mustard, Fish",
+"Condiments, Sauces and Dressings",House dressing,44,180,18,2.5,0.4,0,380,3,0,3,0.1,,,,0,1,,
+"Condiments, Sauces and Dressings",Classic sauce,55,59,0.4,0,0,0,650,13,0.9,10,0.7,,,,,,Mustard,
+Desserts,Chocolate cake,202,610,30,11,0.2,95,500,77,4,52,10,,,,,,"Egg, Milk, Soy, Wheat",
+Desserts,Carrot cake,284,957,55,20,1,58,957,109,2,75,9,,,,,,"Egg, Milk, Soy, Sulphite, Wheat",
+Desserts,Mini brownies (1/3 bag),91,400,20,9,0,60,160,47,4,36,6,,,,2,35,"Egg, Milk, Soy, Wheat",
+Desserts,Brownie – Lunch&Go,94,370,17,11,0.1,30,170,51,3,41,4,,,,4,25,"Egg, Milk, Soy, Wheat",
+Desserts,"Brownie, chocolate sauce",147,590,27,16,0.1,60,260,78,5,62,7,,,,4,31,"Egg, Milk, Soy, Wheat",
+Desserts,Ice cream – Lunch&Go,100,190,9,6,0.3,35,0,25,0,23,1,,,,,,Milk,
+Desserts,Vanilla cake with strawberry coulis,119,290,12,1,1,40,270,43,1,31,2,,,,2,6,"Egg, Milk, Soy, Wheat",
+Desserts,Vanilla cake with sugar cream sauce,119,400,16,4,1,55,290,59,0,46,3,,,,6,6,"Egg, Milk, Soy, Wheat",
+Desserts,Pure Heaven,288,830,38,11,2.5,135,560,114,0,88,6,,,,15,15,"Egg, Milk, Soy, Wheat",
+Desserts,"Big Chill, chocolate coulis",218,450,19,13,1,55,640,64,0,50,3,,,,10,2,"Barley, Milk, Soy, Sulphite, Wheat",
+Desserts,"Big Chill, sugar cream sauce",218,490,21,15,0.4,70,25,71,0,66,3,,,,10,0,"Barley, Milk, Sulphite, Wheat",
+Desserts,New Yorker,181,460,30,18,1.5,155,300,41,3,37,8,,,,8,4,"Egg, Milk, Soy, Wheat",
+Desserts,"Millefeuille, chocolate coulis",150,420,19,10,0.5,25,620,58,1,35,3,,,,8,6,"Milk, Soy, Sulphite, Wheat",
+Desserts,Chômeur pudding – Lunch&Go,150,300,0.5,0.2,0.1,5,150,71,1,54,2,,,,4,8,"Milk, Soy, Wheat",
+Desserts,Chômeur pudding,431,880,12,8,0.5,55,310,184,2,148,6,,,,15,15,"Milk, Soy, Wheat",
+Desserts,Cream fudge St-Hubert,40,150,2.5,1.5,0.1,10,20,31,,28,0.4,,,,2,1,"Barley, Egg, Milk, Soy, Wheat",
+Desserts,Sugar pie,163,540,21,8,0.1,30,340,86,1,62,3,,,,6,10,"Egg, Milk, Soy, Wheat",
+Appetizers,"Chicken wings, without sauce (6 pcs)",222,450,31,9,0.2,290,1030,2,0,2,42,,,,4,15,,
+Appetizers,"Cheese sticks, without sauce (4 pcs)",117,400,24,8,0.5,35,1270,23,2,2,18,,,,50,6,"Egg, Milk, Soy, Wheat",
+Appetizers,Crispy ribs (5 pcs),191,480,38,14,0.3,130,950,8,0,0,26,,,,6,10,"Mustard, Soy",
+Appetizers,Crispy ribs (10 pcs),382,1069,79,29,0.65,265,6474,33,4.34,23,55,,,,,,"Mustard, Soy","The page prints 6474 mg of sodium, almost 7 times that of 5 pieces, so this may include a sauce."
+Appetizers,"Mini vegetable spring rolls, without sauce (4 pcs)",98,230,11,1,0.1,0,390,28,2,2,4,,,,2,10,"Egg, Sesame Seeds, Wheat",
+Appetizers,Loaded nachos (1/4 serving),134,389,25,10,,43,802,29,3.5,3,13,,,,,,"Barley, Egg, Milk, Soy, Sulphite, Wheat","The page prints 5 g of trans fat, but 0.5 g for the same nachos with chicken; it's left empty."
+Appetizers,La sauvagine fondante,313,990,56,32,1,155,1120,92,5,33,33,,,,38,28,"Barley, Gluten, Milk, Soy, Wheat",
+Appetizers,Loaded nachos with grilled chicken breast (1/4 serving),160,416,26,10,0.5,60,897,29,3.5,2.66,18,,,,,,"Barley, Egg, Milk, Soy, Sulphite, Wheat",
+Appetizers,Mixed platter – Sweet potato fries,175,340,15,2,0,0,450,47,3,16,3,,,,4,6,Oats,
+Appetizers,Mixed platter – Onion rings,84,280,16,1.5,0,0,730,32,1,4,4,,,,2,10,"Soy, Wheat",
+Appetizers,St-Hubert Caesar salad (appetizer),245,564,53,11,0.5,62,559,13,3,2,12,,,,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",
+Appetizers,House salad (appetizer),170,215,19,3,0,0,392,9,2,5,3,,,,,,Soy,
+Vegetarian,Crispy veggie strips (6 pcs),137,370,23,2.5,0.1,0,550,22,,0,16,,,,6,25,"Oats, Soy, Wheat",Without a side.
+Vegetarian,St-Hubert Veggie Poutine,649,1360,80,25,2,120,2370,115,8,2,48,,,,73,28,"Barley, Gluten, Milk, Mustard, Oats, Soy, Sulphite, Wheat",Without a side.
+Vegetarian,St-Hubert Veggie Wrap,212,620,38,8,0.4,15,850,48,4,1,20,,,,15,25,"Egg, Gluten, Milk, Oats, Soy, Wheat",Without a side.
+Vegetarian,St-Hubert Veggie Wrap - Caesar,212,717,49,7,0.5,24,897,48,2,1,20,,,,,,"Egg, Fish, Gluten, Milk, Mustard, Oats, Soy, Wheat",Without a side.
+Vegetarian,St-Hubert Veggie Wrap - Thai,212,629,32,6,0.4,12,1058,65,2,17,20,,,,,,"Egg, Gluten, Milk, Oats, Soy, Sulphite, Wheat",Without a side.
+Kid's Menu,"The Zoo (5 pcs, kids)",91,270,21,2,0.1,25,310,13,0,5,9,,,,2,8,"Egg, Soy, Wheat",Without a side.
+Kid's Menu,"Crispy veggie strips (4 pcs, kids)",91,250,16,1.5,0.1,0,370,15,,0,10,,,,4,15,"Oats, Soy, Wheat",Without a side.
+Kid's Menu,UFO (kids),178,470,25,5,0.3,35,860,43,2,7,17,,,,10,20,"Egg, Milk, Soy, Wheat",Without a side.
+Kid's Menu,Super hero (kids),93,220,16,4.5,0,70,230,0,0,0,19,,,,2,8,,Without a side.
+Kid's Menu,Wrap-a-gogo (kids),111,310,16,4,0.2,15,600,31,3,3,11,,,,10,10,"Egg, Milk, Soy, Wheat",Without a side.
+Kid's Menu,Zootine (kids),411,890,57,15,1,85,1400,70,4,6,28,,,,38,13,"Barley, Egg, Milk, Mustard, Soy, Sulphite, Wheat",Without a side.
+"Kid's Menu, Desserts","Oat cookie (Tag-on-the-Go, kids)",50,210,8,2.5,0,5,150,30,1,12,3,,,,2,8,"Egg, Milk, Oats, Soy, Wheat",
+"Kid's Menu, Desserts",Brownie (kids),206,600,27,18,0.4,65,180,84,3,70,6,,,,10,17,"Egg, Milk, Soy, Wheat",
+"Kid's Menu, Desserts","Kiddie ice cream (Clown, kids)",159,400,20,16,0.3,35,10,51,0,40,3,,,,6,2,"Milk, Soy, Wheat",
+"Kid's Menu, Desserts",Ice crest (kids),49,170,11,8,0.1,15,25,18,0,14,1,,,,2,0,"Milk, Soy",
+"Kid's Menu, Desserts",Fruit pocket (kids),90,60,0,0,0,0,10,15,1,14,0,,,,0,0,,
+"Kid's Menu, Desserts",Vanilla cake with sugar cream sauce (kids),99,340,15,3,1,50,280,49,0,35,2,,,,4,6,"Egg, Milk, Soy, Wheat",
+"Kid's Menu, Desserts",Vanilla ice cream (kids sundae),100,190,9,6,0.3,35,,25,0,23,1,,,,,,Milk,
+"Kid's Menu, Desserts",Strawberry coulis (kids sundae topping),30,35,0.1,0,0,0,0,8,0,8,0.2,,,,,,,
+"Kid's Menu, Desserts",Chocolate fudge sauce (kids sundae topping),30,110,4,4,0,0,55,17,0,14,1,,,,,,Milk,
+"Kid's Menu, Desserts",Sugar cream sauce (kids sundae topping),30,90,2.5,1.5,0,10,10,17,0,16,0.5,,,,,,Milk,
+"Kid's Menu, Desserts",Chocolate pearls (kids sundae topping),5,25,1.5,1,0,0,15,3,0,3,0.3,,,,,,"Milk, Soy, Wheat",
+"Kid's Menu, Desserts",Mini M&M's (kids sundae topping),5,25,1,0.5,0,0,4,4,0,3,0.3,,,,,,"Milk, Soy",
+"Kid's Menu, Desserts",Rainbow sprinkles (kids sundae topping),5,25,0.4,0.4,0,0,0,5,0,3,0,,,,,,Soy,
+Holiday Feast,Fruit ketchup,55,35,0,0,0,0,80,10,0,7,0,,,,0,2,Mustard,Without a side.
+Holiday Feast,Mini meat pie,125,436,27,11,0.2,42,424,33,0.3,0.4,15,,,,,,"Milk, Wheat",Without a side.
+Chicken,Chicken brochette (with sauce),170,230,7,1,0,65,920,20,0,14,21,,,,2,4,Soy,Without a side.
+Chicken,Texas-style grilled chicken (with sauce),137,140,3.5,0.5,0,70,760,8,0,0,20,,,,2,6,"Mustard, Soy, Wheat",Without a side.
+Chicken,Oriental grilled chicken (with sauce),166,190,3,0.5,0,70,910,19,0,14,20,,,,0,4,"Mustard, Soy, Wheat, Sulphites",Without a side.
+Chicken,Tikka masala chicken brochette (with sauce),206,430,32,3,0.3,90,1260,7,0,3,28,,,,4,10,,Without a side.
+Chicken,Piri-piri chicken brochette (with sauce),206,500,41,3.5,0.1,90,1220,3,0,0,27,,,,2,4,Wheat,Without a side.
+Chicken,Rotisserie chicken – Leg,133,320,22,6,0,100,330,0,0,0,27,,,,2,10,,Without a side.
+Chicken,Rotisserie chicken – Half chicken,349,770,46,13,0,265,920,0,0,0,83,,,,4,30,,Without a side.
+Chicken,Rotisserie chicken – Double leg,265,630,45,13,0,200,660,0,0,0,54,,,,2,25,,Without a side.
+Chicken,Rotisserie chicken – Breast,216,400,19,5,0,165,580,0,0,0,56,,,,2,20,,Without a side.
+Chicken,Piri-piri rotisserie chicken – Leg,158,440,36,7,0,100,620,1,0,0,27,,,,2,10,Wheat,Without a side.
+Chicken,Piri-piri rotisserie chicken – Half chicken,399,1020,73,15,0,265,1500,2,0,0,83,,,,6,30,Wheat,Without a side.
+Chicken,Piri-piri rotisserie chicken – Double leg,315,880,72,15,0,200,1250,2,0,0,54,,,,4,25,Wheat,Without a side.
+Chicken,Piri-piri rotisserie chicken – Breast,241,530,32,6,0,165,870,1,0,0,56,,,,4,20,Wheat,Without a side.
+Chicken,Tikka masala rotisserie chicken – Leg,158,410,32,7,0.1,100,640,3,0,1,27,,,,2,15,,Without a side.
+Chicken,Tikka masala rotisserie chicken – Breast,241,500,28,6,0.1,165,880,3,0,1,56,,,,4,25,,Without a side.
+Chicken,Tikka masala rotisserie chicken – Half chicken,399,970,65,14,0.2,265,1540,5,0,2,84,,,,6,40,,Without a side.
+Chicken,Tikka masala rotisserie chicken – Double leg,315,830,64,14,0.2,200,1280,5,0,2,54,,,,6,30,,Without a side.
+Chicken,Spicy Asian rotisserie chicken – Double leg,315,732,,13,0,201,1560,24,0.2,18,54,,,,,,"Soy, Sulphite, Wheat","Without a side. The page prints 405 g of fat, more than the serving weighs; it's left empty."
+Chicken,Spicy Asian rotisserie chicken – Leg,158,366,23,6.3,0,100,780,12,0.1,9,27,,,,,,"Soy, Sulphite, Wheat",Without a side.
+Chicken,Spicy Asian rotisserie chicken – Half chicken,399,872,,13,0,264,1815,24,0.2,18,84,,,,,,"Soy, Sulphite, Wheat","Without a side. The page prints 419 g of fat, more than the serving weighs; it's left empty."
+Chicken,Spicy Asian rotisserie chicken – Breast,241,453,19,,0,163,1023,12,1,9,56,,,,,,"Soy, Sulphite, Wheat",Without a side. The page prints 45 g of saturated fat but 19 g of fat; the saturated fat is left empty.
+Salads,St-Hubert Caesar salad (main size),315,658,60,12,0.6,67,652,20,5,3,14,,,,17,14,"Egg, Fish, Milk, Mustard, Soy, Wheat","Without the added protein, which is listed separately."
+Salads,House salad (main size),270,310,26,4,0.4,0,450,14,4,6,7,,,,,,Soy,"Without the added protein, which is listed separately."
+Salads,Bangkok salad,320,570,23,3,0.4,5,1160,81,5,54,7,,,,,,"Egg, Milk, Soy, Sulphite, Wheat","Without the added protein, which is listed separately."
+St-Hubert Bowls,The St-Hub Bowl - Without sauce,380,540,26,10,0.5,40,1000,59,5,6,19,,,,,,"Milk, Soy","Without the added protein, which is listed separately."
+St-Hubert Bowls,The St-Hub Bowl - Whisky BBQ,400,570,26,10,0.5,40,1250,67,5,13,19,,,,,,"Milk, Mustard, Soy","Without the added protein, which is listed separately."
+St-Hubert Bowls,The St-Hub Bowl - With piri-piri sauce,400,630,36,11,0.5,40,1240,60,5,6,19,,,,,,"Barley, Milk, Soy, Wheat","Without the added protein, which is listed separately."
+St-Hubert Bowls,The St-Hub Bowl - With tikka masala sauce,400,610,33,10,0.5,40,1250,61,5,7,19,,,,,,"Milk, Soy","Without the added protein, which is listed separately."
+Protein for Salads & Bowls,Roasted chicken breast (for a salad or bowl),166,243,3.4,1,0,124,274,0,0,0,49,,,,,,,
+Protein for Salads & Bowls,Grilled chicken breast (for a salad or bowl),106,109,3,1,1,69,380,0,,0,20,,,,,,,
+Protein for Salads & Bowls,"Crispy chicken breast fillet (3, for a salad or bowl)",162,391,24,2,0,45,600,24,2,6,20,,,,,,"Egg, Gluten, Soy, Wheat",
+"Ribs, Sausages & Steak","Ribs – Half rack, original sauce",244,581,38,14,0.3,129,3393,29,3,23,27,,,,,,"Mustard, Soy",Without a side.
+"Ribs, Sausages & Steak","Ribs – Half rack, whisky BBQ sauce",244,625,38,14,0.3,129,3425,39,3,32,27,,,,,,"Mustard, Soy",Without a side.
+"Ribs, Sausages & Steak","Ribs – Half rack, Jule's apple sauce",244,597,38,14,0.3,129,2696,35,2,26,27,,,,,,"Mustard, Soy, Wheat",Without a side.
+"Ribs, Sausages & Steak","Ribs – Half rack, spicy Asian sauce",244,635,38,14,0.3,129,3760,44,2,33,27,,,,,,"Mustard, Soy, Sulphite, Wheat",Without a side.
+"Ribs, Sausages & Steak",Angus beef steak,193,380,20,5,0.5,110,1310,1,0,0,42,,,,0,30,,Without a side.
+Nashville Spicy Fillets,3 Nashville spicy fillets,140.94,480,39,4.5,0,30,810,19,1,6,14,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Nashville Spicy Fillets,4 Nashville spicy fillets,187.92,640,52,6,0,45,1080,25,2,7,19,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Nashville Spicy Fillets,6 Nashville spicy fillets,281.88,960,78,9,0.5,65,1620,38,2,11,28,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Fish & Seafood,Shrimp brochettes – Original (2),239,480,36,3.5,0.3,305,2160,8,2,3,32,,,,,,"Crustaceans, Soy, Wheat",Without a side.
+Fish & Seafood,Shrimp brochettes – Tikka masala (2),120,160,10,1,0,150,540,3,1,1,16,,,,,,Crustaceans,Without a side.
+Fish & Seafood,Shrimp brochettes – Piri-piri (2),120,190,14,1,0,150,530,1,1,0,16,,,,,,"Crustaceans, Soy, Wheat",Without a side.
+Econo Meal,"P'tit Burger, crispy chicken, pickles",211,520,30,3.5,0,45,1110,40,3,6,20.27,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Econo Meal,Chicken salad sandwich,254,735,44,9,0.72,87,1092,50,2.26,0.47,34,,,,,,"Barley, Egg, Milk, Soy, Wheat",Without a side.
+Econo Meal,8 animal shaped chicken nuggets,145,429,33,3.52,0.13,37.67,490,20,0,7.53,13.81,,,,,,"Egg, Soy, Wheat",Without a side.
+Econo Meal,P'tite St-Hubert poutine,483,936,54,14,1.17,75.44,2204,90,7.13,5.62,26.15,,,,,,"Egg, Milk, Mustard, Soy, Sulphite, Wheat",Without a side.
+Lunch Exclusive Menu,BBQ Sandwich,281,220,8,2.3,0,79,1256,7.4,0.24,0.62,28,,,,,,"Soy, Sulphite, Wheat","Without a side. The page prints 7.4 g of carbs, so its values may not count the bread."
+Lunch Exclusive Menu,Chicken Rice,464,780,25,3,0,75,1630,99,5,43,35,,,,,,"Soy, Sulphite, Wheat",Without a side.
+Lunch Exclusive Menu,Butter chicken & Pinsa bread,412,690,33,16,0.1,125,1230,16,2,8,59,,,,,,"Gluten, Soy, Wheat","Without a side. The page prints 16 g of carbs, which is little for a dish with bread; the Calories are about 90 more than its fat, carbs and protein add up to."
+Charlevoix Casino,Thaï burger,358,700,36,3,0.3,50,1370,75,5,34,22,,,,,,"Egg, Milk, Mustard, Soy, Sulphite, Wheat",Without a side.
+Charlevoix Casino,Poutine with wings and maple syrup,765,1440,89,32,2.5,320,3360,98,8,33,66,,,,,,"Barley, Milk, Soy, Sulphite, Wheat",Without a side.
+Breakfast Gaspé,Eggs Benedict,342,610,36,7,0.2,390,1160,38,1,7,33,,,,,,"Gluten, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Eggs Benedict bacon and swiss cheese,312,740,51,15,0.4,395,1170,35,1,6,36,,,,,,"Gluten, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Eggs Benedict with smoked salmon,353,620,39,7,0.2,370,990,38,2,7,31,,,,,,"Fish, Gluten, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Mediterranean Platter,616,850,25,11,0.5,40,770,112,12,50,29,,,,,,"Barley, Gluten, Milk, Oats, Soy, Wheat",Without a side.
+Breakfast Gaspé,St-Hubert Cassolette Cantonnier cheese,400,750,46,12,0.5,360,1080,62,4,5,23,,,,,,"Milk, Soy, Wheat","Without a side. Without meat, which is listed separately."
+Breakfast Gaspé,St-Hubert Cassolette Goat cheese,410,770,48,11,0.5,370,1020,63,5,6,22,,,,,,"Milk, Soy, Wheat","Without a side. Without meat, which is listed separately."
+Breakfast Gaspé,Plain pancakes (3),677,1015,27,6,0.19,235,1694,137,8,49,27,,,,,,"Egg, Milk, Wheat",Without a side.
+Breakfast Gaspé,Strawberry pancakes with cream sugar (2),620,1129,44,31,0.06,194,874,166,6,122,19,,,,,,"Egg, Milk, Wheat",Without a side.
+Breakfast Gaspé,Chocolate banana pancakes (2),568,1376,58,49,0.29,159,1155,196,7,131,21,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Belgian Waffle with Field Berries,616,922,30,11,0.23,20,634,117,11,59,12,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Belgian Waffle with caramelized apples,355,757,31,7,0.06,128,65,109,3.93,71,12,,,,,,"Egg, Milk, Soy, Wheat","Without a side. The page prints 65 mg of sodium, but 634 mg for the waffle with berries."
+Breakfast Gaspé,Breakfast Poutine,703,1520,93,29,2.5,290,2390,122,8,9,47,,,,,,"Milk, Soy, Wheat","Without a side. Without meat, which is listed separately."
+Breakfast Gaspé,Breakfast Poutine Construction,840,1870,120,38,2.5,370,3580,129,8,10,66,,,,,,"Milk, Mustard, Soy, Wheat",Without a side.
+Breakfast Gaspé,Deluxe Breakfast Burger,278,621,39,5,0.19,235,1217,45,3,6,31,,,,,,"Egg, Milk, Mustard, Soy, Wheat",Without a side.
+Breakfast Gaspé,Ham Breakfast Burger,247,470,26,6,0,240,1430,33,1,4,31,,,,,,"Egg, Mustard, Wheat",Without a side.
+Breakfast Gaspé,1 Egg (poached or sunny-side up),54,69,5,1,0,172,57,1,0,0,5,,,,,,,Without a side.
+Breakfast Gaspé,2 Eggs (poached or sunny-side up),107,131,10,3,0,344,115,2,0,0,11,,,,,,,Without a side.
+Breakfast Gaspé,Breakfast Club Sandwich,264,600,32,6,0.4,19,994,63,3,8,15,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,French Toast with maple syrup (2),408,470,15,5,0.1,400,600,60,2,35,25,,,,,,"Gluten, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé,Breakfast wrap (Gaspé),324,620,36,10,0.3,420,1130,49,4,4,28,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Gaspé - Small Extras,Pulled Ham (breakfast extra),90,108,4,1,0,45,675,4,0,1,14,,,,,,,
+Breakfast Gaspé - Small Extras,"Bacon (3 slices, breakfast extra)",24,98,8,3,0,23,435,0,0,0,8,,,,,,,
+Breakfast Gaspé - Small Extras,"Sausages (2, breakfast extra)",76,240,21,6,0,40,560,5,0,0,7,,,,,,"Milk, Wheat, Mustard",
+Breakfast Gaspé - Small Extras,Baked Beans (breakfast extra),90,137,3,1,1.08,0,353,22,4,6,6,,,,,,Mustard,
+Breakfast Gaspé - Small Extras,"Toast (White or Brown bread, breakfast extra)",90,279,11,2,0,0,422,39,2,4,7,,,,,,"Milk, Soy, Wheat",
+Breakfast Gaspé - Small Extras,"Strawberry, raspberry or marmalade spread (2)",19.8,69,0,0,0,0,2,17,0,12,0,,,,,,,
+Breakfast Gaspé - Small Extras,Potatoes (breakfast extra),192,311,9,1,0.13,0,447,53,4,0,4,,,,,,,
+Breakfast Gaspé - Small Extras,Pure Maple Syrup (breakfast extra),60,120,0,0,0,0,5,,0,26,0,,,,,,,The page prints 0 g of carbs but 26 g of sugars; the carbs are left empty.
+Breakfast Gaspé - Small Extras,"Home made bread, white (breakfast extra)",113,260,2.5,0.5,0,0,410,51,2,3,9,,,,,,"Soy, Wheat",
+Breakfast Gaspé - Small Extras,"Meat spread (1, breakfast extra)",25,45,3,1,0,10,180,1,0,0,4,,,,,,,
+Breakfast Madrid,Breakfast Wrap,187,520,30,9,0.3,225,1070,43,2,3,21,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Madrid,Breakfast Wrap BLT,220,530,30,9,0.3,225,1070,44,3,3,22,,,,,,"Egg, Milk, Soy, Wheat",Without a side.
+Breakfast Madrid,Breakfast Burger,176,430,27,7,0.1,225,1030,33,1,4,20,,,,,,"Egg, Milk, Mustard, Soy, Wheat",Without a side.
+Breakfast Madrid,Breakfast Burger BLT,205,430,27,7,0.1,225,1030,34,1,5,20,,,,,,"Egg, Milk, Mustard, Soy, Wheat",Without a side.
+Breakfast Madrid,Grilled Cheese,174,620,39,13,0.5,60,1200,,0,1,22,,,,,,"Egg, Gluten, Milk, Mustard, Soy, Wheat","Without a side. The page prints 4 g of carbs, too few for its bread and its Calories; it's left empty."
+Breakfast Madrid,Breakfast potatoes (Madrid),180,370,26,2,0.2,0,840,33,3,1,3,,,,,,,Without a side.

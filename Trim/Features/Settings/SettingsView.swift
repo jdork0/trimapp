@@ -2,7 +2,7 @@ import GRDBQuery
 import SwiftUI
 import UniformTypeIdentifiers
 
-/// Daily goal, goal weight, a page for each tracker, alcohol, meal slots, week start, theme and
+/// Daily goal, goal weight, a page for each tracker, alcohol, meal slots, everyday meals, week start, theme and
 /// accent colour, export, import and undo, the signing expiry, and factory reset.
 struct SettingsView: View {
     @Environment(AppState.self) private var appState
@@ -33,8 +33,10 @@ struct SettingsView: View {
                 goalSection
                 trackingSection
                 diarySection
-                Section("Appearance") {
+                Section {
                     ThemePicker()
+                } header: {
+                    BoxedSectionHeader { Text("Appearance").fontWeight(.bold) }
                 }
                 dataSection
                 buildSection
@@ -42,10 +44,16 @@ struct SettingsView: View {
                     Section {
                         Text("Canadian Nutrient File unavailable")
                             .foregroundStyle(.secondary)
+                            .boxedRow(isFirst: true, isLast: true)
+                    } header: {
+                        UntitledBoxHeader()
                     }
                 }
                 Section {
                     NavigationLink("About") { AboutView() }
+                        .boxedRow(isFirst: true, isLast: true)
+                } header: {
+                    UntitledBoxHeader()
                 }
                 resetSection
             }
@@ -97,17 +105,20 @@ struct SettingsView: View {
                     .focused($goalFocused)
                 Text("kcal").foregroundStyle(.secondary)
             }
+            .boxedRow(isFirst: true, isLast: false)
             NavigationLink { MacroGoalView(unsaved: $alert) } label: {
                 LabeledContent("Macro goals", value: settings.macroGoals.map { "\($0.protein) / \($0.fat) / \($0.carbs)" } ?? "Off")
                     .accessibilityValue(settings.macroGoals.map {
                         "\($0.protein)% protein, \($0.fat)% fat, \($0.carbs)% carbs"
                     } ?? "Off")
             }
+            .boxedRow(isFirst: false, isLast: false)
             NavigationLink { WeightGoalView(unsaved: $alert) } label: {
                 LabeledContent("Goal weight", value: goalWeightText)
             }
+            .boxedRow(isFirst: false, isLast: true)
         } header: {
-            Text("Goals")
+            BoxedSectionHeader { Text("Goals").fontWeight(.bold) }
         } footer: {
             VStack(alignment: .leading, spacing: 6) {
                 if let goalMessage {
@@ -129,11 +140,15 @@ struct SettingsView: View {
     private var trackingSection: some View {
         Section {
             trackerLink("Exercise", isOn: settings.exerciseMode != .off) { ExerciseSettingsView(unsaved: $alert) }
+                .boxedRow(isFirst: true, isLast: false)
             trackerLink("Weight", isOn: settings.weightEnabled) { WeightSettingsView() }
+                .boxedRow(isFirst: false, isLast: false)
             trackerLink("Nutrients", isOn: settings.nutrientsEnabled) { NutrientVisibilityView(unsaved: $alert) }
+                .boxedRow(isFirst: false, isLast: false)
             Toggle("Track alcohol", isOn: alcoholBinding)
+                .boxedRow(isFirst: false, isLast: true)
         } header: {
-            Text("Tracking")
+            BoxedSectionHeader { Text("Tracking").fontWeight(.bold) }
         } footer: {
             Text("A standard drink is 17.05 mL of pure alcohol, such as a 341 mL beer at 5%.")
         }
@@ -150,6 +165,9 @@ struct SettingsView: View {
     private var diarySection: some View {
         Section {
             NavigationLink("Meal slots") { MealSlotsView() }
+                .boxedRow(isFirst: true, isLast: false)
+            NavigationLink("Everyday meals") { EverydayMealsView() }
+                .boxedRow(isFirst: false, isLast: false)
             Picker("Week starts", selection: weekStartBinding) {
                 Text("7 days ago").tag(WeekStart.rolling)
                 ForEach(WeekStart.weekdays(firstWeekday: Calendar.current.firstWeekday), id: \.self) { start in
@@ -158,8 +176,9 @@ struct SettingsView: View {
                 }
             }
             .redrawnWithAccent()
+            .boxedRow(isFirst: false, isLast: true)
         } header: {
-            Text("Diary")
+            BoxedSectionHeader { Text("Diary").fontWeight(.bold) }
         } footer: {
             Text("The Week tab shows the 7 days ending today, or the calendar week that starts on this day.")
         }
@@ -172,7 +191,7 @@ struct SettingsView: View {
     }
 
     private var dataSection: some View {
-        Section("Data") {
+        Section {
             Button("Export…", action: startExport)
                 .fileExporter(
                     isPresented: $isExporting,
@@ -181,9 +200,11 @@ struct SettingsView: View {
                     defaultFilename: exportFile?.url.lastPathComponent,
                     onCompletion: finishExport,
                     onCancellation: { removeExportFolder() })
+                .boxedRow(isFirst: true, isLast: false)
 
             Button("Import…") { isImporting = true }
                 .fileImporter(isPresented: $isImporting, allowedContentTypes: [.data], onCompletion: startImport)
+                .boxedRow(isFirst: false, isLast: false)
 
             if backup.hasUndoSnapshot {
                 Button("Undo last import", role: .destructive) { isConfirmingUndo = true }
@@ -194,17 +215,24 @@ struct SettingsView: View {
                     ) {
                         Button("Restore", role: .destructive, action: undoImport)
                     }
+                    .boxedRow(isFirst: false, isLast: false)
             }
 
             LabeledContent("Last export", value: lastExportText)
+                .boxedRow(isFirst: false, isLast: true)
+        } header: {
+            BoxedSectionHeader { Text("Data").fontWeight(.bold) }
         }
     }
 
     /// Hidden when the app can't read the date, as in the Simulator.
     @ViewBuilder private var buildSection: some View {
         if let expiry = appState.signingExpiry {
-            Section("This build") {
+            Section {
                 LabeledContent("Signing expires", value: expiry.formatted(date: .abbreviated, time: .omitted))
+                    .boxedRow(isFirst: true, isLast: true)
+            } header: {
+                BoxedSectionHeader { Text("This build").fontWeight(.bold) }
             }
         }
     }
@@ -223,6 +251,9 @@ struct SettingsView: View {
             } message: {
                 Text("Your diary, weight readings, saved foods, meals and recipes will be deleted, and every setting goes back to its default. This can't be undone. If you might want the data back, export it first. Files you've exported are kept.")
             }
+            .boxedRow(isFirst: true, isLast: true)
+        } header: {
+            UntitledBoxHeader()
         } footer: {
             Text("Deletes all your data and puts every setting back to its default.")
         }

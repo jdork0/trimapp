@@ -82,15 +82,21 @@ final class WeightDatabaseTests: XCTestCase {
                 INSERT INTO setting (key, value) VALUES ('health_since', '100');
                 """)
         }
+        // v17 adds columns to `meal`; the ones from before are compared.
+        let columns = try queue.read { db in
+            try Dictionary(uniqueKeysWithValues: String.fetchAll(
+                db, sql: "SELECT name FROM sqlite_master WHERE type = 'table'"
+            ).map { ($0, try db.columns(in: $0).map(\.name).joined(separator: ", ")) })
+        }
         func allRows() throws -> [String: [Row]] {
             try queue.read { db in
                 let tables = try String.fetchAll(db, sql: """
                     SELECT name FROM sqlite_master WHERE type = 'table'
                         AND name NOT IN ('grdb_migrations', 'weight_reading', 'weight_deleted', 'macro_goal_change',
-                            'day_steps', 'sqlite_sequence')
+                            'day_steps', 'everyday_day', 'sqlite_sequence')
                     """)
                 return try Dictionary(uniqueKeysWithValues: tables.map {
-                    ($0, try Row.fetchAll(db, sql: "SELECT * FROM \($0) ORDER BY 1"))
+                    ($0, try Row.fetchAll(db, sql: "SELECT \(columns[$0] ?? "*") FROM \($0) ORDER BY 1"))
                 })
             }
         }
@@ -103,9 +109,11 @@ final class WeightDatabaseTests: XCTestCase {
         try queue.read {
             XCTAssertEqual(try WeightReading.fetchCount($0), 0)
             XCTAssertEqual(try DeletedReading.fetchCount($0), 0)
-            // v15's and v16's tables also start empty.
+            // v15's, v16's and v17's tables also start empty.
             XCTAssertEqual(try MacroGoalHistory.fetch($0).changes, [])
             XCTAssertEqual(try DaySteps.fetchCount($0), 0)
+            XCTAssertEqual(try Int.fetchOne($0, sql: "SELECT count(*) FROM everyday_day"), 0)
+            XCTAssertEqual(try Meal.fetchAll($0).map(\.everydaySlot), [nil])
         }
     }
 

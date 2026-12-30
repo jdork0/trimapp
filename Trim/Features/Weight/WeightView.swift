@@ -26,7 +26,11 @@ struct WeightView: View {
                 } else {
                     Section {
                         WeightHeadline(data: data, today: appState.today)
+                            .boxedRow(isFirst: true, isLast: false)
                         startButton
+                            .boxedRow(isFirst: false, isLast: true)
+                    } header: {
+                        UntitledBoxHeader()
                     }
                     chartSection
                 }
@@ -36,10 +40,14 @@ struct WeightView: View {
                             NavigationLink { WeightReadingsView() } label: {
                                 LabeledContent("All readings", value: data.weighIns.count.formatted())
                             }
+                            .boxedRow(isFirst: true, isLast: !data.hasDeleted)
                         }
                         if data.hasDeleted {
                             NavigationLink("Deleted readings") { DeletedReadingsView() }
+                                .boxedRow(isFirst: data.weighIns.isEmpty, isLast: true)
                         }
+                    } header: {
+                        UntitledBoxHeader()
                     }
                 }
             }
@@ -75,6 +83,9 @@ struct WeightView: View {
             } actions: {
                 Button("Add reading") { sheet = .add }
             }
+            .boxedRow(isFirst: true, isLast: true)
+        } header: {
+            UntitledBoxHeader()
         }
     }
 
@@ -104,12 +115,17 @@ struct WeightView: View {
             .pickerStyle(.segmented)
             .labelsHidden()
             .listRowSeparator(.hidden)
+            .boxedRow(isFirst: true, isLast: false)
             WeightChart(
                 window: data.summary.weight.window(shown, start: start, today: appState.today), kind: .weight)
+                .boxedRow(isFirst: false, isLast: !settings.bodyFatEnabled)
             if settings.bodyFatEnabled {
                 WeightChart(
                     window: data.summary.bodyFat.window(shown, start: start, today: appState.today), kind: .bodyFat)
+                    .boxedRow(isFirst: false, isLast: true)
             }
+        } header: {
+            UntitledBoxHeader()
         }
     }
 }

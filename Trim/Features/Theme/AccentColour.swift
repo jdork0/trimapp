@@ -12,24 +12,28 @@ enum AccentColour {
     /// apart from both: a darker blue nears the ink.
     static let standard = (light: RGB(hex: 0x0066CC), dark: RGB(hex: 0x5CB0FF))
 
-    /// The background of the theme (`LineArt.paper`).
+    /// The paper of the theme (`LineArt.paper`): the background of every screen
+    /// and box when `BoxContrast` is 0.
     static let paper = (light: RGB(hex: 0xF9F9F5), dark: RGB(hex: 0x0E0E0D))
 
-    /// The least contrast with the paper. 4.5 is the usual minimum for text;
+    /// The least contrast with the background. 4.5 is the usual minimum for text;
     /// in the dark, a colour that low looks dull.
     static let leastContrast = (light: 4.5, dark: 7.0)
 
-    /// The colours for light and dark. A picked colour that would be hard to
-    /// read on the paper is darkened or lightened until it isn't.
-    static func pair(for stored: String) -> (light: RGB, dark: RGB) {
-        guard let picked = RGB(string: stored) else { return standard }
+    /// The colours for light and dark. A colour that would be hard to read is
+    /// darkened or lightened until it isn't: in light against the page, which
+    /// is darker than a box, and in dark against a box, lighter than the page.
+    static func pair(for stored: String, boxContrast: Double) -> (light: RGB, dark: RGB) {
+        let picked = RGB(string: stored)
         return (
-            picked.readable(on: paper.light, contrast: leastContrast.light),
-            picked.readable(on: paper.dark, contrast: leastContrast.dark))
+            (picked ?? standard.light).readable(
+                on: BoxContrast.page(boxContrast).light, contrast: leastContrast.light),
+            (picked ?? standard.dark).readable(
+                on: BoxContrast.box(boxContrast).dark, contrast: leastContrast.dark))
     }
 
-    static func color(for stored: String) -> Color {
-        let pair = pair(for: stored)
+    static func color(for stored: String, boxContrast: Double) -> Color {
+        let pair = pair(for: stored, boxContrast: boxContrast)
         return LineArt.dynamic(light: pair.light, dark: pair.dark)
     }
 }
@@ -78,7 +82,7 @@ struct RGB: Equatable {
     /// black (on a light background) or white (on a dark one) that does.
     func readable(on background: RGB, contrast least: Double) -> RGB {
         guard contrast(with: background) < least else { return self }
-        let end: Double = background.luminance > 0.5 ? 0 : 1
+        let end = background.luminance > 0.5 ? RGB(hex: 0x000000) : RGB(hex: 0xFFFFFF)
         var (low, high) = (0.0, 1.0)
         for _ in 0..<20 {
             let middle = (low + high) / 2
@@ -87,8 +91,11 @@ struct RGB: Equatable {
         return mixed(with: end, by: high)
     }
 
-    private func mixed(with end: Double, by part: Double) -> RGB {
-        RGB(red: red + (end - red) * part, green: green + (end - green) * part, blue: blue + (end - blue) * part)
+    /// `part` of the way to `end`, from 0 to 1.
+    func mixed(with end: RGB, by part: Double) -> RGB {
+        RGB(
+            red: red + (end.red - red) * part, green: green + (end.green - green) * part,
+            blue: blue + (end.blue - blue) * part)
     }
 
     private var luminance: Double {
@@ -106,9 +113,11 @@ struct AccentColourPicker: View {
 
     var body: some View {
         ColorPicker("Accent colour", selection: selection, supportsOpacity: false)
+            .boxedRow(isFirst: false, isLast: false)
         if !stored.isEmpty {
             Button("Use the default blue") { stored = "" }
                 .lineArtAction()
+                .boxedRow(isFirst: false, isLast: false)
         }
     }
 
@@ -130,8 +139,11 @@ extension View {
 
 private struct RedrawnWithAccent: ViewModifier {
     @AppStorage(AccentColour.key) private var stored = ""
+    @Environment(\.boxContrast) private var boxContrast
 
     func body(content: Content) -> some View {
-        content.id(stored)
+        // The accent as shown, which the box contrast can change too.
+        let pair = AccentColour.pair(for: stored, boxContrast: boxContrast)
+        content.id(pair.light.string + pair.dark.string)
     }
 }

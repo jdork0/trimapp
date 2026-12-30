@@ -35,32 +35,40 @@ private struct WeekContent: View {
 
     var body: some View {
         let week = data.summary
+        let showsDrinks = week.totalStandardDrinks > 0
+        let showsNutrients = data.settings.nutrientsEnabled && week.countedDays > 0 && data.nutrients != nil
+        // Net against the goal only makes sense when exercise adds to the
+        // budget. The stored choice stays for when it does.
+        let showsPicker = data.settings.exerciseMode == .addsToBudget
         ThemedList {
             Section {
                 WeekAverages(week: week, settings: data.settings)
+                    .boxedRow(isFirst: true, isLast: !showsDrinks && !showsNutrients)
                 // A total for the 7 days, not an average: Canada's guidance
                 // on alcohol counts standard drinks per week. Its own row, so
                 // a divider sets it apart from the averages. Only for a week
                 // with drinks.
-                if week.totalStandardDrinks > 0 {
+                if showsDrinks {
                     Text("Weekly total: \(Format.standardDrinks(week.totalStandardDrinks))")
                         .font(.subheadline)
                         .monospacedDigit()
+                        .boxedRow(isFirst: false, isLast: !showsNutrients)
                 }
                 // A Button, as on Day: its own row, with the average per
                 // counted day.
-                if data.settings.nutrientsEnabled, week.countedDays > 0, data.nutrients != nil {
+                if showsNutrients {
                     Button {
                         showNutrients = true
                     } label: {
                         Label("Nutrients", systemImage: "list.bullet.rectangle")
                     }
+                    .boxedRow(isFirst: false, isLast: true)
                 }
+            } header: {
+                UntitledBoxHeader()
             }
             Section {
-                // Net against the goal only makes sense when exercise adds
-                // to the budget. The stored choice stays for when it does.
-                if data.settings.exerciseMode == .addsToBudget {
+                if showsPicker {
                     Picker("Calories", selection: $calories) {
                         ForEach(WeekCalories.allCases, id: \.self) { calories in
                             Text(calories.label).tag(calories)
@@ -70,12 +78,16 @@ private struct WeekContent: View {
                     .labelsHidden()
                     .ownsHorizontalSwipe()
                     .listRowSeparator(.hidden)
+                    .boxedRow(isFirst: true, isLast: false)
                 }
                 // Dragging across the chart selects a day.
                 WeekChart(
                     summary: week, calories: calories.usable(mode: data.settings.exerciseMode),
                     exerciseMode: data.settings.exerciseMode)
                     .ownsHorizontalSwipe()
+                    .boxedRow(isFirst: !showsPicker, isLast: true)
+            } header: {
+                UntitledBoxHeader()
             } footer: {
                 // Hidden while a goal is set now: a new goal applies from
                 // today, so it can't fill in a past week from when the goal
@@ -90,6 +102,9 @@ private struct WeekContent: View {
                 Section {
                     StepsChart(days: week.rows, steps: data.steps, goal: data.settings.stepGoal)
                         .ownsHorizontalSwipe()
+                        .boxedRow(isFirst: true, isLast: true)
+                } header: {
+                    UntitledBoxHeader()
                 }
             }
             Section {
@@ -102,7 +117,12 @@ private struct WeekContent: View {
                         .accessibilityAddTraits(.isButton)
                         .accessibilityHint("Opens this day")
                         .accessibilityAction { open(row.date) }
+                        // Newest first.
+                        .boxedRow(
+                            isFirst: row.date == week.rows.last?.date, isLast: row.date == week.rows.first?.date)
                 }
+            } header: {
+                UntitledBoxHeader()
             }
         }
         .navigationTitle(title)

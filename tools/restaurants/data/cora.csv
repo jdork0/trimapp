@@ -1,0 +1,283 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Cora Cocktails,"Strawberry, Peach, Pineapple and Dragon Fruit Cora Cocktail",,150,0.2,0,0,0,15,40,5,30,0,45,440,0,,,,
+Cora Cocktails,"Strawberry, Peach and Mango Cora Cocktail",,180,0.2,0,0,0,10,40,5,35,0,40,450,0,,,,
+Cora Cocktails,"Strawberry, Blueberry, Pineapple and Blackberry Cora Cocktail",,160,0.4,0,0,0,10,40,5,30,0,50,370,0,,,,
+Cora Cocktails,"Strawberry, Mango, Pineapple and Raspberry Cora Cocktail",,180,0.1,0,0,0,15,40,5,30,0,45,340,0,,,,
+Cora Cocktails,"Strawberry, Mango, Banana and Dragon Fruit Cora Cocktail",,190,0.1,0,0,0,10,45,5,35,0,35,340,0,,,,
+Cora Cocktails,"Mango, Pineapple and Banana Cora Cocktail",,240,0.2,0.1,0,0,15,60,5,50,0,40,290,0,,,,
+Cora Cocktails,"Peach, Mango and Pineapple Cora Cocktail",,220,0.4,0,0,0,10,45,5,45,0,35,540,0,,,,"The guide rounds carbs, fibre and sugars to 5 or 10 g, so they don't quite add up."
+Smoothies,Raspberry Pina Colada Smoothie,,320,5,3.5,0,10,100,60,5,45,5,170,410,0,,,,
+Smoothies,Sweet Peach Smoothie,,250,3,2,0,10,90,50,5,50,5,210,340,0,,,,"The guide rounds carbs, fibre and sugars to 5 or 10 g, so they don't quite add up."
+Smoothies,Mango-Banana Smoothie,,250,3,2,0,10,80,50,0,40,5,230,440,0,,,,
+Smoothies,Strawberry-Banana Smoothie,,220,2.5,1.5,0,10,70,50,5,40,5,210,400,0,,,,
+Smoothies,Kale-Mango Smoothie,,320,4,2,0,10,110,70,5,50,10,340,740,0,,,,
+Refreshing Beverages,Watermelon with Sparkling Water,,50,0,0,0,0,0,15,0,10,0,5,10,0,,,,
+Refreshing Beverages,Watermelon with Lemonade,,60,0.1,0,0,0,5,15,0,15,0,5,25,0,,,,
+Refreshing Beverages,Lime with Sparkling Water,,45,0,0,0,0,0,10,0,10,0,5,10,0,,,,
+Refreshing Beverages,Lime with Lemonade,,60,0.1,0,0,0,5,15,0,15,0,5,25,0,,,,
+Refreshing Beverages,Cherry with Sparkling Water,,60,0,0,0,0,0,15,0,15,0,5,10,0,,,,
+Refreshing Beverages,Cherry with Lemonade,,70,0.1,0,0,0,5,15,0,15,0,5,25,0,,,,
+Refreshing Beverages,Blue Raspberry with Sparkling Water,,50,0,0,0,0,0,10,0,10,0,5,10,0,,,,
+Refreshing Beverages,Blue Raspberry with Lemonade,,60,0.1,0,0,0,5,15,0,15,0,5,25,0,,,,
+Beverages,Orange Juice,,180,0.5,0.1,0,0,15,45,0,35,5,40,710,0,,,,
+Beverages,Hot Chocolate,,120,3.5,3,0.1,5,150,20,0,20,0,35,200,0,,,,
+Coffee,Regular Coffee,,0,0,0,0,0,0,0,0,0,0,0,5,0,,,,
+Coffee,Espresso,,0,0,0,0,0,0,0,0,0,0,0,10,0,,,,
+Coffee,Cappuccino,,60,2.5,1.5,0.1,10,50,5,0,5,5,130,160,0,,,,
+Coffee,Cappuccino Bowl,,130,5,3,0.2,20,120,10,0,15,10,300,360,0,,,,"The guide rounds carbs, fibre and sugars to 5 or 10 g, so they don't quite add up."
+Coffee,Mochaccino,,140,6,3.5,0.2,25,110,20,0,15,5,150,230,0,,,,
+Coffee,Mochaccino Bowl,,260,10,6,0.3,40,210,35,0,30,10,300,460,0,,,,
+Coffee,Latte,,70,3,2,0.1,10,70,5,0,5,5,170,210,0,,,,
+Coffee,Latte Bowl,,130,5,3.5,0.2,20,120,15,0,15,10,310,380,0,,,,
+Coffee,Canadian Maple Latte,,160,4,2.5,0.2,15,70,25,0,25,5,180,250,0,,,,
+Coffee,Canadian Maple Latte Bowl,,310,8,5,0.3,30,130,50,0,45,10,350,480,0,,,,
+Coffee,Vanilla Coffee Flavour (add-on),,50,0,0,0,0,0,15,0,15,0,0,0,0,,,,
+Coffee,Caramel Coffee Flavour (add-on),,50,0,0,0,0,0,15,0,15,0,0,0,0,,,,
+Coffee,Cookies and Cream Coffee Flavour (add-on),,50,0.1,0,0,0,0,10,0,10,0,0,0,0,,,,
+Coffee,Toasted Hazelnut Coffee Flavour (add-on),,50,0,0,0,0,0,15,0,15,0,0,0,0,,,,
+Coffee,Iced Cappuccino,,390,18,11,0.2,50,80,50,0,45,5,170,230,0,,,,
+Coffee,Iced Mochaccino,,160,4.5,3.5,0.1,10,200,25,0,20,5,140,340,0,,,,
+Coffee,Iced Coffee,,60,2.5,1.5,0.1,10,45,5,0,5,5,110,140,0,,,,
+Coffee,Tea,,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,
+Coffee,Herbal Tea,,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,
+Mocktails,Spicy Peach Margarita (mocktail),,120,0.3,0.1,0,0,460,30,0,25,0,25,130,0,,,,
+Mocktails,Strawberry Daiquiri (mocktail),,110,0.1,0,0,0,10,25,0,25,0,20,100,0,,,,
+Mocktails,Cora Caesar (mocktail),,120,5,2,0,15,1450,15,0,10,5,50,380,0,,,,
+Fresh Fruit,Kale-Mango Smoothie Bowl,,660,15,7,0,15,150,120,15,80,15,460,1200,5,,,,
+Fresh Fruit,Large Bowl of Fresh Fruit (without toast),,170,1,0.2,0,0,15,45,5,30,5,40,740,0,,,,"Served with toast, but the values are too low in sodium to include it; bread is listed separately."
+Fresh Fruit,Ode to Oatmeal (without toast),,480,13,6,0.2,35,70,80,5,35,10,160,340,5,,,,"Served with toast, but the values are too low in sodium to include it; bread is listed separately."
+Fresh Fruit,Samira Wake-Up,,430,2,0.3,0,0,35,110,15,80,5,130,1640,0,,,,
+Fresh Fruit,Samira Wake-Up with Cheddar Cheese,,680,21,14,0.5,70,360,110,15,80,20,550,1680,0,,,,
+Fresh Fruit,Yogurt Harvest Crunch,,690,7,2.5,0,10,90,140,10,90,20,430,1400,5,,,,
+French Toast,1990's Harvest French Toast,,1140,43,15,0.1,300,990,160,10,70,35,140,900,5,,,,
+French Toast,Strawberry Avalanche French Toast,,510,11,2.5,0.1,120,420,90,10,50,15,180,660,0,,,,
+French Toast,Brioche for Elise French Toast,,1130,42,19,0.5,230,740,160,10,70,30,270,440,5,,,,
+French Toast,Surprise French Toast with Ham,,590,17,6,0.2,240,800,90,5,40,25,340,1010,5,,,,
+French Toast,Surprise French Toast with Bacon,,660,26,10,0.2,250,740,90,5,40,25,340,910,5,,,,
+Fruit Crêpes,Gourmet Crêpe,,770,34,17,0.5,160,770,90,5,50,25,230,480,5,,,,
+Fruit Crêpes,"Tasty Strawberries Crêpe, Custard",,660,16,7,0.2,140,270,110,10,40,20,330,680,5,,,,
+Fruit Crêpes,"Tasty Strawberries Crêpe, Cocoa-Hazelnut",,870,31,9,0.5,100,270,130,10,70,20,270,1240,5,,,,
+Fruit Crêpes,Banana Blast Crêpe,,1070,31,9,0.5,100,270,180,5,90,20,240,1980,5,,,,
+Fruit Crêpes,"Avril 89 Crêpe, Custard",,760,17,8,0.2,140,280,140,10,60,20,330,1090,5,,,,
+Fruit Crêpes,"Avril 89 Crêpe, Cocoa-Hazelnut",,970,31,9,0.5,100,290,150,10,90,20,270,1660,5,,,,
+Fruit Crêpes,Buckwheat Crêpe (13-inch),,320,8,3,0,90,120,50,5,5,15,150,540,5,,,,
+Fruit Crêpes,Plain Crêpe (13-inch),,360,8,3,0,90,190,60,0,5,15,130,270,5,,,,
+Fruit Crêpes,Cocoa Crêpe (13-inch),,560,14,6,0,130,270,90,5,10,20,200,430,5,,,,
+Pancakes,Triple Chocolate Pancakes,,1470,43,18,0.3,70,2600,250,10,120,25,600,1330,10,,,,
+Pancakes,Strawberry-Banana Pancakes,,1080,17,5,0.2,80,2650,220,10,80,25,600,1330,10,,,,
+Pancakes,Blueberry Fields Pancakes,,870,16,4.5,0.2,80,2650,160,5,45,20,570,460,5,,,,
+Waffles,S'mores Waffle,,1000,32,13,0.3,60,1810,160,5,90,20,340,190,5,,,,
+Waffles,Fresh Fruit Waffle,,790,15,6,0.3,60,1370,150,5,70,15,450,740,5,,,,
+Waffles,Strawberry Waffle,,750,15,6,0.3,60,1360,140,10,60,15,460,430,5,,,,
+Waffles,"Banana, Custard and Salted Caramel Waffle",,1010,18,9,0.3,70,1480,200,10,100,15,450,1150,5,,,,
+Waffles,Banana and Cocoa-Hazelnut Custard Waffle,,990,19,8,0.4,60,1380,190,10,90,20,460,1230,5,,,,
+Savoury Crêpes,Sunshine Panini-Crêpe with Bacon,,870,41,18,0.5,480,800,90,5,35,40,460,1070,5,,,,
+Savoury Crêpes,Sunshine Panini-Crêpe with Ham,,850,35,16,0.5,480,1210,90,5,35,45,470,1260,5,,,,
+Savoury Crêpes,The Boss' Favourite Crêpe,,1250,81,37,1,590,1590,70,5,10,60,760,560,5,,,,
+Savoury Crêpes,Spinach and Cheddar Crêpe,,830,44,27,1,220,770,70,5,10,40,950,640,5,,,,
+Savoury Crêpes,Buckwheat Blessing Crêpe,,1500,88,34,1,230,1820,140,15,40,50,770,2070,5,,,,
+Egg Skillets,Halloumi-Chorizo Sausage Egg Skillet,,1060,73,20,0.5,260,3040,70,10,10,35,570,1450,10,,,,
+Egg Skillets,Montreal Smoked Meat Egg Skillet,,1180,83,27,1,320,2640,60,5,10,50,570,1480,15,,,,
+Egg Skillets,10 Star Egg Skillet,,1190,83,24,0.5,300,2250,70,10,10,45,450,1940,5,,,,
+Egg Skillets,Burger in a Skillet,,1140,83,14,0.5,290,1860,60,5,10,45,220,1650,5,,,,
+Egg Skillets,The Vegetarian Egg Skillet,,940,58,12,0.3,200,1780,80,10,25,25,220,1610,5,,,,
+Sweet'n Salty,Marshmallow Cookie Treat for Justin,,1230,54,11,1,360,1460,170,10,80,25,310,1430,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Mountain of Banana-Chocolate Waffle for Adam,,980,43,8,0.3,370,1360,130,5,50,25,310,1430,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Mountain of Banana-Caramel Waffle for Adam,,990,41,9,0.3,370,1450,140,5,60,25,300,1350,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Paul Wants It All,,850,38,7,0.2,360,1330,110,5,40,25,280,1090,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,The Club's Youngest,,1050,51,10,0.4,410,810,130,5,50,30,210,1770,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Strawberry Avalanche for Fannie,,710,38,6,0.2,400,870,70,5,25,20,150,1020,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Jessica Born in 89,,900,43,10,0.3,420,810,110,5,35,25,250,1240,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Jessica Born in 89 with Cocoa-Hazelnut,,1010,51,10,0.4,410,810,120,5,45,25,220,1530,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Rosemary's Sunday,,960,40,6,0.1,370,2390,130,10,20,30,400,1060,5,,,,"Without the choice of meat or patty, which is listed separately."
+Sweet'n Salty,Louis the Undecided,,1010,51,10,0.4,410,810,120,10,45,25,220,1620,5,,,,"Without the choice of meat or patty, which is listed separately."
+Extras,Pulled Ham (side),,100,3.5,1.5,0,45,640,5,0,0,15,0,640,0,,,,
+Extras,Bacon (side),,240,21,8,0,60,590,0,0,0,15,5,0,0,,,,
+Extras,Ham (side),,200,10,2.5,0,50,1290,10,0,0,20,20,340,0,,,,
+Extras,Sausages (side),,410,38,14,0.1,50,810,10,0,0,10,15,70,0,,,,
+Extras,Turkey Sausages (side),,140,7,1.5,0.1,70,650,5,0,0,15,5,250,0,,,,
+Extras,Black Bean Patty (side),,130,6,2.5,0.1,0,240,10,5,0,5,15,180,0,,,,
+Extras,Plant-Based Breakfast Sausage Patty (side),,180,11,3,0.1,0,390,10,0,0,10,45,270,0,,,,
+Ben et Dictine,Pulled Ham and Asparagus Ben et Dictine (2 eggs),,1320,75,21,0.5,440,2280,120,10,45,50,620,2540,5,,,,
+Ben et Dictine,Prosciutto and Sun-Dried Tomatoes Ben et Dictine (2 eggs),,1250,67,18,0.4,410,2730,130,10,50,40,490,1820,10,,,,
+Ben et Dictine,Smoked Salmon and Avocado Ben et Dictine (2 eggs),,1240,72,16,0.4,400,2180,120,15,40,40,270,2030,5,,,,
+Ben et Dictine,Goat Cheese Ben et Dictine (2 eggs),,1290,78,19,0.5,380,1770,120,10,45,35,320,2220,5,,,,
+Ben et Dictine,Montreal Smoked Meat Ben et Dictine (2 eggs),,1260,75,19,0.5,410,2160,120,10,45,35,280,1980,10,,,,
+Ben et Dictine,Ham Ben et Dictine (2 eggs),,1190,68,16,0.3,400,2300,110,10,40,35,270,1970,5,,,,
+Ben et Dictine,Steak Ben et Dictine with Cheesy and Slightly Spicy Hollandaise,,1300,74,22,0.5,450,1950,110,10,40,50,490,2090,5,,,,
+Ben et Dictine,"Tomatoes, Bacon and Green Onions Ben et Dictine (2 eggs)",,1380,88,24,0.4,430,2220,110,10,45,40,280,1940,5,,,,
+Ben's Duo,Ben's Duo: Louis' Ham Ben,,1200,61,14,0.5,260,1550,140,10,50,30,280,1840,5,,,,
+Ben's Duo,Ben's Duo: Paul's Smoked Salmon and Avocado Ben,,1040,49,10,0.3,220,1920,130,5,45,30,330,1210,5,,,,
+Ben's Duo,Spicy Hollandaise Sauce,,340,30,10,0.2,30,1040,15,0,10,5,100,300,0,,,,
+Teens' Favourites,Breakfast Tacos,,1090,65,17,0.5,260,2770,90,5,20,40,460,1670,5,,,,
+Teens' Favourites,Carnivore Poutine,,1310,85,30,0.5,210,3280,70,5,5,70,820,1630,5,,,,
+Teens' Favourites,Breakfast Poutine,,1460,104,33,1,340,2810,70,10,15,45,690,1670,5,,,,
+Teens' Favourites,THE Club,,1400,86,20,1,180,2690,90,10,10,70,680,1460,5,,,,
+Teens' Favourites,Brunch Burger,,1270,80,24,0.5,490,2160,80,5,15,60,350,1490,10,,,,
+Teens' Favourites,Burrito Crêpe,,1300,72,26,1,510,1870,120,10,15,45,600,1330,5,,,,
+Teens' Favourites,Morning Hot Dogs,,1140,62,19,0.5,220,2640,80,5,5,45,420,1150,5,,,,
+Eggs,Cora's Special (without toast),,1190,73,19,0.2,460,3020,90,5,15,50,260,1180,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,Jo Construction (without toast),,1150,91,26,0.3,610,1970,45,5,10,40,120,960,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,Peggy's Poached (without toast),,460,8,2.5,0.2,180,690,70,5,40,30,320,950,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,"Gargantuan Breakfast, outside Quebec (without toast)",,1290,78,21,0.2,480,3560,90,5,15,60,270,1180,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,"Gargantuan Breakfast, Quebec (without toast)",,1460,80,22,1,480,3780,130,10,30,70,330,1620,10,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,2 Eggs with Potatoes (without toast),,490,33,5,0.1,340,660,35,5,5,15,80,830,0,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately. Without the choice of meat or patty, which is listed separately."
+Eggs,2 Eggs with Fruit (without toast),,330,12,3.5,0.1,340,150,45,5,30,15,80,850,0,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Eggs,Pickle Lovers,,430,26,2,0.1,5,1720,50,5,20,5,70,750,0,,,,
+Extras,Sweet'n Savoury Potatoes (side),,280,15,1,0,0,540,35,5,5,5,40,660,0,,,,
+Eggs,Grated Cheddar Cheese (topping),,160,13,9,0.4,45,220,0,0,0,10,280,30,0,,,,
+Eggs,Caramelized Onions (topping),,80,4,1,0.1,0,35,10,0,5,0,25,150,0,,,,
+Eggs,Mushrooms (topping),,50,5,1,0.1,0,45,0,0,0,0,0,210,0,,,,
+Eggs,"Three Toppings (cheddar, onions and mushrooms)",,280,19,10,0.5,45,280,15,5,5,15,310,390,0,,,,
+Eggs,Poutine Style (topping),,380,31,16,0.4,80,710,5,0,5,15,500,200,0,,,,The topping only: 5 g of carbs is too little to include potatoes.
+Omelettes,Théo Omelette,,890,58,18,0.5,570,1040,50,10,15,35,420,1360,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Théo Omelette (egg whites),,730,42,12,0.5,50,1130,50,10,10,35,360,1200,0,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Western Omelette,,720,45,9,0.3,550,1480,45,5,10,35,140,1280,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Western Omelette (egg whites),,530,25,3,0,35,1510,45,5,10,30,80,1110,0,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Gigi Omelette,,450,15,6,0.4,30,500,60,10,35,30,120,1200,0,,,,"Includes the fresh fruit it's served with, going by the values of the Feast to Share's."
+Omelettes,Smoked Salmon Omelette,,690,45,9,0.4,550,1360,40,5,10,35,130,1000,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Smoked Salmon Omelette (egg whites),,530,28,3,0.2,35,1450,40,5,5,35,70,840,0,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,"Goat Cheese, Tomatoes, Bacon Omelette",,850,61,18,0.5,590,1300,40,5,10,40,150,1040,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,"Goat Cheese, Tomatoes, Bacon Omelette (egg whites)",,680,43,12,0.3,70,1380,40,5,10,35,90,880,0,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,10 Star Omelette,,1090,77,24,1,630,1790,50,5,10,45,460,1480,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,10 Star Omelette (egg whites),,890,56,18,0.5,110,1850,50,5,10,45,390,1320,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Spinach and Cheddar Omelette,,740,52,16,0.5,570,950,40,5,5,30,420,980,5,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Omelettes,Spinach and Cheddar Omelette (egg whites),,570,34,10,0.4,50,1030,40,5,5,30,360,830,0,,,,"Includes potatoes but not the toast, going by the values of the omelettes alone in the Feast to Share; bread is listed separately."
+Crêpomelettes,Spinach and Cheddar Crêpomelette,,1110,69,22,0.5,480,1390,90,5,15,40,540,1260,5,,,,
+Crêpomelettes,Chorizo Sausage and Goat Cheese Crêpomelette,,1220,75,21,0.5,490,2480,100,10,20,45,340,1420,10,,,,
+Crêpomelettes,Western-Cheddar Crêpomelette,,1230,73,23,0.5,510,2090,100,5,20,50,540,1580,5,,,,
+Feast to Share,Potatoes (Feast to Share),,450,29,1.5,0,0,770,45,5,0,5,50,980,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Gigi Omelette (Feast to Share),,280,14,6,0.4,30,480,15,5,5,25,80,460,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Spinach and Cheddar Omelette (Feast to Share),,420,32,15,0.5,560,440,5,0,0,25,380,260,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Théo Omelette (Feast to Share),,570,39,17,0.5,560,530,15,5,5,30,380,630,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Western Omelette (Feast to Share),,400,25,8,0.3,550,960,10,0,5,30,100,550,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Goat Cheese and Bacon Omelette (Feast to Share),,530,42,17,0.5,590,790,5,0,5,35,110,310,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,10 Star Omelette (Feast to Share),,770,57,23,1,620,1280,15,5,5,45,420,750,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,S'mores Waffles (Feast to Share),,440,11,4.5,0.1,15,760,80,0,45,5,170,90,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Fresh Fruit Waffle (Feast to Share),,280,3,0.4,0,0,650,60,5,25,5,150,370,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Strawberry Waffle (Feast to Share),,260,3,0.4,0,0,640,50,5,20,5,150,220,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Cocoa-Hazelnut Waffle (Feast to Share),,380,5,1,0.1,5,650,80,5,35,5,150,620,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Banana and Salted Caramel Waffle (Feast to Share),,390,4.5,1.5,0,10,700,80,5,40,5,140,580,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Plain Pancakes (Feast to Share),,450,6,1,0,35,1680,90,5,15,10,310,290,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Blueberry Fields Pancakes (Feast to Share),,480,7,1,0,35,1680,90,5,20,10,310,290,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Triple Chocolate Pancakes (Feast to Share),,710,20,9,0,35,1680,120,5,45,15,330,320,5,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Pulled Ham (Feast to Share),,100,3.5,1.5,0,45,640,5,0,0,15,0,640,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Ham (Feast to Share),,100,5,1.5,0,25,650,5,0,0,10,10,170,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Bacon (Feast to Share),,120,10,4,0,30,300,0,0,0,5,5,0,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Sausages (Feast to Share),,270,25,9,0.1,35,540,5,0,0,5,10,50,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Turkey Sausages (Feast to Share),,70,3.5,1,0,35,330,0,0,0,10,5,130,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Feast to Share,Plant-Based Breakfast Sausages (Feast to Share),,180,11,3,0.1,0,390,10,0,0,10,45,270,0,,,,One portion as the guide gives it; it doesn't say how many people that is for.
+Breakfast Pizzas,Home Sweet Home Breakfast Pizza,,1280,72,32,0.5,360,2390,90,0,25,60,840,1130,5,,,,
+Breakfast Pizzas,Home Sweet Home Breakfast Pizza with Pizza Sauce,,1140,58,27,0.5,340,2150,90,5,25,60,800,1120,5,,,,
+Breakfast Pizzas,Swicy Halloumi Breakfast Pizza,,1030,48,21,0.5,270,2780,100,5,25,50,810,660,10,,,,
+Breakfast Pizzas,Swicy Halloumi Breakfast Pizza with Hollandaise Sauce,,1170,62,26,1,280,3030,100,5,30,50,850,670,10,,,,
+Breakfast Pizzas,The Vespa Breakfast Pizza,,710,27,10,0.2,220,2050,80,5,15,40,380,350,10,,,,
+Breakfast Pizzas,The Vespa Breakfast Pizza with Hollandaise Sauce,,840,39,14,0.3,240,2280,80,5,20,40,420,360,10,,,,
+Breakfast Pizzas,Peach Treat Breakfast Pizza,,1350,73,38,1.5,190,1440,130,5,60,40,950,520,5,,,,
+Breakfast Pizzas,Salty Sunrise Breakfast Pizza,,850,41,11,0.4,240,1900,80,5,15,45,410,490,5,,,,
+Breakfast Pizzas,Salty Sunrise Breakfast Pizza with Hollandaise Sauce,,890,43,15,0.4,240,2150,80,5,20,45,410,550,5,,,,
+Sandwiches & Co.,2 Avocado Toasts,,750,30,9,0.3,360,1150,100,15,45,25,240,1690,5,,,,
+Sandwiches & Co.,2 Avocado Toasts with Smoked Salmon,,860,37,10,0.4,390,1560,100,15,45,40,240,1690,5,,,,
+Sandwiches & Co.,Smoked Meat Waffle Sandwich with Salad,,930,32,14,0.5,100,4450,120,5,50,40,660,620,20,,,,
+Sandwiches & Co.,Smoked Meat Waffle Sandwich with Potatoes,,1180,51,15,0.5,100,4870,140,5,45,45,640,1020,20,,,,
+Sandwiches & Co.,Smoked Meat Panini with Salad,,950,43,19,1,500,3260,80,5,35,50,540,920,20,,,,
+Sandwiches & Co.,Smoked Meat Panini with Potatoes,,1190,62,19,1,500,3670,100,5,30,60,520,1320,20,,,,
+Sandwiches & Co.,Nacho Grilled Cheese with Salad,,550,23,8,0.4,90,1830,50,10,15,40,360,640,5,,,,
+Sandwiches & Co.,Nacho Grilled Cheese with Potatoes,,800,41,9,0.4,90,2250,70,10,10,40,330,1040,5,,,,
+Sandwiches & Co.,Pizza Grilled Cheese with Salad,,600,25,9,0.3,80,1500,60,5,20,30,410,970,5,,,,
+Sandwiches & Co.,Pizza Grilled Cheese with Potatoes,,820,44,10,0.3,80,1920,80,5,10,35,380,1300,5,,,,
+Sandwiches & Co.,Bagel and Lox with Fruit,,710,19,7,0.5,60,1070,110,10,50,30,130,1050,5,,,,
+Extras,English Cream Cora-Style,,140,7,4,0.2,35,60,15,0,10,5,100,0,0,,,,
+Extras,Hollandaise Sauce,,330,30,10,0.2,30,730,15,0,10,5,100,290,0,,,,
+Extras,Maple Syrup (single portion),,70,0.1,0,0,0,0,20,0,15,0,30,60,0,,,,
+Extras,Salted Caramel,,440,13,9,0.3,50,490,80,0,80,0,90,60,0,,,,
+Extras,Custard,,170,4.5,2.5,0.1,35,70,30,0,20,5,140,0,0,,,,
+Extras,Cocoa-Hazelnut Custard,,380,19,6,0.4,30,100,45,0,40,5,130,400,0,,,,
+Extras,Cocoa-Hazelnut Spread,,790,40,8,1,0,160,100,0,100,10,160,1190,5,,,,
+Extras,Ramekin of Fruit,,80,0.4,0.1,0,0,10,20,0,15,0,25,340,0,,,,
+Extras,1 Egg,,90,7,2,0.1,170,70,0,0,0,5,20,50,0,,,,
+Extras,Canadian Peameal Bacon (side),,120,6,2,0,35,790,0,0,0,15,5,0,0,,,,
+Extras,Potatoes (side),,300,19,1,0,0,510,30,5,0,5,35,660,0,,,,
+Value Menu,Farmer's Breakfast with Pulled Ham (without toast),,570,36,6,0.1,380,1300,35,5,5,30,80,1400,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Bacon (without toast),,650,48,11,0.2,380,1100,30,5,0,25,80,760,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Ham (without toast),,630,41,7,0.2,380,1630,35,5,5,30,90,1020,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Bologna (without toast),,920,68,17,0.2,490,2080,40,5,5,40,190,1090,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Sausages (without toast),,740,58,14,0.2,380,1200,35,5,5,20,90,810,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Turkey Sausages (without toast),,580,38,6,0.2,390,1150,35,5,0,25,80,950,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Farmer's Breakfast with Plant-Based Breakfast Sausage (without toast),,560,38,6,0.2,340,860,35,5,5,20,100,900,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,"Eggs, Fruit and Toast (without the toast)",,340,14,4,0.1,340,170,45,5,30,15,80,850,0,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Good to Go (without toast),,560,39,9,0.4,370,760,35,5,5,20,220,840,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Crêpe Oh La La!,,430,9,4,0.1,80,160,80,5,35,10,190,490,0,,,,
+Value Menu,Tropi-Kale Bowl,,330,7,3.5,0,10,70,60,5,40,10,230,600,0,,,,
+Value Menu,Simply Oatmeal (without toast),,330,8,3.5,0.1,20,45,60,5,20,10,90,250,0,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Morning Sandwich with Bacon,,790,46,13,0.4,240,2030,60,5,5,35,310,980,5,,,,
+Value Menu,Morning Sandwich with Ham,,720,38,10,0.4,230,2090,60,5,5,35,310,1080,5,,,,
+Value Menu,Little Adam (without toast),,970,42,8,0.3,370,1330,130,5,50,25,300,1430,5,,,,"Served with 2 slices of toast, which the values don't include; bread is listed separately."
+Value Menu,Ben Goes to Holland,,760,54,12,0.2,210,1360,50,5,5,20,140,960,5,,,,
+Lunch Menu,Creamy Cauliflower and Leek Soup,,35,3,0.3,0,0,790,0,0,0,0,10,15,0,,,,
+Lunch Menu,Chicken and Red Pepper Soup,,70,3.5,0.5,0,10,2190,5,0,5,5,35,150,0,,,,
+Lunch Menu,Carrot and Cantaloupe Soup,,70,3,0.3,0,0,770,10,0,5,0,25,320,0,,,,
+Lunch Menu,Tomato and Vegetable Soup,,90,2.5,0.4,0,0,1980,15,5,5,5,70,360,0,,,,
+Lunch Menu,Chicken and Noodle Soup,,90,3.5,0.5,0,15,2200,10,0,5,5,35,180,0,,,,
+Lunch Menu,"Beef, Vegetable and Tomato Soup",,80,2.5,0.4,0,5,1990,15,0,5,5,60,400,0,,,,
+Lunch Menu,Beef and Lentil Soup,,90,2.5,0.4,0,5,2010,10,0,5,5,35,300,0,,,,
+Lunch Menu,Minestrone Soup,,130,3.5,1,0,5,2060,20,5,5,5,100,400,0,,,,
+Lunch Menu,Pea Soup,,210,4,0.5,0,5,2230,35,10,5,15,60,80,5,,,,
+Lunch Menu,Italian Panini with Potatoes and Salad,,860,34,8,0.2,60,2250,100,5,10,40,370,1060,0,,,,
+Lunch Menu,Italian Panini with Poutine,,1220,65,24,0.5,150,2920,100,5,10,50,840,1130,0,,,,
+Lunch Menu,Tuna Melt with Potatoes and Salad,,800,42,8,0.4,70,1720,70,10,10,40,340,1220,5,,,,
+Lunch Menu,Tuna Melt with Poutine,,1150,72,24,1,150,2390,70,10,10,50,810,1290,5,,,,
+Lunch Menu,Chicken Melt with Potatoes and Salad,,840,43,8,0.4,130,1410,80,10,10,45,480,1050,5,,,,
+Lunch Menu,Chicken Melt with Poutine,,1190,73,24,1,210,2080,80,10,10,60,950,1120,5,,,,
+Lunch Menu,Midi Dolores with Potatoes and Salad,,1040,70,9,0.4,570,1350,80,10,10,30,210,1200,5,,,,
+Lunch Menu,Midi Dolores with Poutine,,1400,100,25,1,650,2020,80,10,10,45,680,1270,5,,,,
+Lunch Menu,"Lunch Burger, Beef Patty, with Potatoes and Salad",,1030,61,12,0.4,120,1490,80,10,10,45,290,1450,10,,,,
+Lunch Menu,"Lunch Burger, Beef Patty, with Poutine",,1380,92,28,1,200,2160,80,5,10,60,760,1520,5,,,,
+Lunch Menu,"Lunch Burger, Chicken Breast, with Poutine",,1010,59,19,0.5,150,1940,80,5,10,45,560,950,5,,,,
+Lunch Menu,"Lunch Burger, Black Bean Patty, with Potatoes and Salad",,1040,57,12,0.5,35,1710,100,15,15,25,290,1560,5,,,,
+Lunch Menu,"Lunch Burger, Black Bean Patty, with Poutine",,1400,88,28,1,120,2380,100,15,15,40,760,1630,5,,,,
+Lunch Menu,Chicken and Asparagus Skillet with Potatoes and Salad,,960,54,7,0.3,70,1780,90,10,15,35,320,1770,5,,,,
+Lunch Menu,Chicken and Asparagus Skillet with Poutine,,1310,84,23,0.5,160,2450,90,10,15,50,790,1840,5,,,,
+Lunch Menu,Aurélie's Salad,,400,18,9,0.3,240,340,40,5,15,20,390,890,5,,,,
+Lunch Menu,Aurélie's Salad with Chicken Breast,,490,19,9,0.4,290,660,45,5,15,40,390,890,5,,,,
+Lunch Menu,Aurélie's Salad with Smoked Salmon,,820,56,13,1,290,1170,45,5,20,35,420,910,5,,,,
+Lunch Menu,Aurélie's Salad with Tuna,,780,50,12,0.5,290,960,45,10,20,40,420,1080,5,,,,
+Kids' Menu,Kids Orange Juice,,130,0.4,0.1,0,0,10,30,0,25,0,25,500,0,,,,
+Kids' Menu,Kids Apple Juice,,110,0,0,0,0,10,25,0,25,0,30,230,0,,,,
+Kids' Menu,Kids Chocolate Milk,,160,2.5,1.5,0,15,190,30,0,25,5,260,450,0,,,,
+Kids' Menu,Kids Hot Chocolate,,120,3.5,3,0.1,5,150,25,0,20,0,35,200,0,,,,
+Kids' Menu,Kids Milk,,130,5,3,0.2,20,120,10,0,15,10,310,360,0,,,,"The guide rounds carbs, fibre and sugars to 5 or 10 g, so they don't quite add up."
+Kids' Menu,Kids French Toast with Fruit,,270,5,1.5,0.1,60,210,50,5,25,5,80,430,0,,,,The guide lists drinks separately.
+Kids' Menu,Kids Waffle for Austin with Fruit and English Cream,,330,5,1.5,0.1,15,660,70,5,30,5,170,330,0,,,,The guide lists drinks separately.
+Kids' Menu,Kids Pancakes with Fruit,,570,7,1,0,35,1730,120,5,35,15,330,620,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Blueberry Pancakes with Fruit,,600,7,1,0,35,1740,120,5,40,15,340,620,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Chocolate Chip Pancakes with Fruit,,730,16,6,0,35,1730,140,10,50,15,340,620,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Crêpe with Banana and Cocoa-Hazelnut,,580,18,6,0.3,60,150,100,5,50,10,140,1010,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Crêpe with Fruit and Custard,,430,10,5,0.2,80,150,70,5,30,10,170,480,0,,,,The guide lists drinks separately.
+Kids' Menu,Kids Crêpe Filled with Strawberries,,500,18,5,0.3,60,150,70,5,35,10,160,710,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Grilled Cheese,,630,34,8,0.4,30,1460,70,5,5,20,310,830,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Nicky's Panini with Bacon,,510,21,8,0.2,250,630,60,5,20,20,210,590,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids Nicky's Panini with Ham,,500,18,7,0.2,250,840,60,5,20,25,210,680,5,,,,The guide lists drinks separately.
+Kids' Menu,Kids 1 Egg with Bacon and Potatoes (without toast),,510,36,7,0.1,200,880,30,5,5,15,60,730,0,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Bacon and Potatoes (without toast),,600,43,9,0.1,370,960,30,5,5,20,80,780,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 1 Egg with Ham and Potatoes (without toast),,500,32,4.5,0.1,200,1240,35,5,5,20,70,900,0,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Ham and Potatoes (without toast),,570,37,6,0.1,370,1300,35,5,5,25,90,950,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 1 Egg with Pulled Ham and Potatoes (without toast),,510,32,4.5,0.1,210,1240,35,5,5,25,60,1360,0,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Pulled Ham and Potatoes (without toast),,580,36,6,0.1,380,1300,35,5,5,30,80,1420,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 1 Egg with Sausage and Potatoes (without toast),,660,51,12,0.2,210,1120,35,5,5,15,70,780,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Sausage and Potatoes (without toast),,750,58,14,0.2,380,1200,35,5,5,20,90,830,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 1 Egg with Turkey Sausage and Potatoes (without toast),,450,28,3.5,0.1,210,900,35,5,5,20,60,850,0,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Turkey Sausage and Potatoes (without toast),,560,37,6,0.2,380,990,35,5,5,25,80,910,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 1 Egg with Plant-Based Breakfast Sausage Patty and Potatoes (without toast),,480,32,4.5,0.1,170,780,35,5,5,15,80,860,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,Kids 2 Eggs with Plant-Based Breakfast Sausage Patty and Potatoes (without toast),,570,39,6,0.2,340,860,35,5,5,20,100,910,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,"Kids 1 Egg with Bacon, Chocolate Chip Pancake and Potatoes (without toast)",,720,41,9,0.1,210,1430,70,5,15,20,160,820,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,"Kids 2 Eggs with Bacon, Chocolate Chip Pancake and Potatoes (without toast)",,800,48,11,0.1,380,1510,70,5,15,25,190,880,5,,,,"Includes potatoes but not the toast, going by the values of each part; bread is listed separately. The guide lists drinks separately."
+Kids' Menu,"Whole Wheat Bread (1 slice, kids' menu)",,90,1,0.2,0,0,150,15,0,0,5,40,80,0,,,,
+Kids' Menu,"White Bread (1 slice, kids' menu)",,90,1,0.3,0,0,160,15,0,0,5,40,25,0,,,,
+Kids' Menu,"Multigrain Bread (1 slice, kids' menu)",,100,2,0.3,0,0,140,15,0,0,5,40,100,0,,,,
+Kids' Menu,"Rye Bread (1 slice, kids' menu)",,90,1,0.2,0,0,170,15,0,0,5,40,20,0,,,,
+Bread,Whole Wheat Bread (2 slices),,220,2.5,0.5,0,0,370,40,5,5,10,100,190,0,,,,
+Bread,Multigrain Bread (2 slices),,220,4,0.5,0,0,310,40,5,5,10,90,230,0,,,,
+Bread,White Bread (2 slices),,170,2,0.5,0,0,320,35,0,5,5,80,50,0,,,,
+Bread,Rye Bread (2 slices),,170,1.5,0.4,0,0,340,35,0,0,5,80,40,0,,,,
+Bread,Gluten-Free Multigrain Bread (2 slices),,80,1,0.1,0,0,180,15,0,0,0,15,30,0,,,,

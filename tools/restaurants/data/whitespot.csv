@@ -1,0 +1,127 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Breakfast,5 Grain Oatmeal (Mixed Fruit),501,500,9,0.5,0,0,210,97,16,60,9,,,,24,11,,
+Breakfast,Big Denver Omelette,418,640,48,14,0.5,775,1050,10,1,5,44,,,,45,30,,"The item only, without a side."
+Breakfast,Braised Beef Benny,257,490,35,15,0.5,350,860,17,1,2,25,,,,15,35,,"The item only, without a side."
+Breakfast,Charred Tomato & Spinach Benedict,429,610,42,13,1,395,1130,33,3,8,20,,,,20,40,,"The item only, without a side."
+Breakfast,Cheesesteak Hash (No Toast),542,1014,71,29,1.8,573,2163,48,3,9,47,,,,57,26,,
+Breakfast,Classic Benedict,264,471,27,12,0.6,419,1199,32,1,2,25,,,,23,20,,"The item only, without a side."
+Breakfast,"Nat's Hearty Breakfast With Toast (No Smashbrown Potatoes, No Protein)",210,478,21,7,0.3,387,628,51,0,2,23,,,,12,32,,
+Breakfast,Back Bacon (3 Slices),60,60,3,0,0,15,770,0,0,0,10,,,,0,0,,
+Breakfast,Bacon (4 Slices),25,121,10,3,0,28,399,0,0,0,9,,,,0,2,,
+Breakfast,Sausage (3 Links),171,420,36,12,0,90,1050,6,0,0,21,,,,6,12,,
+Breakfast,Nat's Pancakes (Strawberry Topping & Whipped Cream),434,730,10,4,0,25,1680,145,2,60,17,,,,20,40,,
+Breakfast,Nat's Waffle (Strawberry Topping & Whipped Cream),362,590,9,4,0,20,1260,118,2,53,13,,,,15,30,,
+Breakfast,Prawn & Avocado Bowl,454,830,57,20,0.5,535,1280,42,8,4,31,,,,15,35,,"The item only, without a side."
+Breakfast,The BC Sunny Start,243,581,34,10,0.4,234,1072,49,1,13,25,,,,23,21,,"The item only, without a side."
+Breakfast,The BC Sunny Start (Without Sauce),210,461,23,9,0.3,225,817,44,1,9,24,,,,22,20,,
+Breakfast,Turkey & Avocado Breakfast Wrap (Pico de Gallo),424,970,61,19,0.5,435,1720,59,5,2,42,,,,24,99,,
+On the Side,Side of Smashbrown Potatoes,113,324,22,2,0.5,64,282,32,0,3,3,,,,1,4,,
+On the Side,Shredded Hashbrowns,50,220,7,4.5,0,20,420,32,2,0,2,,,,25,0,,
+On the Side,Side of Fruit,170,82,0.2,0,0,0,1,22,4,16,1,,,,3,2,,
+On the Side,Side of Scrambled Eggs,122,215,17,4,0.2,444,255,1,0,1,14,,,,7,14,,
+On the Side,Egg Whites,113,57,0,0,0,0,181,0,0,0,11,,,,0,0,,
+On the Side,English Muffin (Buttered),72,191,7,4,0.2,15,306,28,1,1,5,,,,15,10,,
+On the Side,"White Toast (2 Slices, Buttered)",114,362,15,8,0.5,31,531,50,0,2,10,,,,6,22,,
+On the Side,"Sourdough Toast (2 Slices, Buttered)",114,362,13,8,0.5,31,651,52,0,2,8,,,,8,24,,
+On the Side,"Multigrain Toast (2 Slices, Buttered)",124,388,17,8,0.5,31,487,53,7,1,9,,,,7,18,,
+Snack & Share,Bacon & Creamy Dill Perogies,309,530,25,9,0,25,1140,67,4,6,14,,,,10,19,,
+Snack & Share,Chicken Wings (No Sauce),300,609,42,12,0.3,328,1698,0,0,1,58,,,,5,12,,
+Snack & Share,Clam Chowder (10 fl oz Bowl),345,276,9,0,0,52,724,28,3,7,21,,,,7,103,,
+Snack & Share,Crackers (1 Pack),6,25,0.5,0.2,0.3,0,45,5,0.2,0,1,,,,0,2,,"The guide's fat, carbs and protein add up to slightly more than the 6 g it prints, likely from rounding."
+Snack & Share,Coconut Prawns (Pineapple Sambal),207,370,17,15,0,70,1350,40,2,16,13,,,,6,10,,
+Snack & Share,Crispy Tofu,216,570,45,7,0.2,10,700,16,7,6,30,,,,50,60,,
+Snack & Share,Dippin' Chicken (No Sauce),217,450,18,2,0,67,917,28,7,8,35,,,,1,13,,
+Snack & Share,Half Caesar Salad,136,243,18,3,0,27,409,14,2,1,6,,,,11,34,,
+Snack & Share,Mini Yorkies,218,410,21,9,0.2,70,560,34,3,3,18,,,,7,30,,
+Snack & Share,Onion Rings (No Sauce),205,610,38,2.5,1,0,650,63,2,5,7,,,,0,6,,
+Snack & Share,Southwest Chicken Quesadilla,296,700,26,10,0.1,105,2220,57,3,3,57,,,,48,88,,"The item only, without a side."
+Snack & Share,Sour Cream,28,42,3,3,0.1,8,17,8,0.1,0.1,2,,,,3,0,,"The guide prints 42 Calories, but its fat, carbs and protein add up to about 67; the 8 g of carbs looks too high."
+Snack & Share,Pico de Gallo,60,15,0,0,0,0,300,3,0,2,0,,,,1,3,,
+Snack & Share,Sweet Potato Fries (No Sauce),304,671,38,1,0.1,0,538,78,10,30,7,,,,7,7,,
+Snack & Share,The Spot's Poutine,374,585,35,12,0.9,60,1033,48,4,2,20,,,,46,12,,
+Snack & Share,The Spot's Zoo Sticks (No Sauce),456,786,28,2,0.1,0,701,102,9,9,29,,,,15,48,,
+Snack & Share,Veggie Beef Soup (10 fl oz Bowl),306,138,4,1,0,13,975,23,3,3,6,,,,5,5,,
+Snack & Share,Honey Mustard (1.5 fl oz),45,225,20,2,0,,315,12,0,5,0,,,,0,0,,The guide prints 26 mg of cholesterol in one table and 23 mg in another; it's left empty.
+Snack & Share,Plum Sauce (1.5 fl oz),43,71,0,0,0,0,213,18,0,12,1,,,,1,0,,
+Snack & Share,Chipotle Mayo (1.5 fl oz),45,300,33,3,0,15,120,3,0,3,0,,,,0,30,,
+Snack & Share,Zoo Dip (1.5 fl oz),40,94,9,3,0,19,81,1,0,1,0.4,,,,2,8,,
+Snack & Share,Frank's Red Hot (1.5 fl oz),45,0,0,0,0,0,1710,0,0,0,0,,,,0,0,,
+Sandwiches & More,Chicken Caesar Wrap,350,681,34,5,0.1,100,1806,57,5,4,40,,,,32,58,,"The item only, without a side."
+Sandwiches & More,Nat's Loaded Beef Dip,393,700,25,14,0,45,3020,70,2,0,44,,,,30,50,,"The item only, without a side."
+Sandwiches & More,Nat's Original Beef Dip,362,560,14,8,0,20,2790,66,2,0,38,,,,8,45,,"The item only, without a side."
+Sandwiches & More,The White Spot Club Sandwich,372,889,45,6,0.3,27,1953,85,3,9,38,,,,11,41,,"The item only, without a side."
+Sandwiches & More,The White Spot Club Sandwich (Without Sauce),295,555,12,1,0,0,1339,78,1,5,36,,,,10,39,,
+Sandwiches & More,Toasted Shrimp Sandwich,297,578,26,4,0.2,174,1579,54,3,8,32,,,,15,26,,"The item only, without a side."
+Sandwiches & More,Toasted Shrimp Sandwich (Without Sauce),252,361,4,1,0,156,1237,50,2,6,31,,,,15,25,,
+Sandwiches & More,Half Spot Salad,75,104,10,0.7,0,0,150,4,0.9,2,2,,,,3,4,,
+Sandwiches & More,Fries & Coleslaw Platter Side (Sandwiches & More),292,444,26,2,0.1,5,234,49,6,7,6,,,,2,21,,
+Our Famous Burgers,Avocado Impossible Burger,352,600,31,12,0.1,20,970,55,3,11,29,,,,20,120,,"The item only, without a side."
+Our Famous Burgers,"Avocado Impossible Burger (Vegan: Gluten Friendly Bun, No Ranch)",313,520,10,0,0,0,800,54,8,9,23,,,,20,35,,"The guide prints 520 Calories, but its fat, carbs and protein add up to about 400."
+Our Famous Burgers,Bacon Cheddar Bigger Burger,363,1076,72,22,0.5,167,1218,55,2,11,49,,,,24,38,,"The item only, without a side."
+Our Famous Burgers,BC Chicken Burger,375,791,41,9,0.5,112,1214,58,3,12,44,,,,24,25,,"The item only, without a side."
+Our Famous Burgers,Brie & Mushroom Veggie Burger,431,840,50,11,0.5,65,1100,76,7,14,28,,,,35,30,,"The item only, without a side."
+Our Famous Burgers,Crispy Fish Burger,339,650,35,5,0.4,60,1030,62,2,15,29,,,,10,40,,"The item only, without a side."
+Our Famous Burgers,Double Double Burger,420,1218,82,28,0.7,222,1720,60,2,11,57,,,,31,44,,"The item only, without a side."
+Our Famous Burgers,Pacific Northwest Steelhead Burger,315,689,38,5,0.3,84,711,52,2,9,35,,,,9,32,,"The item only, without a side."
+Our Famous Burgers,Monty Mushroom Bigger Burger,379,1040,69,22,0.3,165,890,56,3,12,46,,,,24,39,,"The item only, without a side."
+Our Famous Burgers,Tex Mex Chicken Burger,418,1100,61,14,0.5,155,2230,77,2,18,43,,,,25,70,,"The item only, without a side."
+Our Famous Burgers,The Legendary Burger,238,781,49,13,0.3,104,850,53,2,10,29,,,,8,32,,"The item only, without a side."
+Our Famous Burgers,Classic Plate (Sides Only),287,414,28,4,0.1,72,526,31,3,5,11,,,,14,43,,What a Classic Plate adds to a burger; the guide doesn't say what the sides are.
+Our Famous Burgers,Coleslaw (1 Scoop),76,110,9,0.7,0,5,69,7,2,5,1,,,,3,9,,
+Our Famous Burgers,Fries,217,334,17,1,0.1,0,165,42,4,2,5,,,,3,12,,
+Our Famous Burgers,Side of Mashed Potatoes,435,405,15,9,0.3,49,585,69,8,10,12,,,,13,16,,
+Our Famous Burgers,Cheese Topping (1 Slice),21,69,5,3,0,16,357,2,0,0.1,4,,,,11,0,,
+Our Famous Burgers,Bacon Topping (2 Slices),13,60,5,2,0,17,199,0,0,0,4,,,,0,0,,
+Our Famous Burgers,Sautéed Mushrooms Topping,28,17,1,0.6,0,3,8,1,0.4,0.7,1,,,,0,1,,
+Our Famous Burgers,Gravy,130,38,0.9,0.6,0,0,608,6,0,0,2,,,,0,0,,
+Our Famous Burgers,Gluten Friendly Bun,80,210,5,0.5,0,0,310,42,3,6,1,,,,4,4,,
+Our Famous Burgers,Triple O Sauce (1.5 fl oz),50,223,22,3,0.2,18,348,6,0.6,4,0.7,,,,1,11,,
+Pirate Paks,Pirate Chicken Tenders,130,270,10.9,1,0,40,550,17,4,5,21,,,,0,6,,
+Pirate Paks,Pirate Fish,101,106,2,0.2,0,44,238,5,0,0,15,,,,1,2,,
+Pirate Paks,Pirate Grilled Cheese,140,353,17,10,0.4,48,1160,34,0,2,14,,,,28,1,,
+Pirate Paks,Pirate Hook Bacon (With Fruit & Toast),195,298,12,4,0.1,194,414,36,2,9,14,,,,7,17,,
+Pirate Paks,Pirate Hook Sausage (With Fruit & Toast),246,408,21,8,0.1,224,664,38,2,9,19,,,,9,21,,
+Pirate Paks,Pirate Hamburger,242,780,49,13,0.3,104,900,53,2,10,29,,,,7,32,,
+Pirate Paks,Pirate Mac & Cheese,285,450,17,8,0.5,35,440,61,2,6,17,,,,20,6,,
+Pirate Paks,Pirate Pak Apple Slices (3 oz),85,40,0.1,0,0,0,3,10,0,10,0.3,,,,0,0,,
+Pirate Paks,Pirate Pak Chocolate Gold Coin,5,26,1,0.9,0,0.9,6,3,0.1,3,0.4,,,,0,0,,
+Pirate Paks,Pirate Pak French Fries (3 oz),93,143,7,0.5,0,0,67,18,2,1,2,,,,1,5,,
+Pirate Paks,Pirate Pak Grapes (3 oz),85,59,0.1,0,0,0,2,15,0.8,13,0.6,,,,1,2,,
+Pirate Paks,Pirate Caesar Salad,68,122,9,2,0,14,205,7,0.9,0.5,3,,,,5,17,,
+Pirate Paks,Pirate Tossed Salad,59,63,5,0.4,0,5,49,3,0.7,2,1,,,,2,8,,
+Pirate Paks,Pirate Pak Steamed Broccoli (3 oz),85,35,1,0.4,0,2,35,6,2,1,2,,,,4,3,,
+Pirate Paks,Pirate Pak Steamed Carrots (3 oz),86,40,0.8,0.4,0,2,65,8,2,1,0.8,,,,3,1,,
+Pirate Paks,Pirate Pak Sweet Potato Fries (3 oz),130,307,19,0.7,0.1,0,199,33,4,13,3,,,,3,3,,"The guide says 3 oz, but gives the weight as 130 g."
+Pirate Paks,Pirate Pak Veggies & Dip (With Zoo Dip),98,81,6,2,0,12,96,5,1,3,0.8,,,,4,6,,
+Greens,Caesar Salad (No Bread),273,487,37,6,0.1,54,819,28,4,2,12,,,,21,67,,
+Greens,Southwest Chicken Salad,692,1100,81,17,0.2,145,2160,55,14,15,42,,,,35,90,,
+Greens,Thai Chicken Salad,550,550,31,11,0.2,80,1520,36,8,21,31,,,,12,19,,
+Greens,The Spot's Salad (No Bread),155,231,21,2,0,0,308,11,2,6,4,,,,7,9,,
+Greens,Chargrilled Chicken,114,134,3,0.7,0,73,170,0.1,0,0,24,,,,1,2,,
+Greens,Baked Steelhead,147,290,19,5,0,70,280,0,0,0,28,,,,4,4,,
+Greens,Garlic Prawns,139,220,15,6,0,260,590,0,0,0,21,,,,,,,"The guide prints 10% calcium and 15% iron in two tables, but 8% and 11% in another; they're left empty."
+Pasta & Bowls,Chicken Parmesan,799,1320,50,12,0,145,2980,145,9,10,64,,,,38,42,,
+Pasta & Bowls,Spinach & Mushroom Fettuccine Alfredo (No Bread),499,1420,73,43,3.5,175,1040,156,8,17,40,,,,45,50,,
+Pasta & Bowls,Prawn Panang Curry,672,720,25,21,0,330,1260,88,3,13,41,,,,14,25,,
+Pasta & Bowls,Spaghetti Bolognese (No Bread),757,1040,43,19,1.5,90,1660,124,10,17,35,,,,35,50,,
+Pasta & Bowls,Teriyaki Chicken Rice Bowl,841,950,11,1.5,0,80,2880,161,5,54,51,,,,0,50,,
+Pasta & Bowls,Side of Garlic Bread (With Garlic Butter),70,196,6,4,0.2,15,381,29,1,0.5,6,,,,1,15,,
+Spot Classics,Baby Back Ribs (Full Rack),834,2570,175,59,0.1,630,3450,109,3,41,133,,,,25,90,,Includes the sauce it's cooked with and the sauce on the side.
+Spot Classics,Baby Back Ribs (Half Rack),547,1550,98,31,0.1,320,2290,93,3,27,72,,,,15,60,,Includes the sauce it's cooked with and the sauce on the side.
+Spot Classics,Cajun Chicken Dinner,555,1000,68,24,0.3,190,2470,47,6,11,48,,,,20,50,,
+Spot Classics,Cajun Chicken & Ribs,733,1900,121,36,0.3,430,3400,93,3,27,108,,,,15,70,,
+Spot Classics,"Chicken, Broccoli & Cheese (With Rice)",673,1323,81,21,1,95,1876,100,3,5,49,,,,33,34,,
+Spot Classics,Fish & Chips (With Fries & Coleslaw),477,1140,62,15,0.3,85,770,100,2,7,47,,,,10,50,,
+Spot Classics,Tartar Sauce (Side),38,190,20,1.5,0,15,210,3,0,0,1,,,,0,20,,
+Spot Classics,Oven Roasted Salmon,526,720,45,17,0.1,135,1590,36,6,5,42,,,,12,14,,
+Spot Classics,Traditional Turkey Dinner,856,870,28,14,0,160,3310,100,9,31,56,,,,0,35,,
+Spot Classics,Fries & Coleslaw Platter Side (Spot Classics),292,418,23,2,0.1,4,289,48,6,6,6,,,,6,14,,
+Spot Classics,Garlic Mushrooms,133,150,15,6,0,25,370,4,1,2,4,,,,1,4,,
+Desserts,Apple Pie (With Ice Cream),417,1040,47,23,0.1,20,440,152,4,87,9,,,,0,30,,
+Desserts,Chocolate Lava Cake,257,700,36,10,0.1,45,480,86,2,61,8,,,,10,50,,
+Desserts,Peanut Butter Fudge Cheesecake,186,740,54,22,0.4,175,230,60,1,53,10,,,,8,19,,
+Desserts,Pumpkin Pie,272,820,47,22,0,15,610,96,3,43,10,,,,10,20,,
+Desserts,White Spot Berry Cheesecake (With Strawberry Topping & Whipped Cream),282,890,47,27,1,195,690,108,2,60,11,,,,10,8,,
+Beverages,"Coca-Cola, Coke or Soda (12 fl oz)",360,210,0,0,0,0,68,59,0,59,0,,,,1,0,,
+Beverages,Nat's Best Shake in Town (Small),194,288,14,9,0.4,51,102,35,0,29,3,,,,19,0,,
+Beverages,Nat's Best Shake in Town (Large),411,648,28,17,0.8,100,204,90,0,75,6,,,,38,0,,

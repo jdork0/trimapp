@@ -2,13 +2,13 @@ import SwiftUI
 
 /// One meal slot on the Day screen: its entries, then its drinks, kcal and
 /// macro subtotals (drinks included), Add button and a menu with "Copy from
-/// another day…", "Add drink…" (with alcohol tracking on), "Save as meal…"
-/// and, with nutrient tracking on, "Nutrients".
+/// another day…", "Add drink…" (with alcohol tracking on), "Save as meal…",
+/// "Save as everyday meal" and, with nutrient tracking on, "Nutrients".
 /// Long-pressing an entry offers "Move to" another visible slot; a drink
 /// changes slot in its form instead.
 ///
 /// A hidden slot takes no new entries or drinks: it has no Add button, no
-/// "Copy from another day…" and no "Add drink…". Its entries can still be
+/// "Copy from another day…", no "Add drink…" and no "Save as everyday meal". Its entries can still be
 /// edited, moved out, deleted and saved as a meal, and its drinks edited
 /// and deleted.
 ///
@@ -30,6 +30,8 @@ struct SlotSection: View {
     /// Nil hides "Nutrients" (nutrient tracking off).
     let onNutrients: (() -> Void)?
     let onSaveAsMeal: () -> Void
+    /// Nil hides "Save as everyday meal" (a hidden slot).
+    let onSaveAsEveryday: (() -> Void)?
     let onEditDrink: (DrinkEntry) -> Void
     let onDeleteDrink: (DrinkEntry) -> Void
     /// Nil hides "Add drink…" (alcohol tracking off, or a hidden slot).
@@ -101,6 +103,10 @@ struct SlotSection: View {
                         }
                         Button("Save as meal…", action: onSaveAsMeal)
                             .disabled(entries.isEmpty)
+                        if let onSaveAsEveryday {
+                            Button("Save as everyday meal", action: onSaveAsEveryday)
+                                .disabled(entries.isEmpty)
+                        }
                         if let onNutrients, hasItems {
                             Button("Nutrients", action: onNutrients)
                         }

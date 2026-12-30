@@ -33,6 +33,8 @@
 //     Simulator with `VACUUM INTO`.
 //   * v16 (steps): 2026-12-26, when v16.sqlite was saved from the Simulator
 //     with `VACUUM INTO`.
+//   * v17 (everyday meals): 2026-12-30, when v17.sqlite was saved from the
+//     Simulator with `VACUUM INTO`.
 // * `eraseDatabaseOnSchemaChange` is never turned on.
 // * Each new schema version adds a saved export of that version to
 //   TrimTests/Fixtures/exports/.
@@ -548,6 +550,29 @@ enum Migrations {
                     steps INTEGER NOT NULL CHECK (steps >= 0),
                     everyday_steps INTEGER NOT NULL CHECK (everyday_steps BETWEEN 0 AND steps),
                     kcal_per_step REAL NOT NULL CHECK (kcal_per_step >= 0)
+                );
+                """)
+        }
+
+        // Everyday meals: a list of foods for each meal slot, logged there once
+        // a day. A list is a `meal` with `everyday_slot` set, one per slot, and
+        // goes when its slot is deleted. `fills_missed_days` also adds it to
+        // days Trim wasn't opened. `everyday_day` holds the dates each list has
+        // handled, whether or not anything was logged, so an entry the user
+        // deleted isn't added again.
+        migrator.registerMigration("v17") { db in
+            try db.execute(sql: """
+                ALTER TABLE meal ADD COLUMN everyday_slot TEXT
+                    REFERENCES meal_slot(key) ON DELETE CASCADE
+                    CHECK (everyday_slot IS NULL OR recipe_food_id IS NULL);
+                ALTER TABLE meal ADD COLUMN fills_missed_days INTEGER NOT NULL DEFAULT 0
+                    CHECK (fills_missed_days IN (0, 1));
+                CREATE UNIQUE INDEX meal_on_everyday_slot ON meal(everyday_slot);
+
+                CREATE TABLE everyday_day (
+                    meal_id INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE,
+                    date TEXT NOT NULL,
+                    PRIMARY KEY (meal_id, date)
                 );
                 """)
         }

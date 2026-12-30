@@ -7,6 +7,9 @@ import GRDB
 /// A recipe is stored the same way, with a number of servings and a linked
 /// food that holds the values of one serving. It is logged as that food, so
 /// it becomes one entry. `AppDatabase` keeps the food's values up to date.
+///
+/// So is a slot's everyday list, which isn't shown among the saved meals
+/// (`AppDatabase.addEverydayMeals`).
 struct Meal: Codable, Hashable, Identifiable, Sendable {
     var id: Int64?
     var name: String
@@ -17,6 +20,10 @@ struct Meal: Codable, Hashable, Identifiable, Sendable {
     var recipeFoodId: Int64?
     /// Set only for recipes.
     var servings: Double?
+    /// The slot this is the everyday list of. Nil for a saved meal or recipe.
+    var everydaySlot: Slot? = nil
+    /// Also adds an everyday list to days Trim wasn't opened.
+    var fillsMissedDays = false
 
     var isRecipe: Bool { recipeFoodId != nil }
 }

@@ -1,0 +1,104 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Sauces & Vegetables,"Red Curry, Sauce & Vegetables",230,340,25,10,0,0,920,21,2,14,5,,,,4,25,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Green Curry, Sauce & Vegetables",245,340,25,14,0,0,950,22,2,16,4,,,,4,25,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Green Curry, Sauce & Vegetables (gluten friendly)",215,320,24,14,0,0,940,19,0,14,3,,,,4,25,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Yellow Curry, Sauce & Vegetables",262,360,25,14,0,0,1020,27,2,14,4,,,,4,19,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Peanut Coco Bowl (Panaeng), Sauce & Vegetables",193,340,21,2,0,0,1320,31,2,11,14,,,,6,10,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"General Thaï Pineapple, Sauce & Vegetables",270,320,15,1,0.3,0,1340,43,4,34,2,,,,2,2,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"General Thaï Mango, Sauce & Vegetables",310,340,15,1,0.3,0,1340,49,4,39,3,,,,3,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"General Thaïracha, Sauce & Vegetables",310,380,17,2,0,70,1580,77,4,30,3,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide prints 380 Calories, but its fat, carbs and protein add up to about 473."
+Sauces & Vegetables,"Tom Yum Fried Rice, Sauce & Vegetables",170,300,13,3,0,315,2130,43,1,14,7,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Thaï Fried Rice, Sauce & Vegetables",228,370,28,2,0,0,1990,27,2,18,2,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the rice for fried rice, listed separately."
+Sauces & Vegetables,"Thaï Fried Rice, Sauce & Vegetables (vegan)",228,360,28,1,0,0,1920,22,2,12,1,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein and the rice for fried rice, listed separately."
+Sauces & Vegetables,"Thaï Fried Rice, Sauce & Vegetables (gluten friendly)",213,290,26,1,0,0,1630,11,2,,1,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the rice for fried rice, listed separately. The guide prints 12 g of sugars, more than the 11 g of carbs, which fit the Calories; the sugars are left empty."
+Sauces & Vegetables,"Basil Fried Rice, Sauce & Vegetables",225,350,27,2,0,0,1990,27,2,15,2,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the rice for fried rice, listed separately."
+Sauces & Vegetables,"Basil Fried Rice, Sauce & Vegetables (vegan)",225,340,27,1,0,0,1920,22,2,12,1,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein and the rice for fried rice, listed separately."
+Sauces & Vegetables,"Basil Fried Rice, Sauce & Vegetables (gluten friendly)",210,270,25,1,0,0,1630,22,2,12,1,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the rice for fried rice, listed separately."
+Sauces & Vegetables,"Stir-Fry Mango, Sauce & Vegetables",310,340,15,1,0.3,0,1340,49,4,39,3,,,,3,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Shak-a-Bowl Mango, Sauce & Vegetables",310,340,15,1,0.3,0,1340,49,4,39,3,,,,3,3,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately."
+Sauces & Vegetables,"Stir-Fry Thaïracha, Sauce & Vegetables",310,380,17,2,0,70,1580,77,4,30,3,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide prints 380 Calories, but its fat, carbs and protein add up to about 473."
+Sauces & Vegetables,"Shak-a-Bowl Thaïracha, Sauce & Vegetables",310,380,17,2,0,70,1580,77,4,30,3,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide prints 380 Calories, but its fat, carbs and protein add up to about 473."
+Sauces & Vegetables,"Stir-Fry Basil, Sauce & Vegetables",170,270,14,1,0.3,0,1330,29,3,18,4,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Stir-Fry Basil, Sauce & Vegetables (gluten friendly & vegan)",170,230,14,1,0,0,1310,24,2,13,1,,,,4,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Shak-a-Bowl Basil, Sauce & Vegetables",170,260,12,1,0,0,895,22,8,12,3,,,,6,6,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately."
+Sauces & Vegetables,"Stir-Fry Cashew, Sauce & Vegetables",200,320,23,3,0.3,0,1380,26,2,13,4,,,,2,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Cashew, Sauce & Vegetables (gluten friendly & vegan)",200,330,23,3,0,0,1310,28,2,11,4,,,,2,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Shak-a-Bowl Cashew, Sauce & Vegetables",200,330,22,2,0,0,880,25,3,8,4,,,,6,11,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Eggplant, Sauce & Vegetables",193,230,14,1,0.3,0,1380,22,3,14,1,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Shak-a-Bowl Eggplant, Sauce & Vegetables",193,230,12,1,0,0,895,21,4,8,1,,,,4,6,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Ginger, Sauce & Vegetables",175,240,14,1,0.3,0,1380,25,2,13,2,,,,2,2,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Ginger, Sauce & Vegetables (gluten friendly & vegan)",175,230,14,1,0,0,1310,26,2,12,1,,,,2,2,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Shak-a-Bowl Ginger, Sauce & Vegetables",175,230,12,1,0,0,895,24,4,8,12,,,,3,6,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back. The guide prints 12 g of protein; the ginger stir-fries have 1 to 2 g."
+Sauces & Vegetables,"Stir-Fry Soya Garlic, Sauce & Vegetables",259,290,16,1.5,0.3,0,1320,36,5,26,5,,,,8,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Soya Garlic, Sauce & Vegetables (gluten friendly & vegan)",259,280,16,1,0,0,1320,38,5,,5,,,,8,8,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back. The 38 g it gives for sugars is as much as all the carbs, so the sugars are left empty."
+Sauces & Vegetables,"Shak-a-Bowl Soya Garlic, Sauce & Vegetables",259,270,12,1,0,0,925,33,4,25,5,,,,8,12,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Sweet & Sour, Sauce & Vegetables",258,300,14,1,0.3,0,1220,39,4,31,2,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Sweet & Sour, Sauce & Vegetables (gluten friendly & vegan)",258,290,14,1,0,0,1150,41,4,28,2,,,,2,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Shak-a-Bowl Sweet & Sour, Sauce & Vegetables",258,280,13,1,0,0,725,38,4,28,2,,,,4,6,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Peanut, Sauce & Vegetables",242,450,35,10,0.4,0,1190,32,4,21,8,,,,4,10,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Peanut, Sauce & Vegetables (gluten friendly)",242,440,35,10,0.2,0,1190,35,4,22,8,,,,4,10,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Shak-a-Bowl Peanut, Sauce & Vegetables",242,380,26,4.5,0.2,0,820,32,4,18,9,,,,6,11,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Lemongrass, Sauce & Vegetables",253,340,21,2,0,0,1320,31,4,14,16,,,,10,17,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Stir-Fry Lemongrass, Sauce & Vegetables (gluten friendly & vegan)",253,330,21,2,0,0,1320,33,4,15,16,,,,10,17,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately. The guide's sugars and fibre look swapped here, so they are swapped back."
+Sauces & Vegetables,"Shak-a-Bowl Lemongrass, Sauce & Vegetables",253,380,15,1,0,0,890,54,5,12,14,,,,10,18,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately."
+Sauces & Vegetables,"Stir-Fry Tamarind Chili (Pad Prik Pao), Sauce & Vegetables",190,260,16,1,0.3,0,1340,28,2,22,2,,,,3,3,,"Sauce and vegetables only. For the whole meal, add a protein and rice or noodles, listed separately."
+Sauces & Vegetables,"Shak-a-Bowl Tamarind Chili (Pad Prik Pao), Sauce & Vegetables",190,300,5,1,0,0,725,28,2,21,2,,,,3,3,,"Sauce and vegetables only. For the whole meal, add a protein, the vermicelli noodles and the lettuce, listed separately. The guide prints 300 Calories, but its fat, carbs and protein add up to about 165."
+Sauces & Vegetables,"Pad Thaï, Sauce & Vegetables",281,420,29,2,0,0,1260,37,2,25,5,,,,12,14,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the noodles for Pad Thaï, listed separately."
+Sauces & Vegetables,"Pad Thaï, Sauce & Vegetables (gluten friendly & vegan)",281,420,29,2,0,0,1210,38,2,25,5,,,,12,14,,"Sauce and vegetables only. For the whole meal, add a protein and the noodles for Pad Thaï, listed separately."
+Sauces & Vegetables,"Pad See Ew, Sauce & Vegetables",155,340,28,2,0,0,2210,22,1,18,1,,,,3,4,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the noodles for Pad See Ew, listed separately."
+Sauces & Vegetables,"Pad See Ew, Sauce & Vegetables (vegan)",155,340,28,2,0,0,2050,21,1,18,1,,,,3,4,,"Sauce and vegetables only. For the whole meal, add a protein and the noodles for Pad See Ew, listed separately."
+Sauces & Vegetables,"Pad See Ew, Sauce & Vegetables (gluten friendly)",140,270,26,2,0,0,1860,21,1,18,1,,,,3,4,,"Sauce and vegetables only. For the whole meal, add a protein, the egg and the noodles for Pad See Ew, listed separately."
+Broths & Vegetables,"Mini Tom Yum Soup, Broth & Vegetables",413,160,1,1,0,40,1610,23,1,16,6,,,,4,6,,"Broth and vegetables only. For the whole soup, add a protein and the noodles, listed separately."
+Broths & Vegetables,"Mini Thaï Soup, Broth & Vegetables",413,80,3,0,0,0,1010,9,1,4,6,,,,3,6,,"Broth and vegetables only. For the whole soup, add a protein and the noodles, listed separately."
+Broths & Vegetables,"Tom Yum Soup (Meal), Broth & Vegetables",795,330,12,1.5,0,75,2950,46,2,29,15,,,,10,13,,"Broth and vegetables only. For the whole soup, add a protein and the noodles, listed separately."
+Broths & Vegetables,"Thaï Soup (Meal), Broth & Vegetables",795,180,5,1,0,0,1850,20,2,8,15,,,,8,13,,"Broth and vegetables only. For the whole soup, add a protein and the noodles, listed separately."
+Protein,"Shrimp (6 pieces, meal protein)",36,40,0.5,0.1,0,60,55,0,0,0,7,,,,2,1,,"One portion, to add to a meal's sauce or broth."
+Protein,Beef (meal protein),70,110,5,2,0,30,45,0,0,0,15,,,,0,7,,"One portion, to add to a meal's sauce or broth."
+Protein,Chicken (meal protein),70,80,1,0.3,0,40,20,0,0,0,16,,,,0,2,,"One portion, to add to a meal's sauce or broth."
+Protein,Vegetables (meal protein),160,60,0.4,0,0,0,100,13,2,6,3,,,,6,6,,"One portion, to add to a meal's sauce or broth."
+Protein,Green Pepper (part of the Vegetables portion),30,10,0.1,0,0,0,0,2,0,0.8,0.3,,,,0,1,,Already counted in the Vegetables portion.
+Protein,Onion (part of the Vegetables portion),25,10,0,0,0,0,0,2,0,2,0.3,,,,1,1,,Already counted in the Vegetables portion.
+Protein,Carrot (part of the Vegetables portion),25,10,0,0,0,0,0,3,1,2,0.3,,,,1,1,,Already counted in the Vegetables portion.
+Protein,Broccoli (part of the Vegetables portion),30,10,0.1,0,0,0,0,2,1,0.6,1,,,,1,1,,Already counted in the Vegetables portion.
+Protein,Baby Corn (part of the Vegetables portion),15,15,0.2,0,0,0,100,3,0,0.5,1,,,,1,0,,Already counted in the Vegetables portion.
+Protein,Chinese Broccoli (part of the Vegetables portion),30,5,0,0,0,0,0,1,0,0.3,0.4,,,,2,2,,Already counted in the Vegetables portion.
+Protein,Tofu (meal protein),90,70,4.5,0.5,0,0,5,0,0,0,7,,,,23,28,,"One portion, to add to a meal's sauce or broth."
+Protein,Battered Fish (meal protein),70,120,3,0,0,30,35,,0,0,12,,,,0,0,,"One portion, to add to a meal's sauce or broth. The guide prints 0 g of carbs, but batter has some, and the Calories are 45 more than the fat and protein give; the carbs are left empty."
+Protein,Battered Chicken (meal protein),130,180,4,1,0,70,430,10,0,0,23,,,,2,11,,"One portion, to add to a meal's sauce or broth."
+Protein,Battered Beef (meal protein),130,210,6,1,0,80,430,10,0,0,27,,,,1,17,,"One portion, to add to a meal's sauce or broth."
+Protein,"Egg for Fried Rice, Pad Thaï or Pad See Ew",57,83,5.4,,0,200,100,1,0,0.2,7,,,,2,4,,"One portion, to add to a meal's sauce or broth. The guide prints 0 g of saturated fat beside 5.4 g of fat, which doesn't fit an egg; it's left empty."
+Rice & Noodles,Rice (meal portion),200,205,0,0,0,0,0,45,1,0,4,,,,0,0,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Rice for Fried Rice,350,360,0,0,0,0,0,78,1,0,7,,,,0,0,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Noodles for Pad Thaï,200,270,0,0,0,0,10,63,4,0,5,,,,1,3,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Noodles for Pad See Ew,200,270,0,0,0,0,10,63,4,0,5,,,,1,3,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Noodles for Soup,175,240,0,0,0,0,10,56,4,0,5,,,,1,2,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Noodles for Mini Soup,60,80,0,0,0,0,10,18,1,0,2,,,,0,1,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Cauliflower Rice (meal portion),350,40,0,0,0,0,60,12,4,8,4,,,,6,8,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Vermicelli Noodles for Shak-a-Bowl,120,220,1.3,0.3,0,0,2,43,2,1,8,,,,1,10,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Lettuce (for Shak-a-Bowl + low carb option),150,20,0.2,0,0,0,10,4,2,1,1,,,,2,3,,"One portion, to add to a meal's sauce or broth."
+Rice & Noodles,Bean Sprouts (for low carb option),130,50,0.2,0.1,0,0,25,10,7,2,5,,,,2,9,,"One portion, to add to a meal's sauce or broth."
+Extras,Extra Coconut Milk for Soup (Meal),125,240,26,17,0,0,0,7,1,0,3,,,,2,11,,
+Extras,Extra Coconut Milk for Mini Soup,20,40,4.5,2,0,0,0,0,0,0,2,,,,0,2,,
+Appetizers,Imperial Roll,50,100,4,1,0,0,200,13,0,4,3,,,,2,4,,Sauces are listed separately.
+Appetizers,Shrimp Spring Roll,122,190,1.5,0.2,0,15,90,38,3,1,8,,,,4,7,,Sauces are listed separately.
+Appetizers,Vegetable Spring Roll,111,180,1.5,0.2,0,0,200,38,3,1,6,,,,3,4,,Sauces are listed separately.
+Appetizers,Steamed Dumplings (4 pieces),130,150,2.5,0.5,0,30,1050,19,1,3,13,,,,2,8,,Sauces are listed separately.
+Appetizers,Fried Dumplings (4 pieces),130,220,11,1,0.2,30,1050,19,1,3,13,,,,2,8,,Sauces are listed separately.
+Appetizers,Mango Salad (8 oz),153,240,16,2.5,0,0,370,26,2,24,1,,,,4,6,,Sauces are listed separately.
+Appetizers,BokBok Chicken,113,160,4,1,0,60,370,9,0,0,20,,,,0,2,,Sauces are listed separately.
+Appetizers,Thaï Chicken Wings (3 pieces),111,190,11,3.5,0,110,690,3,0,0,18,,,,2,6,,Sauces are listed separately.
+Appetizers,Thaï Chicken Wings (6 pieces),222,380,22,7,0,220,1380,7,0,0,36,,,,4,8,,Sauces are listed separately.
+Appetizers,Thaï Chicken Wings (9 pieces),333,570,33,10,0,335,2060,10,0,0,54,,,,8,16,,Sauces are listed separately.
+Appetizer Sauces & Side Sauces,Peanut Sauce for Spring Roll or Steamed Dumplings (2 oz),,200,17,7,0,0,130,11,2,8,5,,,,2,6,,
+Appetizer Sauces & Side Sauces,Sweet Chili Sauce for Fried Dumplings (2 oz),,100,0,0,0,0,580,27,0,23,0.4,,,,0,0,,
+Appetizer Sauces & Side Sauces,Fish Sauce for Imperial Roll (1 oz),,45,0.1,0,0,0,550,13,0,12,0.1,,,,2,2,,
+Appetizer Sauces & Side Sauces,Plum Sauce for Imperial Roll (1 oz),,50,0.3,0,0,0,150,12,0,10,0.3,,,,0,2,,
+Appetizer Sauces & Side Sauces,Thaï Dressing for Mango Salad (1.75 oz),,80,0.1,0,0,0,1000,22,0,22,0.1,,,,0,0,,
+Appetizer Sauces & Side Sauces,Sweet Chili Sauce for 3 Chicken Wings (15 mL),,25,0,0,0,0,150,7,0,4,0.1,,,,0,0,,
+Appetizer Sauces & Side Sauces,Sweet Chili Sauce for 6 Chicken Wings (30 mL),,50,0,0,0,0,290,14,0,8,0.2,,,,0,0,,
+Appetizer Sauces & Side Sauces,Sweet Chili Sauce for 9 Chicken Wings (45 mL),,80,0,0,0,0,440,21,0,12,0.3,,,,0,0,,
+Appetizer Sauces & Side Sauces,"Roasted Crushed Peanuts, Condiment (1 oz)",,160,14,2,0,0,20,5,2,0,7,,,,2,2,,
+Appetizer Sauces & Side Sauces,Thaïracha Sauce (30 mL),,120,6,0.4,0.1,0,390,17,0,16,0.4,,,,0,1,,"The guide's sugars and fibre look swapped here, so they are swapped back."
+Desserts & Drinks,Chocolate Banana Cake,105,380,23,8,0.2,30,130,41,2,28,4,,,,10,8,,
+Desserts & Drinks,White Chocolate Pineapple Cheesecake,95,340,23,10,1,40,150,30,0,24,3,,,,12,4,,
+Desserts & Drinks,Pandan Thaï Iced Tea,240,190,7,6,0,0,25,28,0,8,0,,,,0,0,,

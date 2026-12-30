@@ -11,8 +11,8 @@ your food, and see only what matters to you. No ads, no account, no subscription
   <img src="docs/screenshots/week.png" width="32%" alt="The Week screen: average calories and a chart of each day against the goal">
 </p>
 
-Trim is still being tested and isn't on the App Store yet. Until then, you can
-[build it yourself](#building).
+**[Download Trim: Food Diary on the App Store](https://apps.apple.com/ca/app/trim-food-diary/id6847638453)**,
+available in Canada. Anywhere else, you can [build it yourself](#building).
 
 [Help and feedback](https://github.com/jdork0/trimapp/issues) ·
 [Privacy policy](PRIVACY.md) ·
@@ -30,6 +30,8 @@ Trim is still being tested and isn't on the App Store yet. Until then, you can
 * **Log it again in a tap or two**: recent foods come first, and you can save
   foods and whole meals.
 * **Save recipes** and log them by the serving.
+* **Everyday meals**: pick the foods you have every day, and Trim adds them for
+  you.
 * **Name and arrange your meals** to match how you eat.
 
 ### See only what you care about
@@ -119,11 +121,12 @@ the newest iOS installed, which may have no simulators.
   v2 and v3 since 2026-12-09, v4 since 2026-12-10, v5, v6 and v7 since
   2026-12-13, v8 and v9 since 2026-12-14, v10 and v11 since 2026-12-17,
   v12 since 2026-12-19, v13 since 2026-12-21, v14 since 2026-12-22, v15
-  since 2026-12-25, v16 since 2026-12-26. Before its fixture exists,
-  delete the app from the phone before installing a build with an edited
-  migration, and save the fixture before any build with a new migration goes
-  on the phone. Once a build with a migration is uploaded to TestFlight,
-  deleting the app is no longer a way out: friends have it too.
+  since 2026-12-25, v16 since 2026-12-26, v17 since 2026-12-30. Before its
+  fixture exists, delete the app from the phone before installing a build
+  with an edited migration, and save the fixture before any build with a new
+  migration goes on the phone. Once a build with a migration is uploaded to
+  TestFlight or the App Store, deleting the app is no longer a way out: other
+  people have it too.
 * Add an export fixture to `TrimTests/Fixtures/exports/` for every new
   schema version.
 * Never change or remove what version 1 of the shared file (`.trimfood`)
@@ -190,7 +193,7 @@ when the signing expires.
 Besides calories and macros, each product keeps the other Nutrition Facts
 nutrients and vitamins A, D, C, folate and B12 per 100 g or 100 mL, in g
 as in the export (`NUTRIENT_COLUMNS` in the script). The app converts them
-to mg and µg. The 2026-12-14 build has 103,868 products and is 20.5 MB.
+to mg and µg. The 2026-12-30 build has 104,320 products and is 20.6 MB.
 
 The script's own tests run with `python3 tools/test_build_off.py`.
 
@@ -216,7 +219,9 @@ makes it is in `tools/restaurants/`:
   document into its CSV. Each restaurant lays its table out differently.
   They read PDFs through two PDFKit helpers: `pdftext.swift` (text in
   reading order) and `pdflines.swift` (each line with its position, for
-  tables whose reading order doesn't follow their rows).
+  tables whose reading order doesn't follow their rows). `pdfocr.swift`
+  prints the same as `pdflines.swift` for a PDF without readable text; it
+  makes mistakes, so check its result against the pages.
 
 ### Adding a restaurant, or a new edition of one
 
@@ -249,8 +254,112 @@ makes it is in `tools/restaurants/`:
    * `extract_mcdonalds.py`: a folder with a saved page, which lists the
      items and sizes, and the JSON data it loads, with drinks in mL. Its
      potassium is left out: the totals skip ingredients without a figure.
+   * `extract_landmark.py`: one row of cells per item, with servings in g, mL
+     or oz, and bags of candy whose values are for one serving.
+   * `extract_starbucks.py`: the JSON data the menu's pages load, saved by
+     `fetch_starbucks.py`, with every size of a drink in mL. The site also
+     gives caffeine, which the CSV has no column for.
+   * `extract_pizzapizza.py`: one table of every product in a saved web page,
+     with servings as slices, pieces, ounces or grams. The site's copies of
+     the table drop different decimal points, so it says which one to save.
+   * `extract_muchoburrito.py`: the published spreadsheet a calculator page
+     loads, with one row per ingredient and size. Values the sheet leaves out
+     are taken from the same portion elsewhere in it, with a note.
+   * `extract_burgerking.py`: the JSON data a page drawn by a script loads,
+     saved by `fetch_burgerking.py`. The data has two sets of values and a
+     weight; only the set the page displays is used.
+   * `extract_popeyes.py`: a plain table with one line per cell, or a few
+     cells merged, and portions ("1 Pc", "Lg") that go in the name.
+   * `extract_boosterjuice.py`: a plain table whose cells PDFKit merges in
+     different ways, so each row is read as one text. Volumes go in the name,
+     and "(S)" is Snack or Small depending on the section.
+   * `extract_dairyqueen.py`: a web page saved from a browser, with one table
+     per section and allergens as codes. One row is a cell short, so `MISSING`
+     says which value it lacks.
+   * `extract_kelseys.py`: a saved web page built like East Side Mario's,
+     read with that extractor's page reader. Headings that exclude sides
+     become notes, and wing sauces say how many wings they are for.
+   * `extract_whitespot.py`: a table whose names are centred beside one or
+     more rows of numbers, so both are split into groups by the space between
+     them and paired. Extras printed in several sections are kept once.
+   * `extract_beavertails.py`: a folder with a saved page, which lists the
+     products, and the panel it opens for each one, saved by
+     `fetch_beavertails.py`. Products with calorie ranges are left out, and
+     nutrients a panel doesn't list stay empty.
+   * `extract_bostonpizza.py`: a saved web page with a list of values per
+     size, and pizzas per slice. Versions the page doesn't label have their
+     calories in the name, with a note.
+   * `extract_aw.py`: the JSON data A&W Canada's menu pages load, saved by
+     `fetch_aw.py`, with one entry per size or version. The pages print
+     drinks' mL as grams, so those go in the name.
+   * `extract_jackastors.py`: a folder with a saved menu and the page of each
+     of its items, saved by `fetch_jackastors.py`. Values are for one of 2
+     servings when the page says "Serving For 2", and for one gram when it
+     gives grams, so those are multiplied. Some items have only calories,
+     from the menu's text.
+   * `extract_lonestar.py`: one table over several pages, with names and
+     numbers paired by position and every row listed with its name in the
+     app. Many calories count a side the other values don't, so they get a
+     note.
+   * `extract_swisschalet.py`: a saved web page built like East Side Mario's,
+     read with that extractor's page reader. The page doesn't say what a
+     dinner includes, so a note gives what its weight and carbs match. Two
+     packs that print less than their wings alone would weigh are left out.
+   * `extract_wendys.py`: the JSON data a menu's pages load, saved by
+     `fetch_wendys.py`: the menu, and one answer per product. The site number
+     decides the country, so both scripts check that it's Canada's. Salads
+     include their dressing, and each packet of sauce is its own row.
+   * `extract_secondcup.py`: one long table with a row per milk and size, and
+     each drink's name printed once, sideways, beside its rows. The script
+     lists the drinks in order, because some names are cut short or blank.
+   * `extract_teriyakiexperience.py`: a folder with the menu's category pages
+     and the site's data for every item. Other proteins are worked out as the
+     page does, without cholesterol, and items with placeholder values are
+     left out. The site refuses repeated scripted requests, so save the pages
+     from a browser.
+   * `extract_montanas.py`, `extract_originaljoes.py`,
+     `extract_burgerspriest.py`: saved web pages built like East Side
+     Mario's. `recipe_pages.py` holds what they share, so each one is only its
+     sections, the names to change and the values to doubt. The sites refuse
+     scripts, so save the pages from a browser.
+   * `extract_sthubert.py`: the same kind of page, but calcium and iron have a
+     percent sign even when they are milligrams, so they are kept only for the
+     items where it's clear. Potassium is left out. Some names come from the
+     French page, where the English one repeats a name or a size.
+   * `extract_panago.py`: a folder with the site's list of products and its
+     allergen chart, both saved from a browser because scripts draw them, and
+     one panel per product, saved by `fetch_panago.py`. The panels don't say
+     what a serving is, so the names say what other listings of the same
+     values call it.
+   * `extract_edojapan.py`: one text line per item, with servings in grams,
+     pieces, mL or ounces. The substitutions are left out, because they are
+     differences.
+   * `extract_thekeg.py`: one table row per item, where PDFKit merges cells
+     that aren't neighbours, so values are placed by both ends of a line. The
+     lunch menu's repeats get the dinner menu's names, so they are kept once.
+   * `extract_newyorkfries.py`: a PDF whose letters are drawn shapes. The
+     tables are typed into the script, which checks them against what
+     `pdfocr.swift` recognizes on the pages. The site refuses scripts, so save
+     the PDF from a browser.
+   * `extract_thaiexpress.py`: one table row per item, with values placed by
+     column. The guide gives a meal's parts (sauce, protein, rice or noodles),
+     so the names and notes say what to add. Gluten-friendly and vegan versions
+     differ only by an icon, so the script lists them in order. Many rows have
+     sugars and fibre swapped; the script swaps them back.
+   * `extract_manchuwok.py`: tables without text, typed into the script and
+     checked cell by cell, by position, against what `pdfocr.swift`
+     recognizes. Servings in ounces go in the name. Dishes whose values can't
+     include the meat, or are far too low for their weight, are left out.
+   * `extract_cactusclub.py`: one table row per item, where PDFKit merges
+     neighbouring cells but none is empty, so each row is read left to right.
+     Dips, dressings and sides are rows of their own; repeats are kept once,
+     and the name says which portion it is when they differ.
+   * `extract_cora.py`: one table row per item, where PDFKit merges cells, and
+     sometimes a name with its calories, so values are placed by both ends of a
+     line. Plates with an asterisk don't count their toast, so their names say
+     so. Sides printed in several sections are kept once.
 
-   The last five use the checks in `common.py` (`exact_number`,
+   The last thirty-six use the checks in `common.py` (`exact_number`,
    `check_values`, `finish`), which stop on values that contradict each
    other. Prefer them for a new one.
 

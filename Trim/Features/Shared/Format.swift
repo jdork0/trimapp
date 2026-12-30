@@ -128,11 +128,17 @@ extension Format {
     /// The warning before deleting a removed meal slot:
     /// "Delete “Brunch” and its 12 items on 5 days? This can't be undone."
     /// Items are the slot's entries and drinks together. Singular for 1:
-    /// "1 item on 1 day".
+    /// "1 item on 1 day". Everyday foods are mentioned when it has some:
+    /// "… and its everyday foods?", alone for a slot with no items.
     static func deleteSlotWarning(name: String, usage: AppDatabase.SlotUsage) -> String {
         let items = usage.entries == 1 ? "1 item" : "\(usage.entries) items"
         let days = usage.days == 1 ? "1 day" : "\(usage.days) days"
-        return "Delete “\(name)” and its \(items) on \(days)? This can't be undone."
+        let parts = [
+            "“\(name)”",
+            usage.entries > 0 || !usage.hasEverydayMeal ? "its \(items) on \(days)" : nil,
+            usage.hasEverydayMeal ? "its everyday foods" : nil,
+        ].compactMap { $0 }
+        return "Delete \(parts.formatted(.list(type: .and).locale(Locale(identifier: "en_CA"))))? This can't be undone."
     }
 
     /// The note on a week's Nutrients screen: "Average per day over the 3

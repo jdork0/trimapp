@@ -115,6 +115,19 @@ final class FormatTests: XCTestCase {
         XCTAssertEqual(
             Format.deleteSlotWarning(name: "Brunch", usage: .init(entries: 3, days: 1)),
             "Delete “Brunch” and its 3 items on 1 day? This can't be undone.")
+        XCTAssertEqual(
+            Format.deleteSlotWarning(name: "Brunch", usage: .init(entries: 3, days: 1, hasEverydayMeal: true)),
+            "Delete “Brunch”, its 3 items on 1 day and its everyday foods? This can't be undone.")
+        XCTAssertEqual(
+            Format.deleteSlotWarning(name: "Brunch", usage: .init(entries: 0, days: 0, hasEverydayMeal: true)),
+            "Delete “Brunch” and its everyday foods? This can't be undone.")
+    }
+
+    func testRemovedFromMealsNamesEverydayMeals() {
+        XCTAssertEqual(Format.removedFromMeals(0, everyday: false), "")
+        XCTAssertEqual(Format.removedFromMeals(1, everyday: false), " Also removed from 1 meal.")
+        XCTAssertEqual(Format.removedFromMeals(0, everyday: true), " Also removed from your everyday meals.")
+        XCTAssertEqual(Format.removedFromMeals(2, everyday: true), " Also removed from 2 meals and your everyday meals.")
     }
 
     func testWeekAverageNote() {

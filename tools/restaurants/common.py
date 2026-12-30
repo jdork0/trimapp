@@ -67,11 +67,12 @@ class Line:
         return f"Line(p{self.page} x{self.x:.0f} y{self.y:.1f} {self.text!r})"
 
 
-def pdf_positioned_lines(pdf_path):
+def pdf_positioned_lines(pdf_path, reader="pdflines.swift"):
     """Every text line with its position, through pdflines.swift (macOS),
-    sorted by page, then top to bottom, then left to right."""
+    sorted by page, then top to bottom, then left to right. For a PDF whose
+    text is only drawn, reader can be pdfocr.swift."""
     result = subprocess.run(
-        ["swift", os.path.join(HERE, "pdflines.swift"), pdf_path],
+        ["swift", os.path.join(HERE, reader), pdf_path],
         check=True, capture_output=True, text=True)
     lines = []
     for row in result.stdout.splitlines():

@@ -5,9 +5,11 @@ import XCTest
 final class AccentColourTests: XCTestCase {
     func testNoPickedColourGivesTheDefaultBlues() {
         for stored in ["", "nonsense"] {
-            let pair = AccentColour.pair(for: stored)
-            XCTAssertEqual(pair.light.string, "0066CC")
-            XCTAssertEqual(pair.dark.string, "5CB0FF")
+            for contrast in [0, BoxContrast.standard] {
+                let pair = AccentColour.pair(for: stored, boxContrast: contrast)
+                XCTAssertEqual(pair.light.string, "0066CC")
+                XCTAssertEqual(pair.dark.string, "5CB0FF")
+            }
         }
     }
 
@@ -17,17 +19,33 @@ final class AccentColourTests: XCTestCase {
             for green in steps {
                 for blue in steps {
                     let picked = RGB(hex: red << 16 | green << 8 | blue).string
-                    let pair = AccentColour.pair(for: picked)
+                    let pair = AccentColour.pair(for: picked, boxContrast: 0)
                     XCTAssertGreaterThanOrEqual(pair.light.contrast(with: AccentColour.paper.light), 4.5, picked)
                     XCTAssertGreaterThanOrEqual(pair.dark.contrast(with: AccentColour.paper.dark), 7, picked)
+                    assertReadableOnPageAndBox(picked)
                 }
             }
         }
     }
 
+    func testTheDefaultBluesAreReadableAtEveryBoxContrast() {
+        assertReadableOnPageAndBox("")
+    }
+
+    private func assertReadableOnPageAndBox(_ stored: String, line: UInt = #line) {
+        for contrast in [0, 0.5, 1] {
+            let pair = AccentColour.pair(for: stored, boxContrast: contrast)
+            for background in [BoxContrast.page(contrast), BoxContrast.box(contrast)] {
+                let message = "\(stored) at \(contrast)"
+                XCTAssertGreaterThanOrEqual(pair.light.contrast(with: background.light), 4.5, message, line: line)
+                XCTAssertGreaterThanOrEqual(pair.dark.contrast(with: background.dark), 7, message, line: line)
+            }
+        }
+    }
+
     func testAReadableColourIsKeptAsPicked() {
-        XCTAssertEqual(AccentColour.pair(for: "0040C0").light.string, "0040C0")
-        XCTAssertEqual(AccentColour.pair(for: "FFD000").dark.string, "FFD000")
+        XCTAssertEqual(AccentColour.pair(for: "0040C0", boxContrast: 0).light.string, "0040C0")
+        XCTAssertEqual(AccentColour.pair(for: "FFD000", boxContrast: 0).dark.string, "FFD000")
     }
 
     func testAColourSurvivesBeingStored() {

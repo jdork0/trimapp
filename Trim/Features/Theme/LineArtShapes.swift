@@ -148,8 +148,8 @@ private struct LoopedLine: Shape {
     }
 }
 
-/// The heading of a Day section whose rows are in a box: `content`, then the
-/// loop on the box's top edge. The rows need `boxedRow(isFirst:isLast:)`. In
+/// The heading of a section whose rows are in a box: `content`, then the loop on
+/// the box's top edge. The rows need `boxedRow(isFirst:isLast:)`. In
 /// the standard theme it is only the content.
 struct BoxedSectionHeader<Content: View>: View {
     @Environment(\.lineArt) private var lineArt
@@ -166,6 +166,22 @@ struct BoxedSectionHeader<Content: View>: View {
         .lineArtHeader()
         // As wide as the rows and touching them, so the loop meets the box.
         .listRowInsets(lineArt ? EdgeInsets() : nil)
+    }
+}
+
+/// The header of a boxed section with no title: only the loop, which closes the
+/// top of its box. No header at all in the standard theme, or it would add a
+/// space.
+struct UntitledBoxHeader: View {
+    @Environment(\.lineArt) private var lineArt
+
+    var body: some View {
+        if lineArt {
+            BoxedSectionHeader { EmptyView() }
+                // A form centres a header shorter than its minimum height,
+                // about 28 points, which would lift the loop off the box.
+                .frame(minHeight: 32, alignment: .bottom)
+        }
     }
 }
 
@@ -193,13 +209,15 @@ private struct BoxedRow: ViewModifier {
 /// background, so that the box grows with the list; `SectionBoxLoop`, in the
 /// heading, draws the loop on its top edge.
 private struct SectionBoxEdge: View {
+    @Environment(\.boxContrast) private var boxContrast
     let isFirst: Bool
     let isLast: Bool
 
     var body: some View {
         SectionBoxOutline(isFirst: isFirst, isLast: isLast)
             .stroke(LineArt.ink, style: SectionBox.stroke)
-            .background(LineArt.paper)
+            // Not the whole row, which can reach outside the corners.
+            .background(SectionBoxFill(isFirst: isFirst, isLast: isLast).fill(LineArt.box(boxContrast)))
             .accessibilityHidden(true)
     }
 }
@@ -240,6 +258,30 @@ private enum SectionBox {
     /// From the right edge to the middle of the loop: clear of the corner.
     static let loopInset: CGFloat = 68
     static let loopHalfWidth: CGFloat = 26
+
+    /// The part of the row inside the line, and the radius of its corners.
+    static func frame(in rect: CGRect, isFirst: Bool, isLast: Bool) -> (rect: CGRect, radius: CGFloat) {
+        let top = isFirst ? rect.minY + lineInset : rect.minY
+        let bottom = isLast ? rect.maxY - lineInset : rect.maxY
+        let frame = CGRect(x: rect.minX + lineInset, y: top, width: rect.width - 2 * lineInset, height: bottom - top)
+        return (frame, min(cornerRadius, frame.height / (isFirst && isLast ? 2 : 1)))
+    }
+}
+
+/// The inside of `SectionBoxOutline`.
+private struct SectionBoxFill: Shape {
+    let isFirst: Bool
+    let isLast: Bool
+
+    func path(in rect: CGRect) -> Path {
+        let (frame, radius) = SectionBox.frame(in: rect, isFirst: isFirst, isLast: isLast)
+        let top = isFirst ? radius : 0, bottom = isLast ? radius : 0
+        return Path(
+            roundedRect: frame,
+            cornerRadii: RectangleCornerRadii(
+                topLeading: top, bottomLeading: bottom, bottomTrailing: bottom, topTrailing: top),
+            style: .circular)
+    }
 }
 
 private struct SectionBoxOutline: Shape {
@@ -248,10 +290,8 @@ private struct SectionBoxOutline: Shape {
 
     func path(in rect: CGRect) -> Path {
         Path { path in
-            let left = rect.minX + SectionBox.lineInset, right = rect.maxX - SectionBox.lineInset
-            let top = isFirst ? rect.minY + SectionBox.lineInset : rect.minY
-            let bottom = isLast ? rect.maxY - SectionBox.lineInset : rect.maxY
-            let radius = min(SectionBox.cornerRadius, (bottom - top) / (isFirst && isLast ? 2 : 1))
+            let (frame, radius) = SectionBox.frame(in: rect, isFirst: isFirst, isLast: isLast)
+            let (left, right, top, bottom) = (frame.minX, frame.maxX, frame.minY, frame.maxY)
             let loop = rect.maxX - SectionBox.loopInset
 
             // Down the left side, from the loop when there is a top edge.

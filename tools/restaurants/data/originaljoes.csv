@@ -1,0 +1,173 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Snack & Share,Bruschetta,339,710,43,13,0.5,35,1490,64,5,6,20,400,500,4,,,"Milk, Soy, Sulphites, Wheat",
+Snack & Share,Dynamite Tempura Shrimp,346,680,41,4.5,0.5,245,2000,43,1,17,35,125,600,4,,,"Crustaceans, Egg, Milk, Mustard, Sesame Seeds, Soy, Sulphites, Wheat",
+Snack & Share,Chili Lime Chicken,504,1110,38,6,0.4,100,3730,147,7,42,48,100,1050,7.5,,,"Egg, Milk, Mustard, Sesame Seeds, Soy, Wheat",
+Snack & Share,Traditional Poutine,463,680,43,19,1,85,1500,49,3,3,25,700,950,2,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Snack & Share,Traditional Poutine - Crinkle Cut Fries,476,870,56,23,1,85,2170,68,5,1,26,700,800,1.25,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Snack & Share,Onion Rings,322,790,49,6,1,15,1460,79,3,9,10,40,250,7,,,"Egg, Fish, Milk, Mustard, Wheat",
+Snack & Share,Jalapeno Mac & Cheese,636,1520,111,62,4,365,1740,88,6,6,46,800,350,4,,,"Milk, Soy, Sulphites, Wheat",
+Snack & Share,Brussels Sprouts - With Bacon,315,560,46,13,0.5,40,930,24,9,6,17,200,950,3,,,"Egg, Milk, Mustard",
+Snack & Share,Individual Nachos,435,890,51,27,1.5,135,1290,71,3,10,38,1000,450,0.75,,,"Milk, Sulphites",
+Snack & Share,Table Nachos,871,1780,102,54,3,265,2590,143,6,19,76,2000,950,1.75,,,"Milk, Sulphites",
+Snack & Share,Party Nachos,1741,3570,205,107,6,535,5170,285,12,38,151,4000,1900,3.5,,,"Milk, Sulphites",
+Snack & Share,Calamari,397,640,32,5,0.5,355,700,59,4,5,33,175,650,4,,,"Barley, Milk, Molluscs, Oats, Rye, Sesame Seeds, Soy, Sulphites, Wheat",
+Snack & Share,Chicken Gyoza,253,710,48,6,0.5,20,2260,58,4,20,14,75,400,3,,,"Egg, Mustard, Sesame Seeds, Soy, Sulphites, Wheat",
+Snack & Share,Mini Stuffed Yorkies,351,610,38,8,0.3,100,1350,38,3,4,31,125,400,7.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",
+Snack & Share,Joe's Dry Ribs,555,1810,159,38,1.5,290,2180,17,1,12,78,150,1150,4.5,,,"Egg, Milk, Mustard, Sesame Seeds, Soy, Sulphites",
+Snack & Share,Chicken Wings with Celery & Carrot Sticks & Ranch Sauce,370,1010,88,17,6,235,530,3,0,1,52,50,75,1.75,,,"Egg, Milk, Mustard","The page prints 6 g of trans fat, which is unlikely for chicken wings."
+Snack & Share,Chicken Wings with Celery & Carrot Sticks & Bleu Cheese Dressing,375,1080,95,18,7,235,450,2,0,1,53,75,75,1.75,,,"Egg, Milk, Mustard","The page prints 7 g of trans fat, which is unlikely for chicken wings."
+Snack & Share,Truffle Parm Home Cut Fries,334,1010,90,14,1.5,50,670,39,4,2,12,250,900,2.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites",
+Snack & Share,Truffle Parm Crinkle Cut Fries,334,1170,101,17,1.5,50,1300,54,6,1,12,250,700,1.75,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites",
+Burgers & Handhelds,The A.C.E. Burger,363,940,61,21,2,135,1710,56,3,9,38,300,600,5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,The Original Burger,298,730,52,18,2,130,1010,39,2,8,27,150,400,5,,,"Egg, Milk, Mustard, Wheat",The page lists sides separately.
+Burgers & Handhelds,The Kona Burger,474,1160,81,32,2.5,185,2580,63,3,28,45,550,600,5.5,,,"Egg, Milk, Mustard, Soy, Wheat",The page lists sides separately.
+Burgers & Handhelds,Whiskey BBQ Bacon Cheese Burger,388,990,71,30,2.5,175,1520,53,3,19,35,350,600,5.5,,,"Egg, Milk, Mustard, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Crispy Chicken Burger - Classic,350,750,35,4.5,0.5,80,1740,72,4,8,33,150,700,4,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Crispy Chicken Burger - Nashville,378,840,40,5,0.5,80,2130,84,6,16,34,150,800,5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Crispy Chicken Burger - Ghost Pepper,401,820,39,5,0.5,80,2660,79,5,13,34,150,800,4.5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Cajun Chicken Cheddar Sandwich,320,760,51,15,1,120,1440,45,5,10,32,300,650,4.5,,,"Egg, Milk, Mustard, Soy, Wheat",The page lists sides separately.
+Burgers & Handhelds,Impossible Burger,264,560,26,8,0.2,5,1300,60,5,8,21,200,700,6.5,,,"Egg, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,The Haddock Stack,488,970,49,11,1,130,2080,91,3,7,40,350,700,5,,,"Barley, Egg, Fish, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Chicken Club Wrap,405,950,68,20,1,90,1440,55,6,6,32,300,800,4,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Buffalo Chicken Wrap,451,950,58,14,1,100,3150,72,7,8,39,350,650,6,,,"Egg, Milk, Mustard, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,Carolina BBQ Pulled Pork Sandwich,366,700,27,7,0.3,80,1320,82,7,29,31,150,850,6,,,"Egg, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Burgers & Handhelds,The Chicken Kona,448,870,51,19,1,145,3080,62,2,27,42,650,600,3,,,"Egg, Milk, Mustard, Soy, Wheat",The page lists sides separately.
+Soups & Salads,French Onion Soup,368,440,25,13,0.5,60,1290,35,3,10,17,450,300,1,,,"Fish, Milk, Soy, Sulphites, Wheat",
+Soups & Salads,Pacific Rim Noodle Soup,1078,1170,37,3,0.4,160,3130,165,7,5,47,225,1200,8,,,"Crustaceans, Sesame Seeds, Soy, Sulphites",
+Soups & Salads,Tomato Bacon Soup with Crostinis,413,930,67,31,1,95,1850,61,3,5,22,400,150,4.5,,,"Fish, Milk, Soy, Wheat",
+Soups & Salads,Grilled Chicken Caesar Salad,388,650,48,18,1,130,2140,20,4,4,37,450,800,2.5,,,"Egg, Fish, Milk, Soy, Wheat",
+Soups & Salads,Cajun Chicken Caesar Salad,393,780,60,20,1,120,1930,28,7,8,35,500,950,5,,,"Egg, Fish, Milk, Soy, Wheat",
+Soups & Salads,California Cobb Salad,553,860,73,20,1,265,1080,16,7,6,36,450,1100,3,,,"Egg, Fish, Milk, Mustard, Sulphites",
+Soups & Salads,The West Coast Chop Salad,466,750,53,9,0.3,85,1190,41,10,26,31,150,1050,3.5,,,"Milk, Mustard, Sulphites, Tree Nuts",
+Casual,Dragon Boat Lettuce Wraps,425,890,53,10,0.3,40,1900,74,8,25,32,100,950,5.5,,,"Egg, Peanut, Sesame Seeds, Soy, Sulphites, Tree Nuts, Wheat",
+Casual,Chicken Tenders & Homecut Fries,722,1250,67,6,0.5,80,1840,129,9,42,38,75,1900,5,,,"Soy, Wheat",Without fry dip.
+Casual,Chicken Tenders & Crinkle Cut Fries,722,1550,88,12,0.5,80,3020,158,13,40,39,75,1500,3.5,,,"Soy, Wheat",Without fry dip.
+Casual,Chipotle Chicken Quesadilla,473,930,56,17,1,100,2220,69,5,18,38,600,700,4.5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",Without side.
+Casual,Baja Fish Tacos,293,610,37,6,0.4,25,1170,54,6,8,13,125,250,2.5,,,"Egg, Fish, Milk, Mustard, Wheat",Without side.
+Mains,Steak Sandwich,224,630,38,10,0,125,1120,29,1,1,41,150,500,4,,,"Fish, Milk, Soy, Sulphites, Wheat",
+Mains,Butter Chicken,751,1270,52,19,1,130,2970,163,7,15,41,350,700,7.5,,,"Egg, Milk, Soy, Sulphites, Wheat",
+Mains,Teriyaki Rice Bowl,684,980,45,5,0.3,5,3050,124,12,36,20,150,1050,5.5,,,"Egg, Mustard, Sesame Seeds, Soy, Sulphites, Tree Nuts, Wheat",
+Mains,Teriyaki Rice Bowl with Chicken,861,1170,48,6,0.3,90,4440,135,12,45,48,150,1650,6,,,"Egg, Mustard, Sesame Seeds, Soy, Sulphites, Tree Nuts, Wheat",
+Mains,Teriyaki Rice Bowl with Shrimp,819,1100,45,5,0.3,145,4140,135,12,45,39,200,1350,6.5,,,"Crustaceans, Egg, Mustard, Sesame Seeds, Soy, Sulphites, Tree Nuts, Wheat",
+Mains,Bruschetta Pesto Fettuccine,889,1880,138,61,3,305,1920,119,9,13,46,450,1100,6,,,"Milk, Soy, Sulphites, Tree Nuts, Wheat",
+Mains,Fish & Chips - 1 pc,719,1300,91,10,1.5,60,1350,100,8,5,25,125,1850,5,,,"Barley, Egg, Fish, Mustard, Sulphites, Wheat",
+Mains,Fish & Chips - 2 pc,864,1580,103,11,1.5,100,1780,126,8,5,40,175,2100,6.5,,,"Barley, Egg, Fish, Mustard, Sulphites, Wheat",
+Mains,Spicy Shanghai Noodle Bowl,747,1660,82,17,0.3,120,4120,177,9,37,58,200,1550,13,,,"Egg, Peanut, Sesame Seeds, Soy, Sulphites, Wheat",
+Mains,The Chicken - Cajun with Creole Butter & Honey Glaze,598,950,60,17,1,145,2210,59,9,13,47,250,1600,5,,,"Barley, Egg, Fish, Milk, Soy, Sulphites, Wheat",
+Mains,The Chicken - Whiskey Peppercorn Sauce,643,930,61,17,0.5,145,2600,49,7,3,46,250,1450,3,,,"Barley, Egg, Fish, Milk, Soy, Sulphites, Wheat",
+Mains,Beef Dip,701,1190,77,22,1,135,2960,74,4,7,50,350,950,7.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",
+The Sweet Spot,Dirt Pie,296,960,51,17,,95,660,115,4,82,11,150,150,8.5,,,"Egg, Milk, Soy, Tree Nuts, Wheat","The page prints 23 g of trans fat, more than its saturated fat, which can't be right; it's left empty."
+The Sweet Spot,Chocolate Brownie,326,950,53,24,1.5,190,510,110,4,84,9,125,600,9,,,"Egg, Milk, Soy, Wheat",
+The Sweet Spot,New York Cheesecake,330,930,52,28,1,200,650,106,3,73,11,200,225,0.75,,,"Egg, Milk",
+Sides,Fresh Cut Fries (side),199,280,15,1,0.2,0,90,33,2,1,4,20,750,1.5,,,,
+Sides,Crinkle Cut Fries (side),113,250,15,2.5,0.1,0,420,27,2,0,2,10,300,0.4,,,,
+Sides,Sesame Brown Rice (side),157,230,9,1,0.1,0,220,34,3,0,4,20,125,1,,,"Egg, Mustard, Sesame Seeds, Soy, Sulphites",
+Sides,Mixed Green Salad (side),60,90,7,0.4,0,0,20,5,1,4,1,20,75,0.5,,,"Mustard, Sulphites",
+Sides,Coleslaw (side),98,100,8,1,0.1,5,170,6,2,3,1,30,30,0.5,,,"Egg, Mustard",
+Sides,Fresh Veggies (side),80,190,19,3.5,0.4,15,320,3,1,2,1,30,100,0.2,,,"Egg, Milk, Mustard",
+Sides,Caesar Salad (side),75,150,12,4.5,0.2,15,280,6,1,2,4,125,50,0.75,,,"Egg, Fish, Milk, Soy, Wheat",
+Sides,Mashed Potatoes (side),283,350,20,6,0.2,15,1390,40,4,2,5,40,750,0.75,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Sides,Poutine (side),324,460,28,10,0.5,45,790,40,2,2,14,350,850,1.75,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Sides,Poutine - Crinkle Cut Fries (side),267,500,32,12,0.5,45,1210,41,3,1,14,350,450,0.75,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Sides,Sweet Potato Fries (side),181,350,21,1.5,0.3,0,180,42,6,16,2,40,400,1,,,,
+Sides,Onion Rings (side),183,510,37,5,0.5,15,860,40,2,5,5,30,150,3.5,,,"Egg, Fish, Milk, Mustard, Wheat",
+Sides,Tomato Bacon Soup (cup),188,260,25,14,0.4,45,500,6,0,3,2,30,20,1,,,"Fish, Milk, Soy",
+Sides,Truffle Parm Home Cut Fries (side),210,590,51,8,1,30,400,25,2,1,8,175,600,1.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites",
+Sides,Truffle Parm Crinkle Cut Fries (side),210,700,59,11,1,25,830,36,4,1,8,175,450,1,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites",
+Sides,Garlic Parmesan Broccolini (side),95,120,10,3,0.1,5,350,3,2,0,5,150,250,1,,,"Egg, Milk, Soy",
+Sides,Jalapeno Mac & Cheese (side),307,720,55,31,2,180,850,36,3,2,22,400,175,1.5,,,"Milk, Soy, Sulphites, Wheat",
+Sauces & Add-Ons,Guacamole,129,170,15,2,0,0,590,10,7,1,2,20,550,0.75,,,Sulphites,
+Sauces & Add-Ons,Salsa,87,25,0,0,0,0,550,6,1,3,1,10,40,0.3,,,,
+Sauces & Add-Ons,Sour Cream,89,150,13,9,0.5,45,60,6,0,3,3,100,150,0,,,Milk,
+Sauces & Add-Ons,Gravy (add-on),50,15,0.3,0.2,0,0,270,3,0,0,0.3,10,20,0.1,,,"Barley, Milk, Soy, Sulphites, Wheat",
+Sauces & Add-Ons,Dill Dip,44,240,26,4.5,0.5,15,180,1,0,0,1,10,30,0.1,,,"Egg, Fish, Milk, Mustard",
+Sauces & Add-Ons,Ranch Dressing,43,180,19,3.5,0.4,15,310,2,0,1,1,20,30,0.1,,,"Egg, Milk, Mustard",
+Sauces & Add-Ons,Bleu Cheese Dressing,48,250,26,4.5,0.5,15,230,1,0,1,2,40,30,0.1,,,"Egg, Milk, Mustard",
+Sauces & Add-Ons,Cajun Seasoning,14,50,1.5,0.2,0,0,55,8,3,4,2,30,225,2.25,,,,
+Sauces & Add-Ons,Jerk Sauce,64,35,2,0,0,0,1460,4,0,0,0.4,0,75,0.4,,,,
+Sauces & Add-Ons,Dill Pickle Seasoning,8,20,0.1,0,0,0,800,5,0,2,0,20,0,0.1,,,Milk,
+Sauces & Add-Ons,Ghost Pepper Sauce,110,80,0.4,0.1,0,0,2530,18,1,14,1,20,250,0.75,,,Sulphites,
+Sauces & Add-Ons,Greek Seasoning,23,40,4,1,0,0,230,1,0,1,0.4,0,20,1.5,,,"Milk, Soy",
+Sauces & Add-Ons,Honey Garlic Sauce,77,180,0,0,0,0,370,45,0,41,0.4,0,75,0.5,,,Soy,
+Sauces & Add-Ons,Hot Sauce,69,15,0.3,0.1,0,0,2390,2,1,0,1,10,125,0.5,,,,
+Sauces & Add-Ons,Jack Daniel's BBQ Sauce,56,90,0.3,0,0,0,480,22,0,19,1,20,150,0.5,,,"Mustard, Sulphites",
+Sauces & Add-Ons,Salt & Pepper Seasoning,2,0,0,0,0,0,580,0,0,0,0.1,0,0,0.1,,,,
+Sauces & Add-Ons,Salt & Vinegar Seasoning,6,10,0.1,0,0,0,940,2,0,1,0,10,0,0.1,,,Milk,
+Sauces & Add-Ons,Sweet Chili Sauce,74,170,0.2,0,0,0,820,41,0,34,0.3,0,50,0.2,,,,
+Sauces & Add-Ons,Teriyaki Sauce,71,100,0.1,0,0,0,1650,22,0,19,2,10,100,0.3,,,"Soy, Wheat",
+Sauces & Add-Ons,Spicy Beef (add-on),113,270,22,8,1,70,940,2,1,0,17,20,300,2,,,,
+Sauces & Add-Ons,Chopped Cajun Chicken (add-on),99,190,12,2.5,0.1,40,560,7,3,3,14,20,350,2,,,"Milk, Soy",
+Sauces & Add-Ons,Cajun Pulled Pork (add-on),136,250,16,6,0.2,75,115,5,2,2,23,40,550,3,,,,
+Sauces & Add-Ons,Extra Cheese (add-on),99,340,26,17,1,90,740,3,0,0,24,700,75,0.2,,,Milk,
+Sauces & Add-Ons,Sautéed Mushrooms (add-on),66,60,4,1,0,0,65,3,1,2,3,0,250,0.4,,,"Milk, Soy",
+Sauces & Add-Ons,Sautéed Onions (add-on),54,60,4,1,0,0,60,5,1,2,1,10,75,0.1,,,"Milk, Soy",
+Sauces & Add-Ons,Pickled Jalapeno Pepper Slices,28,5,0.1,0,0,0,300,1,0,1,0.1,10,10,0,,,Sulphites,
+Sauces & Add-Ons,Cheddar Cheese Slice,21,80,7,4.5,0.2,20,150,0,0,0,5,150,20,0,,,Milk,
+Sauces & Add-Ons,Pizza Mozzarella Cheese,28,90,6,3.5,0.2,20,170,1,0,0,7,250,20,0,,,Milk,
+Sauces & Add-Ons,Provolone Cheese,28,100,7,4.5,0.2,25,130,1,0,0,7,225,20,0,,,Milk,
+Sauces & Add-Ons,Swiss Cheese Slice,15,60,4,2.5,0.1,15,35,0,0,0,5,175,10,0,,,Milk,
+Sauces & Add-Ons,Bacon - 2 Slices,20,80,8,5,0,10,120,1,0,0,2,0,30,0.1,,,,
+Sauces & Add-Ons,Fried Egg - 1,51,120,11,3.5,0.1,190,95,0,0,0,6,30,75,0.75,,,"Egg, Milk",
+Sauces & Add-Ons,Gluten-Free Bun,90,250,7,0.5,0,0,440,44,4,6,5,30,125,0,,,Egg,
+Sauces & Add-Ons,Soy Chick'n Breast,95,190,12,1.5,0.1,0,430,1,2,0,19,20,75,2,,,Soy,
+Sauces & Add-Ons,Cajun Soy Chick'n Portion,95,190,12,1.5,0.1,0,430,4,3,1,18,30,125,2.5,,,Soy,
+Sauces & Add-Ons,Impossible Burger Patty,90,220,15,6,0.1,0,420,7,2,1,14,125,450,4,,,Soy,
+Sauces & Add-Ons,Extra Taco (add-on),146,300,19,3,0.2,15,580,27,3,4,7,50,125,1.25,,,"Egg, Fish, Milk, Mustard, Wheat",
+Sauces & Add-Ons,Shrimp Skewer,82,160,12,2.5,0.1,95,360,0,0,0,12,30,150,0.3,,,"Crustaceans, Milk, Soy, Sulphites",
+Sauces & Add-Ons,Cajun Shrimp Skewer,87,170,12,2.5,0.1,95,380,3,1,1,13,40,225,1,,,"Crustaceans, Milk, Soy, Sulphites",
+Sauces & Add-Ons,Grilled Seasoned Chicken Breast,115,100,2.5,0.5,0,60,890,0,0,0,19,0,250,0.3,,,,
+Sauces & Add-Ons,Cajun Seasoned Chicken Breast,119,220,14,3,0.1,45,680,9,3,4,17,30,450,2.5,,,"Milk, Soy",
+Sauces & Add-Ons,Seasoned Chicken Portion,71,70,1.5,0.4,0,40,280,0,0,0,13,0,250,0,,,,
+Kids,Kids Burger,210,550,25,10,1,60,1250,59,3,13,21,175,350,3.5,,,"Milk, Soy, Sulphites, Wheat",
+Kids,Chicken Fingers (kids),162,360,19,1.5,0.1,40,870,32,2,20,15,10,200,1,,,"Soy, Wheat",Without side.
+Kids,Grilled Cheese Sandwich (kids),144,430,23,14,0.5,60,920,44,2,2,13,250,175,2.5,,,"Milk, Soy, Wheat",Without side.
+Kids,Mac & Cheese (kids),296,680,52,30,2,180,750,33,3,2,21,400,150,1.25,,,"Milk, Wheat",
+Kids,Kids Rice Bowl,292,260,6,0.5,0,20,430,41,4,20,12,75,600,1.5,,,"Soy, Wheat",
+Kids,Orange & Strawberries (side),168,170,0.5,0.2,0,0,25,42,4,32,1,40,300,1.25,,,,
+Kids,Brownie (kids),163,480,26,12,0.5,95,250,55,2,42,5,50,300,4.5,,,"Egg, Milk, Soy, Wheat",
+Kids,Ice Cream (kids),120,180,4,3,0.1,15,70,34,0,25,1,30,125,0.3,,,Milk,
+Kids,Fish & Chips (kids),133,400,34,3.5,0.4,25,760,18,3,4,8,10,125,0.1,,,"Egg, Fish, Milk, Mustard, Sulphites, Wheat",Without side.
+Brunch,Breakfast Burrito,600,1330,91,28,1,580,2240,83,7,10,49,550,1050,8,,,"Egg, Milk, Mustard, Sulphites, Wheat",Select locations only.
+Brunch,The Champ Burger,469,1110,73,19,1.5,255,1750,86,9,12,31,250,1050,5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",Select locations only.
+Brunch,Classic Eggs Benedict,418,760,44,16,0.5,400,1320,63,5,11,30,175,900,4,,,"Egg, Milk, Sulphites, Wheat",Select locations only.
+Brunch,Chipotle & Chorizo Eggs Benedict,548,1240,91,30,1,460,2030,69,7,13,40,200,1100,6,,,"Egg, Milk, Mustard, Sulphites, Wheat",Select locations only.
+Brunch,Veggie Benedict,466,790,50,16,0.5,370,1050,68,9,12,21,175,1050,4,,,"Egg, Milk, Sulphites, Wheat",Select locations only.
+Brunch,Joe's Breakfast,354,800,47,16,0.3,400,1100,71,5,7,25,150,650,5,,,"Egg, Milk, Soy, Wheat",Select locations only.
+Brunch,The Hangover Helper,442,1090,78,25,1,585,1380,69,5,13,30,350,700,5,,,"Egg, Milk, Mustard, Sesame Seeds, Sulphites, Wheat",Select locations only.
+Brunch,1 Egg (side),51,120,11,3.5,0.1,190,95,0,0,0,6,30,75,0.75,,,"Egg, Milk",Select locations only.
+Brunch,2 Eggs (side),97,220,18,5,0.1,375,190,1,0,0,13,50,150,1.75,,,"Egg, Milk",Select locations only.
+Brunch,Bacon (side),30,120,12,7,0,15,180,1,0,0,3,10,50,0.2,,,,Select locations only.
+Brunch,Chorizo Sausage (side),64,190,17,6,0,35,520,1,1,0,9,10,175,1,,,,Select locations only.
+Brunch,Hash Browns (side),111,240,15,2.5,0.1,0,480,24,2,1,2,10,350,0.4,,,Wheat,Select locations only.
+Brunch,White Toast,89,240,6,3,0.1,15,320,41,2,2,7,75,100,2.5,,,"Milk, Soy, Wheat",Select locations only.
+Brunch,Whole Wheat Toast - 2 pc,89,250,6,3.5,0.1,15,300,40,4,4,10,100,10,2.25,,,"Milk, Soy, Wheat",Select locations only.
+Happy Hour,Spicy Chicken Bites,402,930,46,6,0.5,110,2880,87,6,8,45,125,1000,6.5,,,"Egg, Milk, Mustard, Sulphites, Wheat",
+Happy Hour,Stuffed Yorkies Trio,218,370,23,5,0.2,60,840,23,2,3,18,75,250,4.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",
+Happy Hour,Dynamite Tempura Shrimp (happy hour),173,330,20,2,0.3,120,1000,22,1,9,17,50,300,2,,,"Crustaceans, Egg, Milk, Mustard, Sesame Seeds, Soy, Sulphites, Wheat",
+Happy Hour,Sweet Potato Fries (happy hour),337,680,42,3,0.4,0,280,78,11,29,4,75,800,2,,,,Without dip.
+Happy Hour,Chips & Guac,210,450,24,2.5,0.1,0,670,55,7,1,8,125,550,0.75,,,Sulphites,
+Happy Hour,Mexi Fries,349,690,48,19,1,95,1310,46,4,8,20,250,850,2,,,"Milk, Sulphites",
+Happy Hour,Lil' Cheeseburger & Fries,414,830,40,11,1,65,1530,94,5,15,26,200,1150,5.5,,,"Milk, Soy, Sulphites, Wheat",
+Happy Hour,Chipotle Chicken Tacos,361,630,39,7,0.4,50,1500,50,5,15,21,150,550,3.5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",
+Happy Hour,"6"" Spicy Beef Quesadilla",222,630,45,16,1,80,1330,34,2,3,24,450,350,3,,,"Egg, Milk, Mustard, Wheat",
+Happy Hour,Chicken Gyoza (4 pc),139,390,26,3,0.3,10,1180,32,2,11,8,50,200,1.75,,,"Egg, Mustard, Sesame Seeds, Soy, Sulphites, Wheat",
+Plant-Based Menu,Brussels Sprouts (plant-based),274,460,40,3,0.5,0,200,21,8,9,7,75,850,3,,,,
+Plant-Based Menu,Homecut Fries (plant-based),439,840,61,4.5,0.5,0,100,67,5,7,8,50,1500,3,,,,
+Plant-Based Menu,Sweet Potato Fries (plant-based),379,960,72,5,0.5,0,280,79,11,34,4,75,800,2,,,,
+Plant-Based Menu,Soy Chick'n Burger (plant-based),262,630,35,3,0.2,0,980,54,5,10,26,100,300,4.5,,,"Soy, Sulphites, Wheat",
+Plant-Based Menu,Cajun Soy Chicken Burger (plant-based),264,670,37,3,0.2,0,1040,62,8,13,27,125,500,7,,,"Soy, Sulphites, Wheat",
+Plant-Based Menu,Fish Tacos (plant-based),348,660,46,6,0.2,0,980,42,8,8,24,125,550,4.5,,,"Soy, Wheat",
+Plant-Based Menu,Impossible Burger (plant-based),266,610,33,8,0.2,0,1100,60,5,10,21,200,700,6.5,,,"Soy, Sulphites, Wheat",
+Plant-Based Menu,Impossible Kona Burger (plant-based),364,710,33,8,0.2,0,2210,83,6,31,23,225,850,6.5,,,"Soy, Sulphites, Wheat",
+Plant-Based Menu,Soy Chicken Wrap (plant-based),405,820,54,8,0.3,0,1000,59,11,7,29,150,750,6,,,"Soy, Sulphites, Wheat",
+Plant-Based Menu,Teriyaki Rice Bowl (plant-based),654,830,30,4,0.2,0,2610,122,11,36,19,150,1050,5.5,,,"Sesame Seeds, Soy, Sulphites, Tree Nuts, Wheat",
+Plant-Based Menu,Soy Chick'n Portion,90,180,12,1.5,0.1,0,410,1,2,0,18,20,75,2,,,Soy,
+Plant-Based Menu,Cajun Soy Chick'n Breast,100,210,13,1.5,0.1,0,440,4,3,1,20,30,150,3,,,Soy,
+Winter Favourites,Roasted Tomatoes & Whipped Feta with Baked Naan,191,570,29,9,0.5,40,1220,62,2,24,17,225,300,2.5,,,"Egg, Fish, Milk, Mustard, Sulphites, Tree Nuts, Wheat",
+Winter Favourites,Roasted Tomatoes & Whipped Feta with Fried Naan,196,630,35,9,0.5,40,1220,62,2,24,17,225,300,2.5,,,"Egg, Fish, Milk, Mustard, Sulphites, Tree Nuts, Wheat",
+Winter Favourites,6 oz Sirloin with Blue Cheese Crust,476,1100,82,21,1,165,2320,42,6,3,51,300,1300,4,,,"Egg, Fish, Milk, Mustard, Soy, Sulphites, Wheat",
+Winter Favourites,6 oz Sirloin - Cajun Honey Glazed,428,870,56,15,0.2,145,1960,49,7,12,46,225,1350,5,,,"Barley, Egg, Fish, Milk, Soy, Sulphites",
+Winter Favourites,6 oz Sirloin - Whisky Peppercorn Sauce,486,920,62,16,0.3,145,2480,44,6,4,46,225,1350,4,,,"Barley, Egg, Fish, Milk, Soy, Sulphites, Wheat",
+Winter Favourites,Buffalo Chicken Cheesesteak Sandwich,385,830,55,17,1,130,3320,53,5,7,33,550,600,3,,,"Barley, Egg, Fish, Milk, Mustard, Sulphites, Wheat",
+Winter Favourites,Roasted Potatoes (side),145,220,9,1,0,0,790,33,3,1,3,20,550,0.5,,,"Milk, Soy, Sulphites",
+Winter Favourites,Apple Pie,349,810,38,20,0.5,85,810,111,2,66,7,75,400,2.25,,,"Egg, Milk, Oats, Soy, Wheat",

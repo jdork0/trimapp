@@ -29,16 +29,28 @@ struct TrimApp: App {
             .onOpenURL { appState.open($0) }
             .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
                 appState.refreshToday()
+                addEverydayMeals()
             }
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
                 appState.refreshToday()
+                addEverydayMeals()
                 syncHealth()
             }
         }
         // After an import, an undo or a factory reset.
-        .onChange(of: appState.dataGeneration) { syncHealth() }
+        .onChange(of: appState.dataGeneration) {
+            addEverydayMeals()
+            syncHealth()
+        }
+    }
+
+    /// Adds the everyday meals to today, and to missed days where that is on.
+    /// A failure adds nothing and is tried again the next time.
+    private func addEverydayMeals() {
+        guard case .success(let services) = launch else { return }
+        try? services.database.addEverydayMeals(today: appState.today)
     }
 
     /// Adds new workouts, steps, weight and body fat from Apple Health, for the

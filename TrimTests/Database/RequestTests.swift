@@ -790,6 +790,28 @@ final class RequestTests: XCTestCase {
         XCTAssertEqual(drinksOnly.totalKcal, cooler.kcal, accuracy: 1e-9)
     }
 
+    func testSlotPreviewExcludingLeavesOutItems() throws {
+        let entry = try db.quickAdd(kcal: 80, date: day, slot: .dinner)
+        let other = try db.quickAdd(kcal: 100, date: day, slot: .dinner)
+        let wine = try db.addDrink(
+            date: day, type: .wine, subtype: "red", abv: 12, volume: 142, count: 1, slot: .dinner)
+        XCTAssertEqual(entry.id, wine.id, "The same id, in separate tables")
+
+        let preview = try fetch(SlotPreviewRequest(date: day, slot: .dinner))
+        XCTAssertEqual(preview.itemIDs, [.entry(entry.id!), .entry(other.id!), .drink(wine.id!)])
+
+        let withoutEntry = preview.excluding([.entry(entry.id!)])
+        XCTAssertEqual(withoutEntry.itemIDs, [.entry(other.id!), .drink(wine.id!)])
+        XCTAssertEqual(withoutEntry.totalKcal, 100 + wine.kcal, accuracy: 1e-9)
+
+        let withoutDrink = preview.excluding([.drink(wine.id!)])
+        XCTAssertEqual(withoutDrink.itemIDs, [.entry(entry.id!), .entry(other.id!)])
+        XCTAssertEqual(withoutDrink.totalKcal, 180, accuracy: 1e-9)
+
+        XCTAssertEqual(preview.excluding([.entry(999), .drink(999)]), preview)
+        XCTAssertEqual(preview.excluding(preview.itemIDs), .empty)
+    }
+
     func testFoodDetailReturnsPortionsInOrder() throws {
         let food = try saveFood("Apple", portions: [
             PortionValue(label: "1 medium", amount: 182),

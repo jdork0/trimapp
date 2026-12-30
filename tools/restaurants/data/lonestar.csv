@@ -1,0 +1,131 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Starters,"Alligator Bites (whole order, serves 2)",250,420,20,2,0,60,300,39,2,5,26,,,,,,,
+Starters,Bang Bang Shrimp (starter),250,495,10,6,0,165,2120,38,2,15,22,,,,,,,"The guide prints 495 Calories, but its fat, carbs and protein add up to about 330."
+Starters,"Crispy Calamari (whole order, serves 2)",194,940,6,4,0,35,1010,52,3,18,8,,,,,,,"The guide prints 940 Calories, but its fat, carbs and protein add up to about 294."
+Starters,"Classic Queso & Chips (whole order, serves 2-3)",344,700,16,10,0,50,1650,114,1,8,29,,,,,,,
+Starters,"Crispy Mozzarella - Buffalo (whole order, serves 2)",290,920,42,27,2,150,2510,43,3,7,40,,,,,,,"The guide prints 920 Calories, but its fat, carbs and protein add up to about 710."
+Starters,"Crispy Mozzarella - Nashville (whole order, serves 2)",290,920,40,25,1,140,1950,,3,10,40,,,,,,,"The guide prints 140 g of carbs, too many for its calories, and the Buffalo one has 43 g; it's left empty."
+Starters,"Lone Star Nachos (whole order, serves 2-3)",551,1020,49,29,1,140,1690,86,12,8,43,,,,,,,
+Starters,Guacamole (starter add-on),28,45,4,0,0,0,55,2,1,0,1,,,,,,,
+Starters,"Tableside Smashed Guacamole (whole order, serves 2)",434,960,26,7,0,15,580,84,18,5,15,,,,,,,"The guide prints 960 Calories, but its fat, carbs and protein add up to about 630."
+Starters,Chips and Salsa,185,310,0,0,0,0,55,62,0,1,11,,,,,,,
+Salads & Bowls,Avocado Salad,551,830,13,2,0,0,400,45,14,9,9,,,,,,,"The guide prints 830 Calories, but its fat, carbs and protein add up to about 333."
+Salads & Bowls,Avocado Lime Dressing,30,80,1,0,0,0,100,1,0,0,0,,,,,,,"The guide prints 80 Calories, but its fat, carbs and protein add up to about 13."
+Salads & Bowls,Grilled Chicken Caesar Salad,654,1070,59,14,0,125,2630,95,19,8,45,,,,,,,
+Salads & Bowls,Taco Beef Salad,673,1060,51,21,2,125,2210,97,11,9,43,,,,,,,
+Salads & Bowls,Grilled Chicken (salad add-on),100,100,0,1,0,85,300,0,1,0,28,,,,,,,
+Salads & Bowls,Seasoned Ground Beef (salad add-on),130,330,18,7,0,84,230,9,1,0,30,,,,,,,
+Salads & Bowls,Grilled Steak (salad add-on),100,105,8,5,0,52,205,9,1,0,30,,,,,,,"The guide prints 105 Calories, but its fat, carbs and protein add up to about 228."
+Salads & Bowls,Crispy Chicken (salad add-on),100,160,13,0,0,68,390,9,2,2,24,,,,,,,"The guide prints 160 Calories, but its fat, carbs and protein add up to about 249."
+Salads & Bowls,Fajita Bowl - Grilled Chicken,620,730,25,13,0,115,1420,66,7,9,34,,,,,,,
+Salads & Bowls,Fajita Bowl - Crispy Chicken,648,910,24,12,0,95,1620,77,8,13,30,,,,,,,"The guide prints 910 Calories, but its fat, carbs and protein add up to about 644."
+Salads & Bowls,Fajita Bowl - Steak,620,820,36,17,0,110,1470,66,7,9,36,,,,,,,
+Salads & Bowls,Poblano Crema,30,45,3,1,0,10,170,3,0,1,1,,,,,,,
+Salads & Bowls,Citrus Crema,30,55,1,1,0,3,80,2,0,0,1,,,,,,,
+Fajitas,"Grilled Chicken Fajitas (Una, peppers, onions and protein only)",272,210,4,2,0,80,490,11,2,5,34,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Buffalo Chicken Fajitas (Una, peppers, onions and protein only)",373,490,10,2,0,90,1480,63,5,25,30,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Grilled Steak Fajitas (Una, peppers, onions and protein only)",272,210,18,7,0,70,290,11,2,5,34,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints the same calories as for grilled chicken, though the steak has far more fat, so they may be too low. The guide prints 210 Calories, but its fat, carbs and protein add up to about 342."
+Fajitas,"Grilled Chicken Fajitas (Dos, whole order, serves 2)",457,400,7,3,0,145,880,18,4,9,60,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Buffalo Chicken Fajitas (Dos, whole order, serves 2)",556,890,13,3,0,120,2520,56,7,18,56,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 890 Calories, but its fat, carbs and protein add up to about 565."
+Fajitas,"Grilled Steak Fajitas (Dos, whole order, serves 2)",457,420,31,13,0,125,520,18,4,9,60,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 420 Calories, but its fat, carbs and protein add up to about 591."
+Fajitas,"Grilled Chicken Fajitas (Grande, whole order, serves 3)",685,600,10,4,0,215,1290,27,6,13,86,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Buffalo Chicken Fajitas (Grande, whole order, serves 3)",825,1380,18,,0,180,3770,84,9,27,76,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 2 g of saturated fat, less than the Dos size's 3 g; it's left empty. The guide prints 1380 Calories, but its fat, carbs and protein add up to about 802."
+Fajitas,"Grilled Steak Fajitas (Grande, whole order, serves 3)",685,630,47,19,0,185,780,27,6,13,86,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 630 Calories, but its fat, carbs and protein add up to about 875."
+Fajitas,"Grilled Chicken & Buffalo Chicken Fajitas (Dos, whole order, serves 2)",558,610,7,3,0,95,1460,51,6,14,52,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 610 Calories, but its fat, carbs and protein add up to about 475."
+Fajitas,"Grilled Steak & Grilled Chicken Fajitas (Dos, whole order, serves 2)",457,390,19,8,0,135,690,18,4,9,70,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 390 Calories, but its fat, carbs and protein add up to about 523."
+Fajitas,"Grilled Steak & Buffalo Chicken Fajitas (Dos, whole order, serves 2)",558,610,19,7,0,85,1270,51,6,14,60,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Grilled Chicken & Buffalo Chicken Fajitas (Grande, whole order, serves 3)",801,920,10,4,0,140,2190,63,9,20,58,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 920 Calories, but its fat, carbs and protein add up to about 574."
+Fajitas,"Grilled Steak & Grilled Chicken Fajitas (Grande, whole order, serves 3)",685,600,29,12,0,200,1040,27,6,13,98,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 600 Calories, but its fat, carbs and protein add up to about 761."
+Fajitas,"Grilled Steak & Buffalo Chicken Fajitas (Grande, whole order, serves 3)",742,920,28,11,0,125,1890,62,7,20,86,,,,,,,"Tortillas, toppings and rice are listed separately."
+Fajitas,"Fajita Trio (Dos, whole order, serves 2)",495,460,39,21,1,215,1560,21,4,9,52,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 460 Calories, but its fat, carbs and protein add up to about 643."
+Fajitas,"Fajita Trio (Grande, whole order, serves 3)",706,680,45,23,1,290,2360,29,6,13,76,,,,,,,"Tortillas, toppings and rice are listed separately. The guide prints 680 Calories, but its fat, carbs and protein add up to about 825."
+Fajitas,Garlic Shrimp Fajitas,248,570,18,11,0,160,820,13,2,5,13,,,,,,,"The guide doesn't give the size. Tortillas, toppings and rice are listed separately. The guide prints 570 Calories, but its fat, carbs and protein add up to about 266."
+Fajitas,Portobello & Halloumi Fajitas,567,720,35,21,1,60,1060,51,8,16,23,,,,,,,"The guide doesn't give the size. Tortillas, toppings and rice are listed separately."
+Fajitas,Flour Tortilla (with fajitas),56,150,4,1,0,0,230,24,1,1,4,,,,,,,
+Fajitas,"Lettuce Wraps, Leaf Fillet (with fajitas)",25,5,0,0,0,0,7,1,0,0,0,,,,,,,
+Fajitas,Pico de Gallo (with fajitas),28,5,0,0,0,0,45,1,0,1,0,,,,,,,
+Fajitas,Shredded Cheddar (with fajitas),56,170,20,12,0,60,390,2,0,0,14,,,,,,,"The guide prints 170 Calories, but its fat, carbs and protein add up to about 244."
+Fajitas,Shredded Lettuce (with fajitas),45,10,0,0,0,0,5,2,0,1,0,,,,,,,
+Fajitas,Ribs (fajita add-on),200,440,30,11,0,65,610,17,0,14,24,,,,,,,
+Fajitas,Chimichurri (with fajitas),34,120,2,2,0,0,95,1,0,0,0,,,,,,,"The guide prints 120 Calories, but its fat, carbs and protein add up to about 22."
+Fajitas,Guacamole (with fajitas),28,120,4,0,0,0,55,2,1,0,1,,,,,,,"The guide prints 120 Calories, but its fat, carbs and protein add up to about 48."
+Fajitas,Jalapeño Relish (with fajitas),15,40,1,0,0,0,0,1,0,0,0,,,,,,,
+Fajitas,Pepita Mole (with fajitas),42,90,3,0,0,0,406,11,0,8,1,,,,,,,
+Fajitas,Texas Red Sauce (with fajitas),40,30,2,0,0,0,2,3,1,1,1,,,,,,,
+Fajitas,Sour Cream (with fajitas),30,50,4,2,0,10,20,2,0,0,2,,,,,,,
+Fajitas,Southwest Rice (with fajitas),170,190,1,1,0,0,340,41,0,0,0,,,,,,,
+Tex-Mex,Big Rig Burrito (with southwest rice and saddle beans),811,1750,62,26,0,150,2680,111,11,12,51,,,,,,,"Includes southwest rice and saddle beans. The guide prints 1750 Calories, but its fat, carbs and protein add up to about 1206."
+Tex-Mex,Chicken Chimichanga (with southwest rice and saddle beans),659,1260,47,25,1,170,2280,69,5,4,54,,,,,,,"The guide says this includes southwest rice and saddle beans, but it has fewer carbs than those two sides alone, so only the calories may count them. The guide prints 1260 Calories, but its fat, carbs and protein add up to about 915."
+Tex-Mex,Enchiladas - Texican Chicken (with southwest rice and saddle beans),768,1340,31,12,0,125,2250,132,9,13,49,,,,,,,"Includes southwest rice and saddle beans. The guide prints 1340 Calories, but its fat, carbs and protein add up to about 1003."
+Tex-Mex,Enchiladas - Birria Beef (with southwest rice and saddle beans),708,1280,27,12,0,40,1940,131,9,14,29,,,,,,,"Includes southwest rice and saddle beans. The guide prints 1280 Calories, but its fat, carbs and protein add up to about 883."
+Tacos,Bang Bang Shrimp Tacos (order of 2),304,760,,,0,60,1600,80,,15,17,,,,,,,"Except for the calories, the values are about those of two single tacos. The calories are about three times one's, so they may count the side the menu serves with them. The guide prints 5 g of fat with 15 g of saturated fat, and 50 g of fibre against 3 g for one taco; they're left empty."
+Tacos,Bang Bang Shrimp Taco (single),160,240,5,1,0,30,590,32,3,6,8,,,,,,,
+Tacos,Birria Tacos (order of 2),253,740,48,14,1,60,800,17,0,1,17,,,,,,,"Except for the calories, the values are about those of two single tacos. The calories are about three times one's, so they may count the side the menu serves with them. The guide prints 48 g of fat, three times a single taco's. The guide prints 740 Calories, but its fat, carbs and protein add up to about 568."
+Tacos,Birria Taco (single),109,240,16,6,0,30,400,8,0,0,8,,,,,,,
+Tacos,Crispy Fish Tacos (order of 2),305,710,13,5,0,35,920,56,4,4,23,,,,,,,"Except for the calories, the values are about those of two single tacos. The calories are about three times one's, so they may count the side the menu serves with them. The guide prints 710 Calories, but its fat, carbs and protein add up to about 433."
+Tacos,Crispy Fish Taco (single),164,230,6,2,0,20,460,29,2,2,11,,,,,,,
+Tacos,Portobello Tacos (order of 2),466,720,30,9,0,40,1960,124,8,8,29,,,,,,,"Except for the calories, the values are about those of two single tacos. The calories are about three times one's, so they may count the side the menu serves with them. The guide prints 720 Calories, but its fat, carbs and protein add up to about 882."
+Tacos,Portobello Taco (single),248,230,15,5,0,20,990,72,4,5,16,,,,,,,"The guide prints 230 Calories, but its fat, carbs and protein add up to about 487."
+Tacos,Texican Chicken Tacos (order of 2),244,740,15,7,0,90,740,18,2,2,23,,,,,,,"Except for the calories, the values are about those of two single tacos. The calories are about three times one's, so they may count the side the menu serves with them. The guide prints 740 Calories, but its fat, carbs and protein add up to about 299."
+Tacos,Texican Chicken Taco (single),116,230,9,4,0,50,400,10,1,1,12,,,,,,,"The guide prints 230 Calories, but its fat, carbs and protein add up to about 169."
+Tacos,Black Bean and Corn Quesadilla,578,1110,46,24,1,82,1780,95,9,9,32,,,,,,,
+Tacos,Chicken Quesadilla,470,1140,45,25,1,160,2080,55,4,4,42,,,,,,,"The guide prints 1140 Calories, but its fat, carbs and protein add up to about 793."
+Tacos,Steak Quesadilla,524,1070,60,29,1,150,2060,60,6,6,42,,,,,,,
+Tacos,Birria-Dilla,515,1020,39,21,1,95,2260,45,3,6,38,,,,,,,"The guide prints 1020 Calories, but its fat, carbs and protein add up to about 683."
+Southern Fried Chicken,Crispy Chicken Fingers,386,800,8,4,0,60,700,56,2,13,28,,,,,,,"The guide doesn't say if a side is included. The online menu gives the same calories with a dip and a side. The guide prints 800 Calories, but its fat, carbs and protein add up to about 408."
+Southern Fried Chicken,Breaded Chicken Wings (8 pieces),508,990,82,23,0,400,500,31,2,2,50,,,,,,,
+Southern Fried Chicken,Breaded Chicken Wings (16 pieces),1215,1980,167,47,0,800,1010,59,4,3,100,,,,,,,
+Signature Sauces,Habanero Hot Sauce,30,40,0,0,0,0,230,6,1,1,0,,,,,,,
+Signature Sauces,Buffalo Sauce,30,40,0,0,0,0,240,6,1,1,0,,,,,,,
+Signature Sauces,Honey Hot Sauce,30,38,1,0,0,0,228,8,1,5,0,,,,,,,
+Signature Sauces,Honey Garlic Sauce,30,58,0,0,0,0,232,13,0,13,0,,,,,,,
+Signature Sauces,Texas BBQ Sauce,30,60,0,0,0,0,250,14,0,13,0,,,,,,,
+Signature Sauces,Tequila Lime BBQ Sauce,30,60,0,0,0,0,233,13,0,14,0,,,,,,,
+Signature Sauces,Texas Sweet and Spicy Sauce,30,40,0,0,0,0,200,9,0,9,0,,,,,,,
+Signature Sauces,Nashville Hot and Mild Sauce,30,45,1,0,0,0,45,8,0,7,0,,,,,,,
+Signature Sauces,Dry Cajun Seasoning,30,20,0,0,0,0,54,5,2,0,1,,,,,,,
+Signature Sauces,Plum Sauce,30,70,0,0,0,0,200,16,0,0,0,,,,,,,
+Signature Sauces,Ranch Dip,30,60,1,1,0,0,210,1,0,1,0,,,,,,,"The guide prints 60 Calories, but its fat, carbs and protein add up to about 13."
+Steaks,7 oz Top Sirloin Steak (with onion rings and broccoli),375,790,25,12,0,96,1060,19,4,8,52,,,,,,,"The guide says this includes onion rings and broccoli but not the choice of side, yet the online menu gives the same calories with garlic mashed potatoes, so they may be counted in the calories. The guide prints 790 Calories, but its fat, carbs and protein add up to about 509."
+Steaks,11 oz New York Strip Steak (with onion rings and broccoli),418,960,29,14,0,138,1054,17,4,8,70,,,,,,,"The guide says this includes onion rings and broccoli but not the choice of side, yet the online menu gives the same calories with garlic mashed potatoes, so they may be counted in the calories. The guide prints 960 Calories, but its fat, carbs and protein add up to about 609."
+Steaks,14 oz Boneless Beef Rib Steak (with onion rings and broccoli),570,1190,56,18,1,211,1260,19,4,8,86,,,,,,,"The guide says this includes onion rings and broccoli but not the choice of side, yet the online menu gives the same calories with garlic mashed potatoes, so they may be counted in the calories. The guide prints 1190 Calories, but its fat, carbs and protein add up to about 924."
+Steaks,Sautéed Garlic Shrimp (steak add-on),148,220,23,14,1,115,660,7,1,2,8,,,,,,,"The guide prints 220 Calories, but its fat, carbs and protein add up to about 267."
+Steaks,Sautéed Garlic Mushrooms (steak add-on),273,270,35,21,1,65,710,29,2,4,7,,,,,,,"The guide prints 270 Calories, but its fat, carbs and protein add up to about 459."
+Sides,Caesar Salad (side),172,470,28,6,0,35,670,18,2,1,10,,,,,,,"The guide prints 470 Calories, but its fat, carbs and protein add up to about 364."
+Sides,Fries (side),228,350,11,1,0,0,1180,45,3,3,3,,,,,,,
+Sides,Garlic Mashed Potato (side),201,280,10,6,0,40,720,35,3,2,5,,,,,,,
+Sides,Loaded Garlic Mashed Potato (side),237,400,47,8,0,145,1680,36,3,2,37,,,,,,,"The guide prints only 36 g more than for the plain one, but 37 g more fat and 32 g more protein, so some of them may be wrong. The guide prints 400 Calories, but its fat, carbs and protein add up to about 715."
+Sides,House Salad (side),581,340,9,1,0,0,480,40,8,9,14,,,,,,,
+Sides,Seasonal Vegetables (side),121,90,6,3,0,10,250,8,3,2,3,,,,,,,
+Sides,Pickle Slaw (side),170,80,3,2,0,10,490,7,3,3,2,,,,,,,
+Sides,Saddle Beans (side),170,220,1,0,0,0,85,43,8,10,11,,,,,,,
+Sides,Southwest Rice (side),170,190,0,0,0,0,340,41,0,0,0,,,,,,,
+Sides,Curly Fries (side),228,390,16,4,0,0,900,62,5,3,5,,,,,,,
+Sides,Sweet Potato Fries (side),228,420,15,3,0,4,840,60,6,16,3,,,,,,,
+Sides,Onion Rings (side),135,240,13,2,0,0,580,36,2,5,3,,,,,,,
+Ribs,"BBQ Pork Back Ribs (2/3 rack, with side)",395,1390,60,22,0,125,1220,32,0,29,46,,,,,,,"The guide says this includes the choice of side, but nearly all its carbs are sugar, so only the calories may count it. The guide prints 1390 Calories, but its fat, carbs and protein add up to about 852."
+Ribs,"BBQ Pork Back Ribs (full rack, with side)",582,1820,90,32,0,190,1810,45,0,41,62,,,,,,,"The guide says this includes the choice of side, but nearly all its carbs are sugar, so only the calories may count it. The guide prints 1820 Calories, but its fat, carbs and protein add up to about 1238."
+Ribs,Ribs & Breaded Chicken Wings (with side),782,1530,93,28,0,365,1740,56,1,23,96,,,,,,,"The guide says this includes the choice of side, but its carbs are no more than those of ribs and breaded wings, so only the calories may count it."
+Burgers & Wraps,Big Smash Burger (with side),242,960,13,9,0,50,1480,12,1,7,9,,,,,,,"The guide says this includes the choice of side, but its carbs are too low even for the bun, so only the calories may count them. The guide prints 960 Calories, but its fat, carbs and protein add up to about 201."
+Burgers & Wraps,Cheese Louise Burger (with side),268,920,23,10,0,45,970,13,2,2,19,,,,,,,"The guide says this includes the choice of side, but its carbs are too low even for the bun, so only the calories may count them. The guide prints 920 Calories, but its fat, carbs and protein add up to about 335."
+Burgers & Wraps,Bacon Me Crazy Burger (with side),296,1010,36,14,0,65,1160,13,2,2,24,,,,,,,"The guide says this includes the choice of side, but its carbs are too low even for the bun, so only the calories may count them. The guide prints 1010 Calories, but its fat, carbs and protein add up to about 472."
+Burgers & Wraps,Cowboy Bacon Burger (with side),264,1090,27,13,0,65,1140,17,1,11,13,,,,,,,"The guide says this includes the choice of side, but its carbs are too low even for the bun, so only the calories may count them. The guide prints 1090 Calories, but its fat, carbs and protein add up to about 363."
+Burgers & Wraps,El Paso Wrap (with side),431,810,50,16,0,115,1950,55,4,4,34,,,,,,,"The guide says this includes the choice of side, but its carbs look too low for that."
+Burgers & Wraps,Nashville Chicken Sandwich (with side),455,810,19,8,0,125,1250,58,4,34,41,,,,,,,"The guide says this includes the choice of side, but its carbs look too low for that. The guide prints 810 Calories, but its fat, carbs and protein add up to about 567."
+Kids,Kids Cheese Quesadilla (no side),183,480,21,10,0,35,670,51,2,3,17,,,,,,,Doesn't include the choice of side.
+Kids,Kids Chicken Quesadilla (no side),213,540,22,11,0,55,790,51,2,3,23,,,,,,,Doesn't include the choice of side.
+Kids,Kids Chicken Fingers (no side),254,530,10,2,0,100,900,76,2,41,24,,,,,,,Doesn't include the choice of side.
+Kids,Kids Cheeseburger (no side),245,680,8,3,0,80,1180,36,2,2,10,,,,,,,"Doesn't include the choice of side. The guide prints 680 Calories, but its fat, carbs and protein add up to about 256."
+Kids,Kids Chicken Fajitas (no side),264,350,23,11,0,75,540,52,2,3,24,,,,,,,"Doesn't include the choice of side. The guide prints 350 Calories, but its fat, carbs and protein add up to about 511."
+Kids,Kids Steak Fajitas (no side),264,360,30,13,0,70,480,52,2,3,24,,,,,,,"Doesn't include the choice of side. The guide prints 360 Calories, but its fat, carbs and protein add up to about 574."
+Kids,Kids Churros,90,380,10,,0,14,140,34,1,14,1,,,,,,,"The guide prints 11 g of saturated fat, more than its 10 g of fat; it's left empty. The guide prints 380 Calories, but its fat, carbs and protein add up to about 230."
+Kids,Kids Fruit Lolly (50 mL),,40,0,0,0,0,15,10,0,7,0,,,,,,,
+Kids,Kids Ice Cream,85,220,10,7,0,21,65,20,0,16,3,,,,,,,
+Desserts,Apple Sizzler,323,740,31,13,0,85,540,116,2,61,6,,,,,,,
+Desserts,Señor Brownie,245,790,41,8,2,115,310,110,2,76,9,,,,,,,
+Desserts,Churros (4 pieces),180,450,21,4,0,28,280,68,2,28,4,,,,,,,
+Desserts,Churros (8 pieces),340,860,39,,0,54,520,112,3,48,7,,,,,,,"The guide prints 2 g of saturated fat, less than 4 pieces' 4 g; it's left empty."
+Desserts,Deep Fried Ice Cream,285,640,36,16,0,130,1610,141,7,,,,,,,,,"The guide prints 11 g of sugars and 60 g of protein, which look swapped; both are left empty. The guide prints 640 Calories, but its fat and carbs alone add up to about 888."
+Desserts,Guava Cheesecake,307,650,36,21,0,195,470,59,1,43,13,,,,,,,
+Desserts,Chocolate and Caramel Cheesecake,334,740,36,21,0,195,470,59,1,43,13,,,,,,,"Except for the weight and calories, the guide prints the Guava Cheesecake's values, which may be a mistake."
+Desserts,Vanilla Ice Cream,93,340,17,7,0,55,140,32,0,16,3,,,,,,,

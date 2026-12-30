@@ -26,8 +26,8 @@ tracks weight and body fat (see [weight-tracking.md](weight-tracking.md)).
 All personal data lives in one SQLite file managed by GRDB. The user exports
 that file to iCloud Drive by hand and can restore it later, which replaces the
 current data. The app is installed from Xcode under a paid Apple Developer
-account, and goes to a few friends through TestFlight. It is not on the App
-Store.
+account, and goes to a few friends through TestFlight. Since 2026-12-29 it is
+also on the [App Store in Canada](https://apps.apple.com/ca/app/trim-food-diary/id6847638453).
 
 **How to read this document.**
 *   This design builds on an ideation brief,
@@ -268,7 +268,8 @@ Each goal ends with the check that shows it has been met.
     search or recent foods.
 *   **G11. Copy a meal slot from another day.** From a slot on the open day,
     the user picks another day and one of its slots. Every entry in that slot is
-    copied into the current slot with the open day's date. Each copy carries the
+    copied into the current slot with the open day's date, except any the user
+    unticks first (since 2026-12-29). Each copy carries the
     source entry's own stored values (G4), not the saved food's current values,
     and keeps its link to the saved food when there is one. Quick-add entries
     are copied as well, and so are the slot's drinks (G13), with their stored
@@ -278,7 +279,8 @@ Each goal ends with the check that shows it has been met.
 
     *Check:* copying Monday's Breakfast into today's Breakfast gives today the
     same totals Monday's Breakfast had, even if one of those saved foods has
-    been edited since Monday.
+    been edited since Monday. With one of its foods unticked, today gets the
+    others only.
 *   **G12. Saved meals.** A meal is a named group of saved foods, each with
     an amount, logged into a slot in one step. The user saves a meal from a
     logged slot ("Save as meal…") or builds one in the Foods tab with the
@@ -424,6 +426,32 @@ Each goal ends with the check that shows it has been met.
     *Check:* 30% protein, 30% fat and 40% carbs of 2,000 kcal show 150, 67 and
     200 g. After a change the next day, the first day still shows 150 g.
 
+*   **G20. Everyday meals.** Each meal slot can have a list of foods and
+    recipes, with amounts, that Trim logs there every day as ordinary
+    entries. The user saves one from a logged slot ("Save as everyday meal"),
+    which replaces the slot's list after asking, or edits it in Settings →
+    Everyday meals. A list starts the day after it is made or changed. Added
+    by the author on 2026-12-30 (schema v17).
+    *   iOS doesn't run Trim in the background, so a day is filled in when Trim
+        is opened, when the day changes while it is open, and after an import,
+        undo or reset. Each list handles a day once, so a deleted entry stays
+        deleted. Days after tomorrow that were handled while the phone's clock
+        was set ahead are forgotten, and handled again when they come.
+    *   Days Trim wasn't opened stay empty, unless the list's "Add on days Trim
+        isn't opened" is on (off by default). It then fills in up to 31 missed
+        days, with the foods and values of that moment. Those days count in the
+        week's averages, which the switch says.
+    *   A food already logged in that slot that day isn't added again. An item
+        that no longer fits its food is left out and marked in Settings, and
+        the others are added.
+    *   A removed slot adds nothing. It keeps its list, which is back when the
+        slot is restored, until the removed slot is deleted.
+
+    *Check:* oatmeal saved from today's Breakfast isn't added again today and is
+    there tomorrow. Deleted tomorrow, it doesn't come back that day. After 3
+    days without opening Trim, those days are empty with the switch off, and
+    have oatmeal with it on.
+
 ## Non-Goals
 
 *   Accounts, sync, a server, a web app, or more than one user per
@@ -433,11 +461,11 @@ Each goal ends with the check that shows it has been met.
     were a non-goal until 2026-12-26, G19.)
 *   Any subscription or in-app purchase. The only recurring cost is the Apple
     Developer Program membership described in The Problem.
-*   A public App Store release *for now*. TestFlight only covers a few
-    friends. If that changes, the privacy label, the ODbL share-alike terms
-    (the About screen offers the offline copy through GitHub Issues),
-    the CNF attribution, the Open Food Facts terms and the restaurants' terms
-    all need another look.
+*   An App Store release outside Canada *for now*. (Any public release was a
+    non-goal until 2026-12-29.) If that changes, the privacy label, the ODbL
+    share-alike terms (the About screen offers the offline copy through GitHub
+    Issues), the CNF attribution, the Open Food Facts terms and the
+    restaurants' terms all need another look.
 *   Reading the nutrition label with the camera.
 *   Logging a recipe by its cooked weight, and recipes inside recipes (G14).
 *   Changing the daily goal automatically. Trim can suggest one from a goal
@@ -930,7 +958,7 @@ copying every row by column name with its id.
 | `key` | TEXT PK | `breakfast`, `lunch`, `dinner` and `snacks` for the built-in slots, which keep these keys when renamed. A slot the user adds gets a lowercase UUID |
 | `name` | TEXT NOT NULL | Trimmed, never empty. Unique across all slots, hidden ones included, ignoring case (enforced by `AppDatabase`) |
 | `sort_order` | INTEGER NOT NULL | Display order. Hidden slots always come after the visible ones: hiding a slot moves it to the end, and adding or restoring one puts it after the visible slots |
-| `hidden` | INTEGER NOT NULL | `1` for a slot the user removed while it had entries or drinks |
+| `hidden` | INTEGER NOT NULL | `1` for a slot the user removed while it had entries, drinks or, since v17, everyday foods |
 
 **Meal slots.**
 1.  Removing a slot with no entries deletes it. Removing one with entries
@@ -939,7 +967,10 @@ copying every row by column name with its id.
     listed. Once its last entry is deleted or moved to another slot, the
     hidden slot is deleted. Since schema v9, a drink in the slot counts as
     an entry for all of this, and deleting a removed slot deletes its
-    drinks with its entries.
+    drinks with its entries. Since v17, so does an everyday food (G20): a slot
+    with some is hidden, not deleted, and a hidden slot stays until it has
+    no entries, drinks or everyday foods. Deleting a removed slot deletes its
+    everyday list too.
 2.  At least one slot is always visible.
 3.  Adding a slot with a hidden slot's name restores that slot instead of
     making a second one. Restore puts a slot after the visible ones.
@@ -956,6 +987,17 @@ copying every row by column name with its id.
 | `created_at`, `updated_at` | REAL NOT NULL | Unix seconds |
 | `recipe_food_id` | INTEGER UNIQUE | v4. Set only for a recipe: its linked food, which holds the values of one serving. Foreign key to `food`, `ON DELETE CASCADE` |
 | `servings` | REAL | v4. Set only for a recipe |
+| `everyday_slot` | TEXT UNIQUE | v17. Set only for a slot's everyday list (G20), which isn't shown as a saved meal. Foreign key to `meal_slot(key)`, `ON DELETE CASCADE` |
+| `fills_missed_days` | INTEGER NOT NULL | v17. 1 when the everyday list is also added to days Trim wasn't opened |
+
+**`everyday_day`** (schema v17): the days each everyday list has handled,
+whether or not anything was logged, so that a deleted entry isn't added again.
+Its first day is when the list was made; earlier days are never filled in.
+
+| Column | Type | Notes |
+| --- | --- | --- |
+| `meal_id` | INTEGER NOT NULL | Foreign key to `meal`, `ON DELETE CASCADE`. Primary key with `date` |
+| `date` | TEXT NOT NULL | `YYYY-MM-DD` |
 
 **`meal_item`** (schema v2): one saved food in a meal or a recipe, with its
 amount.
@@ -1134,8 +1176,8 @@ data or Undo, in one write transaction and without the network:
     slots) on 2026-12-14, v10 (only typed foods listed) on 2026-12-17,
     v11 (goal history) on 2026-12-17, v12 (workouts from Apple Health) on
     2026-12-19, v13 (weight) on 2026-12-21, v14 (seltzer and custom
-    drinks) on 2026-12-22, v15 (macro goals) on 2026-12-25, and v16 (steps)
-    on 2026-12-26.
+    drinks) on 2026-12-22, v15 (macro goals) on 2026-12-25, v16 (steps) on
+    2026-12-26, and v17 (everyday meals) on 2026-12-30.
 *   `eraseDatabaseOnSchemaChange` is never turned on.
 *   Each new schema version adds a saved export of that version to
     `CalTrackTests/Fixtures/exports/`. A test imports every fixture.
@@ -1399,9 +1441,10 @@ A `TabView` with four tabs: **Day**, **Week**, **Foods** and **Settings**. While
         its drinks (G13), with kcal and macro subtotals that include the
         drinks. Each has an **Add** button and a menu with
         "Copy from another day…", "Add drink…" (when alcohol is on),
-        "Save as meal…", plus **Nutrients** when tracking is on and the
-        slot has entries or drinks. A hidden slot's section has no Add,
-        "Copy from another day…" or "Add drink…"; its entries can still
+        "Save as meal…", "Save as everyday meal" (G20), plus **Nutrients**
+        when tracking is on and the slot has entries or drinks. A hidden
+        slot's section has no Add, "Copy from another day…", "Add drink…" or
+        "Save as everyday meal"; its entries can still
         be edited, moved to a visible slot, deleted and saved as a meal, and
         its drinks edited and deleted.
     *   An Alcohol section (G13), between the slots and exercise, when the
@@ -1536,8 +1579,8 @@ A `TabView` with four tabs: **Day**, **Week**, **Foods** and **Settings**. While
     the ingredients and servings into a new recipe and opens it. It is off
     with no ingredients, with invalid servings and while reordering.
 *   **CopySlotSheet**: a date picker plus a slot picker. It shows a preview of
-    the entries, then copies them with new `date`, `slot` and `created_at`
-    values.
+    the entries and drinks, all ticked, then copies the ticked ones with new
+    `date`, `slot` and `created_at` values.
 *   **Week**: 7 day rows, the averages with the "n of 7 days logged" count, and
     previous and next period buttons. The title gives the first and last
     day, and Today shows when the week on screen isn't today's week (for
@@ -1606,11 +1649,18 @@ A `TabView` with four tabs: **Day**, **Week**, **Foods** and **Settings**. While
     *   **Diary**:
         *   **Meal slots** (G15): rename in place, drag to reorder (Edit), swipe
             to remove, + to add, and a Removed section with Restore;
+        *   **Everyday meals** (G20, added 2026-12-30): a page per visible slot
+            with its foods (tap to change the amount, swipe to delete), **Add
+            food** through the food picker, and **Add on days Trim isn't
+            opened**;
         *   **Week starts** (G7): "7 days ago", then the weekdays in the phone
             calendar's order;
     *   **Appearance**: **Theme** (added 2026-12-21): Line art, the default, or
         Standard, the system look. With line art, **Accent colour**, which is
-        darkened or lightened when it would be hard to read, and **Show plate**.
+        darkened or lightened when it would be hard to read, **Box contrast**
+        (added 2026-12-29), a slider for how far boxes stand out from the page,
+        from not at all to more than in Standard, whose contrast is about the
+        default, and **Show plate**.
         **App icon** was removed on 2026-12-21, with the icons that weren't line
         art. They are in the archive (not in the public repository);
     *   **Data**: Export, Import, Undo last import and the date of the last
@@ -1834,7 +1884,7 @@ and "Not chosen" repeat the brief's own wording.
     import replaces them, a change from brief decision 18 (G8). A restore on
     a new phone therefore brings back the goal and exercise mode too, and
     "Undo last import" brings back the ones that were replaced.
-*   **Exception (2026-12-21):** Theme, Accent colour and Show plate are in
+*   **Exception (2026-12-21):** Theme, Accent colour, Box contrast and Show plate are in
     `UserDefaults`. They are how the app looks on this phone, so exports leave them out and an import doesn't change them. So is
     `welcomePending`, whether the welcome screen is waiting to be shown: in
     the `setting` table, importing an older backup would change it.
@@ -1976,8 +2026,10 @@ and "Not chosen" repeat the brief's own wording.
     top 100 matches. No caching layer is planned.
 *   **Rollout.**
     *   The app is installed from Xcode onto the author's registered iPhone,
-        and goes to friends as external TestFlight testers. A TestFlight build
-        stops opening 90 days after its upload. The steps are in the README.
+        to friends as external TestFlight testers, and since 2026-12-29 to
+        anyone in Canada through the App Store. A TestFlight build stops
+        opening 90 days after its upload. The steps are in `docs/releasing.md`
+        (not in the public repository).
     *   A new build installed over the old one is expected to keep the data,
         as long as the bundle ID and team are unchanged. Manual check 1
         confirms this (Open Question 1).
@@ -2059,7 +2111,7 @@ and "Not chosen" repeat the brief's own wording.
 | Personal database path | `Application Support/CalTrack/personal.sqlite` |
 | Undo snapshot path | `Application Support/CalTrack/pre-import.sqlite` |
 | `application_id` | `0x43414C54` ("CALT") |
-| Open Food Facts User-Agent | `Trim/1.0 (+https://github.com/jdork0/trimapp)` |
+| Open Food Facts User-Agent | `Trim/<version> (+https://github.com/jdork0/trimapp)` |
 | Open Food Facts timeout | 4 seconds for the whole request |
 | Default settings on a new database | No goal; the Day screen shows "Set a daily goal" instead of "remaining". `exercise_mode = adds_to_budget`, but since 2026-12-21 a new install and a factory reset save `off` for the welcome screen. `alcohol_enabled` off. `week_start = rolling` ("7 days ago"). `nutrients_enabled` off, nothing hidden. No exercise percentage or maximum. Weight off, with body fat hidden, weight's Health switch off, and no starting date |
 
@@ -2498,7 +2550,7 @@ warnings:
     func updateEntry(id: Int64, quantity: Double, unit: AmountUnit, slot: Slot? = nil) throws   // unit must come from editUnits
     func moveEntry(id: Int64, to slot: Slot) throws                 // same date; added 2026-12-08
     func deleteEntry(id: Int64) throws
-    func copySlot(from: (LocalDate, Slot), to: (LocalDate, Slot)) throws -> Int   // returns entries + drinks copied (drinks since v9)
+    func copySlot(from: (LocalDate, Slot), to: (LocalDate, Slot), only: Set<SlotItemID>? = nil) throws -> Int   // nil copies all; returns entries + drinks copied (drinks since v9)
 
     // Meal slots (v5, G15)
     func mealSlots() throws -> MealSlots
@@ -2552,7 +2604,9 @@ warnings:
         slot. It copies every column except `id`, `date`, `slot` and
         `created_at`. Every copy gets the same `created_at` (now). The copies
         are inserted in the source order, so ordering by `(created_at, id)`
-        keeps that order.
+        keeps that order. With `only`, it copies just those items and
+        ignores ids from outside the source slot. A `SlotItemID` says
+        whether it is an entry or a drink, since the two can share a row id.
     *   `moveEntry` (added 2026-12-08) changes only `slot`. It keeps
         `created_at`, so the entry sits among the target slot's entries in
         logged order, and `lastUse` and "Recent" don't change. Moving to the
@@ -2729,6 +2783,7 @@ re-creates the child and its query.
 *   **Type / Scope**: GRDBQuery request.
 *   **Proposed Changes**: Input `(date, slot)`. Output entries, drinks
     (since schema v9) and their total kcal, for the copy-slot preview.
+    `excluding` gives the preview without the unticked items.
 
 #### Core: CNF (`CalTrack/Core/CNF/`)
 
@@ -2855,7 +2910,7 @@ re-creates the child and its query.
     *   The request is `GET
         https://world.openfoodfacts.org/api/v3/product/{key}?fields=code,product_name,brands,nutriments,serving_size,serving_quantity,quantity,product_quantity_unit,serving_quantity_unit`,
         with the User-Agent
-        `Trim/1.0 (+https://github.com/jdork0/trimapp)`.
+        `Trim/<version> (+https://github.com/jdork0/trimapp)`.
     *   `struct OFFClient: OFFLookup, Sendable` has a `URLSession` built with
         `timeoutIntervalForRequest = 4` and `timeoutIntervalForResource = 4`,
         plus `waitsForConnectivity = false`. It also races the request
@@ -3052,9 +3107,13 @@ re-creates the child and its query.
 *   **Proposed Changes**:
     *   A source date picker (default: the day before the target date) and a
         source slot picker (default: the target slot).
-    *   A preview through `@Query(SlotPreviewRequest)`.
-    *   A "Copy n items" button, which calls `copySlot`. It is disabled when
-        the preview is empty.
+    *   A preview through `@Query(SlotPreviewRequest)`. Every item starts
+        ticked, and tapping one unticks it. With two or more items, the
+        header has "Deselect all" or "Select all". The kcal total counts
+        the ticked items. The sheet keeps what was unticked, so another
+        day or slot starts fully ticked.
+    *   A "Copy n items" button, which calls `copySlot` with the ticked
+        items. It is disabled when none is ticked.
 
 ##### 40. `CalTrack/Features/AddFood/AddFoodSheet.swift` (Create)
 
@@ -3328,8 +3387,8 @@ re-creates the child and its query.
         in the Simulator.
     *   A row showing the date of the last export, kept in UserDefaults. It is
         display only, so it isn't part of the data.
-    *   **Theme**, **Accent colour** and **Show plate** (`ThemePicker`), also
-        kept in UserDefaults (see A16). A factory reset clears them.
+    *   **Theme**, **Accent colour**, **Box contrast** and **Show plate**
+        (`ThemePicker`), also kept in UserDefaults (see A16). A factory reset clears them.
     *   "Canadian Nutrient File unavailable" when `CNFDatabase` is nil.
     *   **About**, which links to `AboutView` (added in M5).
 
@@ -3519,6 +3578,8 @@ re-creates the child and its query.
         edited. It gives every copy the same `created_at`, and the copies
         keep the source order (G11). It copies the slot's drinks too, with
         their stored kcal and carbs, and a slot with only drinks copies.
+        With `only`, it copies just those items, tells an entry from a
+        drink with the same id, and ignores ids from another slot.
     *   A duplicate barcode or `cnf_id` throws
         `AppDatabaseError.duplicate(existingID:)` with the existing food's
         ID.
@@ -3661,7 +3722,8 @@ re-creates the child and its query.
     *   `SettingsRequest` returns the defaults from Fixed values when the
         `setting` table is empty.
     *   `SlotPreviewRequest` returns a slot's entries and drinks and their
-        kcal total, including a slot with only drinks.
+        kcal total, including a slot with only drinks. `excluding` leaves
+        out the given items and their kcal.
     *   `FoodDetailRequest` returns a food and its portions in `sort_order`.
     *   `SavedFoodsListRequest` with a query returns only matching foods.
     *   (Added in M2.) `OlderEntriesRequest` returns the entries whose `kcal`

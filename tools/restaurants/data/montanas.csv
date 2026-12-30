@@ -1,0 +1,176 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Classic Kick-Starters,Double Dusted Chicken Wings with Blue Cheese Dressing - 8 pieces,543,1490,104,21,1,420,700,63,3,1,74,75,850,5,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",
+Classic Kick-Starters,Double Dusted Chicken Wings with Ranch Dressing - 8 pieces,543,1480,103,20,1,420,650,62,3,2,74,75,850,5,,,"Egg, Wheat",
+Classic Kick-Starters,Oven-Baked Antojitos with Sour Cream & Pesto Sauce,365,910,57,32,1.5,115,1760,74,4,14,27,550,450,4.5,,,"Milk, Mustard, Soy, Sulphites, Wheat",
+Classic Kick-Starters,KAPOW! Shrimp,306,630,32,3.5,0.4,65,1890,65,3,28,20,150,225,2,,,"Crustaceans, Egg, Fish, Milk, Mustard, Shellfish, Wheat",
+Classic Kick-Starters,Four Cheese Spinach Dip,440,1220,64,28,1.5,115,1860,127,5,12,31,350,650,6,,,"Milk, Mustard, Sulphites, Wheat",
+Classic Kick-Starters,Deep Fried Pickles,296,540,35,3.5,0.4,10,2210,51,2,5,6,75,225,4,,,"Egg, Milk, Wheat",
+Classic Kick-Starters,Loaded Garlic & Cheese Pull Apart Bread,297,950,58,24,1,110,1730,75,4,4,31,450,350,6,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",
+Classic Kick-Starters,Cheese Nachos with Sour Cream & Salsa,728,1830,101,50,2.5,255,3870,132,10,9,93,2400,1000,1.75,,,"Milk, Sulphites",
+Classic Kick-Starters,Pulled Pork Nachos with Sour Cream & Salsa,908,2230,123,58,2.5,355,4310,152,10,26,121,2450,1500,3.5,,,"Milk, Soy, Sulphites",
+Classic Kick-Starters,Beef Nachos with Sour Cream & Salsa,898,2120,123,56,4,310,4430,140,11,12,108,2400,1400,4,,,"Milk, Sulphites",
+Classic Kick-Starters,"BBQ Brisket ""Burnt Ends""",287,880,66,22,0.1,115,1600,42,2,14,30,100,550,4.5,,,"Milk, Mustard, Soy, Sulphites, Wheat",
+Classic Kick-Starters,Smoked Brisket Potato Skins,361,920,64,31,1,165,1590,39,3,10,48,950,1050,3,,,"Milk, Soy, Sulphites",
+Classic Kick-Starters,Pot Roast Soup,271,130,2.5,1,0.1,10,1060,22,2,4,6,20,400,1,,,"Barley, Milk, Soy, Wheat",
+Classic Kick-Starters,Broccoli & Cheddar Soup,309,170,8,3.5,0.2,20,1200,20,3,4,6,150,225,0.75,,,"Milk, Soy, Wheat",Select locations only.
+Classic Kick-Starters,Chicken Tortilla Soup,283,100,3.5,0.5,0,5,580,13,2,3,4,30,175,1,,,"Soy, Wheat",Select locations only.
+Classic Kick-Starters,Harvest Butternut Squash Soup,299,190,9,5,0.3,25,940,26,3,10,3,75,450,1.5,,,"Milk, Soy, Wheat",Select locations only.
+Classic Kick-Starters,Tomato Basil Bisque,274,140,7,4,0.3,20,800,17,2,5,2,50,225,1,,,"Milk, Soy, Wheat",Select locations only.
+Classic Kick-Starters,Starter Caesar Salad,169,280,23,6,0.4,35,550,10,1,3,9,150,125,2,,,"Egg, Fish, Milk, Mustard, Wheat",
+Classic Kick-Starters,Starter House Salad (No Dressing),162,50,1,0,0,0,90,10,2,4,2,40,250,1.25,,,"Milk, Wheat",
+Fall-Off-The-Bone Ribs,Pork Back Ribs,252,720,48,17,0.4,180,1880,17,2,10,51,125,700,3,,,"Soy, Sulphites",The page lists sides separately.
+Fall-Off-The-Bone Ribs,Pork Back Ribs - Large,463,1310,88,32,0.5,335,3450,32,3,17,94,225,1300,5.5,,,"Soy, Sulphites",The page lists sides separately.
+Fall-Off-The-Bone Ribs,Honkin' Beef Rib,400,1000,64,28,0,320,880,12,0,8,100,40,1200,12,,,"Soy, Sulphites",The page lists sides separately.
+Fall-Off-The-Bone Ribs,Rib & Wing Combo - Taster,411,1130,76,20,0.5,325,1410,41,2,7,71,100,850,4.5,,,"Soy, Sulphites, Wheat",The page lists sides separately.
+Fall-Off-The-Bone Ribs,Rib & Wing Combo - Regular,495,1370,93,26,0.5,385,2030,47,3,10,88,150,1100,5.5,,,"Soy, Sulphites, Wheat",The page lists sides separately.
+Fall-Off-The-Bone Ribs,Rib & Wing Combo - Large,705,1960,133,41,1,535,3600,61,4,18,131,250,1650,8,,,"Soy, Sulphites, Wheat",The page lists sides separately.
+Steaks,7 oz Sirloin Steak,200,420,22,6,0.5,145,390,1,0,0,55,10,700,5.5,,,"Milk, Mustard, Soy",The page lists sides separately.
+Steaks,10 oz Sirloin Steak,283,600,31,8,1,210,640,1,0,0,79,20,1050,7.5,,,"Milk, Mustard, Soy",The page lists sides separately.
+Steaks,12 oz Striploin Steak,304,750,47,15,2,225,650,1,0,0,80,40,1050,9.5,,,"Milk, Mustard, Soy",The page lists sides separately.
+Steaks,Steak Topper - 2 Onion Rings,60,150,10,1,0,0,310,15,1,2,2,20,50,0.75,,,"Soy, Wheat",The page lists sides separately.
+Steaks,Steak Topper - Mushroom & Onion,153,120,9,3,0.1,5,280,6,1,2,3,10,350,0.75,,,"Barley, Milk, Soy, Sulphites, Wheat",The page lists sides separately.
+Steaks,Steak Topper - 2 Shrimp Skewers,106,120,7,2,0,180,660,2,1,0,13,50,20,0.5,,,"Crustaceans, Milk, Shellfish, Soy, Sulphites",The page lists sides separately.
+Steaks,Steak Topper - Sizzling Mushroom Skillet,247,340,29,8,0.1,0,500,9,3,4,7,10,750,1.25,,,"Milk, Soy, Sulphites",The page lists sides separately.
+Steaks,Steak Topper - Garlic & Herb Butter,15,100,12,7,0.5,30,105,0,0,0,0.2,10,10,0,,,"Milk, Sulphites",The page lists sides separately.
+Dig In Dishes,Veggie Fajitas,716,850,38,18,0.5,60,2300,102,16,25,34,700,1150,4.5,,,"Milk, Soy, Wheat",
+Dig In Dishes,Chicken Fajitas,732,940,45,20,0.5,125,2350,86,12,21,52,700,1300,5.5,,,"Milk, Soy, Wheat",
+Dig In Dishes,Buttermilk Fried Chicken,639,900,44,10,0.2,95,2370,95,8,23,36,200,1250,5.5,,,"Egg, Milk, Soy, Wheat",
+Dig In Dishes,Beer-Battered Fish & Chips 1 pc,282,520,38,5,0.4,70,1560,29,3,17,16,50,300,1,,,"Barley, Egg, Fish, Milk, Mustard, Wheat",Without seasoned fries.
+Dig In Dishes,Beer-Battered Fish & Chips 2 pcs,418,710,49,6,0.5,115,2020,37,3,18,31,75,600,1.5,,,"Barley, Egg, Fish, Milk, Mustard, Wheat",Without seasoned fries.
+Dig In Dishes,Tender Chicken Strips,263,520,26,2,0.1,50,1220,42,2,12,31,20,100,3,,,"Egg, Milk, Soy, Sulphites, Wheat",Without seasoned fries.
+Dig In Dishes,Creamy Mac N' Cheese,555,950,48,23,1,140,1840,90,3,20,42,900,400,3.5,,,"Egg, Milk, Soy, Sulphites, Wheat",
+Dig In Dishes,Creamy Mac N' Cheese with Crispy Bacon,566,1010,53,25,1,150,2040,90,3,20,45,900,450,4,,,"Egg, Milk, Soy, Sulphites, Wheat",
+Dig In Dishes,Creamy Mac N' Cheese with Buffalo Chicken,670,1190,60,27,1.5,160,2860,107,3,26,55,900,450,4.5,,,"Egg, Milk, Mustard, Soy, Sulphites, Wheat",
+Dig In Dishes,Creamy Mac N' Cheese with Brisket Burnt Ends,642,1300,78,36,1.5,200,2360,93,3,23,55,950,600,5,,,"Egg, Milk, Soy, Sulphites, Wheat",
+Dig In Dishes,Chicken Burrito Bowl,661,1290,36,11,0.5,105,2710,102,11,10,42,300,1300,2.5,,,"Barley, Egg, Milk, Soy, Sulphites","The page prints 1290 Calories, but its fat, carbs and protein add up to about 900."
+Dig In Dishes,Apple Pecan Harvest Salad,373,530,36,7,0.5,30,620,46,7,34,9,100,450,2.5,,,"Milk, Mustard, Soy, Tree Nuts",
+Dig In Dishes,Chicken Apple Pecan Harvest Salad,502,710,46,10,0.5,95,1160,46,8,34,31,125,850,3.5,,,"Milk, Mustard, Soy, Tree Nuts",
+Dig In Dishes,Caesar Salad (main size),282,540,42,9,0.5,50,1070,28,2,6,14,250,175,3.5,,,"Egg, Fish, Milk, Mustard, Wheat",
+Dig In Dishes,Chicken Caesar Salad,411,720,52,12,1,115,1610,29,2,6,36,300,550,4.5,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",
+Dig In Dishes,Club Salad,454,890,70,19,1.5,95,1560,42,3,18,24,600,550,4,,,"Egg, Milk, Mustard, Wheat",
+Dig In Dishes,Chicken Club Salad,584,1070,80,22,1.5,160,2100,43,4,18,46,600,950,4.5,,,"Egg, Milk, Mustard, Soy, Wheat",
+Hand-Helds,Brisket Burger,424,1240,87,31,3,225,1970,71,4,14,47,300,800,7,,,"Barley, Egg, Milk, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Chipotle Firecracker Burger,385,1110,72,26,2.5,190,2080,76,4,14,44,300,750,6.5,,,"Barley, Egg, Milk, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Canadian Burger EH!,411,990,64,24,2.5,205,1980,58,2,13,47,300,800,6,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Veggie Burger,397,840,50,20,1,90,1550,70,8,15,34,350,800,6,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Chicken Tacos,346,570,23,8,0.4,95,2010,48,4,15,35,300,650,3,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",The page lists sides separately.
+Hand-Helds,"BBQ Brisket ""Burnt Ends"" Taco",339,770,51,19,0.5,85,2050,54,4,19,26,350,550,3.5,,,"Egg, Fish, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Smokehouse Wrap,573,1480,79,29,1,130,3610,138,6,20,57,700,900,9,,,"Barley, Egg, Fish, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Southern Fried Chicken Sandwich,386,870,48,12,1,140,2040,76,5,9,34,175,650,5.5,,,"Barley, Egg, Milk, Mustard, Soy, Wheat",The page lists sides separately.
+Hand-Helds,Southern Fried Chicken Sandwich - Spicy,421,930,49,12,1,140,2450,89,5,18,34,175,700,5.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,Pulled Pork Sandwich,323,780,42,17,0.5,155,1060,66,3,22,36,150,600,4.5,,,"Barley, Egg, Milk, Mustard, Soy, Sulphites, Wheat",The page lists sides separately.
+Hand-Helds,BBQ Brisket Sandwich,374,1090,70,30,0.5,190,2050,77,4,18,42,350,750,6,,,"Barley, Egg, Milk, Soy, Sulphites, Wheat",The page lists sides separately.
+For the Lunchtime Rush,Lunch - Ribs Taster Plate,222,650,38,14,0.3,140,1490,37,2,19,37,125,500,3,,,"Egg, Milk, Soy, Sulphites, Wheat",
+For the Lunchtime Rush,Chicken Club Wrap,394,840,53,21,1,95,1950,55,4,6,38,600,500,4.5,,,"Egg, Milk, Mustard, Soy, Wheat",
+For the Lunchtime Rush,Classic Burger,278,780,54,18,2,155,1110,46,2,3,30,125,550,5,,,"Barley, Egg, Milk, Mustard, Wheat",
+For the Lunchtime Rush,Lunch Trio - Pot Roast Soup,153,80,1.5,0.5,0.1,5,630,14,1,2,3,10,225,0.75,,,"Barley, Milk, Soy, Wheat",
+For the Lunchtime Rush,Lunch Trio - Tomato Basil Bisque,155,90,4,2,0.2,10,480,12,1,3,1,30,125,0.75,,,"Milk, Soy, Wheat",Select locations only.
+For the Lunchtime Rush,Lunch Trio - Broccoli & Cheddar Soup,175,100,5,2,0.1,10,710,13,1,2,4,75,125,0.5,,,"Milk, Soy, Wheat",Select locations only.
+For the Lunchtime Rush,Lunch Trio - Chicken Tortilla Soup,160,60,2,0.4,0,5,360,9,1,1,2,10,100,0.75,,,"Soy, Wheat",Select locations only.
+For the Lunchtime Rush,Lunch Trio - Harvest Butternut Squash Soup,169,120,5,3,0.2,15,560,16,2,6,2,50,250,1,,,"Milk, Soy, Wheat",Select locations only.
+For the Lunchtime Rush,Lunch Trio - 1/2 Pulled Pork Sandwich,163,360,14,4.5,0,50,510,39,2,10,18,30,300,2.5,,,"Egg, Mustard, Soy, Sulphites, Wheat",
+For the Lunchtime Rush,Lunch Trio - 1/2 Chicken Club Wrap,197,420,27,10,0.4,50,970,28,2,3,19,300,250,2.25,,,"Egg, Milk, Mustard, Soy, Wheat",
+For the Lunchtime Rush,Lunch Trio - 1/2 BBQ Brisket Sandwich,175,470,24,9,0,55,910,44,2,8,18,40,350,3.5,,,"Milk, Soy, Sulphites, Wheat",
+For the Lunchtime Rush,Lunch Trio - Caesar Salad,131,230,20,4.5,0.4,25,430,7,1,2,6,125,75,1.5,,,"Egg, Fish, Milk, Mustard, Wheat",
+For the Lunchtime Rush,Lunch Trio - House Salad (No Dressing),153,45,0.5,0,0,0,70,9,2,4,2,40,225,1,,,"Milk, Wheat",
+Kids,Kids Scoobi Doo Noodles with Alfredo Sauce,242,370,15,5,0.2,20,550,47,2,2,11,125,175,2.25,,,"Milk, Soy, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Kids Noodles with Butter,218,530,36,19,1,70,300,44,2,1,10,100,125,2.25,,,"Milk, Soy, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Cheesy Cheese Pizza (kids),200,480,20,10,0.4,40,880,48,4,4,20,400,125,3,,,"Milk, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Kids Burger,214,590,34,10,2,120,840,43,2,2,30,125,450,5,,,"Barley, Egg, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Kids Tender Chicken Strips,160,330,16,1,0.1,30,760,30,1,11,18,10,30,1.75,,,"Egg, Milk, Soy, Sulphites, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Kids Ooey Gooey Grilled Cheese,119,390,21,12,0.5,55,470,41,2,2,12,225,150,2.5,,,"Milk, Soy, Wheat","Sides, desserts and drinks are listed separately."
+Kids,Kids Pork Back Ribs,126,360,24,9,0.2,90,940,9,1,5,26,50,350,1.5,,,"Soy, Sulphites","Sides, desserts and drinks are listed separately."
+Kids,Fries & Carrot Sticks (kids side),178,330,20,1.5,0.2,0,760,37,3,2,3,20,500,0.5,,,,
+Kids,Garlic Mashed Potatoes (kids side),113,110,5,1,0,5,450,15,2,2,2,30,250,0.5,,,Milk,
+Kids,In-House Baked Beans (kids side),85,90,0.4,0.1,0,0,270,20,3,11,4,50,225,1,,,"Soy, Sulphites",
+Kids,Cucumber Coins (kids side),71,10,0.1,0,0,0,1,2,0,1,0.4,10,100,0.2,,,,
+Kids,Apple Slices (kids side),71,40,0.1,0,0,0,1,10,2,7,0.2,0,75,0.1,,,,
+Kids,Coleslaw (kids side),85,100,7,1,0.1,5,260,8,2,6,1,20,30,0.4,,,"Egg, Mustard",
+Kids,Caesar Salad (kids side),131,230,20,4.5,0.4,25,430,7,1,2,6,125,75,1.5,,,"Egg, Fish, Milk, Mustard, Wheat",
+Kids,"House Salad (No Dressing, kids side)",153,45,0.5,0,0,0,70,9,2,4,2,40,225,1,,,"Milk, Wheat",
+Kids,Fresh Baked Cookie (kids),51,220,10,4.5,0,10,160,31,1,19,3,10,75,1.25,,,"Egg, Milk, Soy, Sulphites, Wheat",
+Kids,Mini Ice Cream Sandwich (kids),65,90,2,1,0.1,5,45,15,0,7,1,0,40,0,,,"Milk, Soy, Wheat",
+Kids,Wagon Wheel Cookie (kids),35,150,5,4,0.1,0,45,25,1,15,1,10,40,1,,,"Milk, Soy, Sulphites, Wheat",
+Kids,Kids Cotton Candy Shirley Temple,257,190,0,0,0,0,45,49,0,42,0,10,175,0.2,,,Sulphites,
+Kids,Cotton Candy Icy (kids),178,210,4,2.5,0,10,25,45,0,43,1,40,40,0,,,"Milk, Soy",
+Kids,Frozen Hot Chocolate (kids),212,390,15,10,0.1,30,250,60,2,48,4,175,700,2,,,"Milk, Soy",
+The Sweet Stuff,Shake n' Share Mini Donuts,213,820,33,11,0.1,5,700,126,2,89,7,40,250,2,,,"Egg, Milk, Soy, Wheat",
+The Sweet Stuff,Skillet Cookie,302,860,25,12,0,40,570,151,2,108,9,175,450,2.5,,,"Egg, Milk, Soy, Sulphites, Wheat",
+The Sweet Stuff,Triple Layer Chocolate Cake,271,970,49,28,0.1,75,590,124,4,90,10,175,450,13,,,"Egg, Milk, Soy, Wheat",
+Sides,Seasoned Fries,241,470,29,2,0.2,0,1070,52,4,2,4,30,650,0.75,,,,
+Sides,Poutine,405,740,48,14,1.5,65,2010,60,4,2,20,500,750,1,,,"Milk, Soy, Sulphites, Wheat",
+Sides,Baked Potato with Sour Cream and Butter,316,430,13,7,0.2,25,310,68,7,6,10,125,1700,3,,,Milk,
+Sides,Loaded Baked Potato,342,470,15,6,0.1,35,550,69,7,7,18,225,1800,3.5,,,Milk,
+Sides,Mashed Potato (no gravy),227,230,10,2.5,0,10,890,31,3,5,5,75,500,1,,,Milk,
+Sides,Rice Pilaf,113,170,2,1,0,5,570,35,1,1,3,20,125,0.5,,,"Barley, Milk",
+Sides,In-House Baked Beans,85,90,0.4,0.1,0,0,270,20,3,11,4,50,225,1,,,"Soy, Sulphites",
+Sides,Coleslaw,85,100,7,1,0.1,5,260,8,2,6,1,20,30,0.4,,,"Egg, Mustard",
+Sides,"House Salad (no dressing, side)",153,45,0.5,0,0,0,70,9,2,4,2,40,225,1,,,"Milk, Wheat",
+Sides,Caesar Salad (side),131,230,20,4.5,0.4,25,430,7,1,2,6,125,75,1.5,,,"Egg, Fish, Milk, Mustard, Wheat",
+Sides,Cornbread,54,170,6,2,0.1,20,230,25,1,13,3,30,30,1,,,"Egg, Milk, Soy, Wheat",
+Sides,Sweet Potato Fries with Chipotle Dip,221,590,41,5,0.5,10,650,54,3,18,3,50,600,1,,,"Egg, Milk, Mustard, Soy",
+Sides,Fresh Veggies,128,110,8,2,0,0,80,8,3,3,2,40,225,1,,,"Milk, Soy",
+Sides,Onion Rings,121,300,19,2,0.1,0,610,30,1,4,4,40,100,1.25,,,"Soy, Wheat",
+Sides,Creamy Potato Smashers,213,370,20,11,0.5,50,430,39,4,5,11,200,950,1.75,,,Milk,
+Sides,Beef Gravy,66,30,1,0.3,0,0,320,4,0,0,1,10,20,0.2,,,"Milk, Soy, Sulphites, Wheat",
+Add-Ons,Crispy Cajun Onions (add-on),71,130,7,0.5,0,0,280,16,2,3,2,20,100,0.75,,,"Milk, Wheat",
+Add-Ons,Cheddar Cheese Slice (add-on),21,80,7,4.5,0.2,20,150,0,0,0,5,150,20,0,,,Milk,
+Add-Ons,Bacon Slices (add-on),11,60,5,2,0,10,200,0,0,0,3,0,50,0.1,,,,
+Add-Ons,1/4 lb Cheese (add-on),113,390,29,19,1,95,850,3,0,0,29,850,100,0.3,,,Milk,
+Add-Ons,Grilled Seasoned Chicken Breast (add-on),130,180,10,2.5,0,65,540,1,0,0,22,10,400,0.75,,,"Milk, Soy",
+Add-Ons,Buffalo Chicken Tenders (add-on),120,320,12,1,0.1,20,1000,19,1,7,12,10,50,1,,,"Egg, Milk, Mustard, Soy, Wheat","The page prints 320 Calories, but its fat, carbs and protein add up to about 230, which is also what they add to the mac n' cheese."
+Add-Ons,BBQ Brisket Burnt Ends (add-on),93,350,31,11,0.1,55,510,5,0,4,13,20,225,1.25,,,"Soy, Sulphites",
+Add-Ons,Guacamole (add-on),57,120,7,1,0,0,260,6,4,0,2,0,250,0,,,,
+Add-Ons,Sour Cream (add-on),31,35,1.5,1,0,5,15,3,0,2,2,50,75,0,,,Milk,
+Add-Ons,Salsa (add-on),62,20,0,0,0,0,430,6,2,2,1,0,150,0,,,,
+Add-Ons,Gluten Free Bun (add-on),85,260,9,5,0.1,0,570,40,1,8,5,20,100,0.5,,,Egg,
+Add-Ons,3 oz Brisket (add-on),85,270,24,10,0,65,490,0,0,0,14,20,225,1.25,,,,
+Sauces & Dressings,Caesar Dressing,27,140,15,2.5,0.3,10,230,1,0,0,1,20,20,0.1,,,"Egg, Fish, Milk, Mustard",
+Sauces & Dressings,Balsamic Vinaigrette,30,80,7,1,0.1,0,210,3,0,3,0.1,10,30,0.3,,,Mustard,
+Sauces & Dressings,Ranch Dressing,28,90,10,1.5,0.2,10,220,1,0,1,0.2,0,20,0.1,,,Egg,
+Sauces & Dressings,Blue Cheese Dressing,28,100,10,2,0.2,10,260,2,0,0,0.4,0,20,0,,,"Egg, Fish, Milk, Mustard, Soy",
+Sauces & Dressings,Creamy Cilantro Dressing,28,130,14,2,0.3,10,230,1,0,1,1,10,30,0.1,,,"Egg, Milk, Soy",
+Sauces & Dressings,Buttermilk Dill Dressing,29,160,16,2.5,0.3,10,200,2,0,1,1,20,40,0.1,,,"Egg, Milk, Mustard",
+Sauces & Dressings,Tartar Sauce,60,200,20,3,0.2,20,480,12,0,10,0,20,0,0,,,"Egg, Mustard",
+Sauces & Dressings,Plum Sauce,30,60,0,0,0,0,90,14,0,11,0.1,0,10,0,,,Sulphites,
+Sauces & Dressings,Texas Bold BBQ Sauce - 1 fl oz,37,70,0,0,0,0,280,17,0,13,0.3,10,125,0.3,,,"Soy, Sulphites",
+Sauces & Dressings,Texas Bold BBQ Sauce - 2 fl oz,74,140,0.1,0,0,0,560,35,1,26,1,30,225,0.75,,,"Soy, Sulphites",
+Sauces & Dressings,Texas Bold BBQ Sauce - 3 fl oz,111,210,0.1,0,0,0,840,52,1,39,1,40,350,1,,,"Soy, Sulphites",
+Sauces & Dressings,Texas Bold BBQ Sauce - 4 fl oz,148,280,0.1,0,0,0,1120,69,1,53,1,50,450,1.25,,,"Soy, Sulphites",
+Sauces & Dressings,Apple Butter BBQ Sauce - 1 fl oz,38,70,0,0,0,0,140,18,0,17,0.2,10,75,0.2,,,"Soy, Sulphites",
+Sauces & Dressings,Apple Butter BBQ Sauce - 2 fl oz,76,150,0.1,0,0,0,290,37,0,34,0.5,20,175,0.4,,,"Soy, Sulphites",
+Sauces & Dressings,Apple Butter BBQ Sauce - 3 fl oz,114,220,0.1,0,0,0,430,55,0,51,1,20,250,0.5,,,"Soy, Sulphites",
+Sauces & Dressings,Apple Butter BBQ Sauce - 4 fl oz,153,290,0.2,0,0,0,580,74,0,68,1,30,350,0.75,,,"Soy, Sulphites",
+Sauces & Dressings,Honey Chipotle BBQ Sauce - 1 fl oz,38,80,0.1,0,0,0,320,20,0,17,0.4,10,100,0.2,,,"Soy, Sulphites",
+Sauces & Dressings,Honey Chipotle BBQ Sauce - 2 fl oz,76,160,0.2,0,0,0,630,39,0,34,1,20,200,0.4,,,"Soy, Sulphites",
+Sauces & Dressings,Honey Chipotle BBQ Sauce - 3 fl oz,114,240,0.3,0,0,0,950,59,0,50,1,30,300,0.5,,,"Soy, Sulphites",
+Sauces & Dressings,Honey Chipotle BBQ Sauce - 4 fl oz,153,320,0.4,0,0,0,1260,79,0,67,2,40,400,0.75,,,"Soy, Sulphites",
+Sauces & Dressings,Honey Garlic BBQ & Wing Sauce - 1 fl oz,36,70,0,0,0,0,180,16,0,15,0.2,0,20,0,,,"Soy, Wheat",
+Sauces & Dressings,Honey Garlic BBQ & Wing Sauce - 2 fl oz,72,130,0,0,0,0,360,33,0,29,0.5,0,40,0.1,,,"Soy, Wheat",
+Sauces & Dressings,Honey Garlic BBQ & Wing Sauce - 3 fl oz,109,200,0,0,0,0,540,49,0,44,1,10,50,0.1,,,"Soy, Wheat",
+Sauces & Dressings,Honey Garlic BBQ & Wing Sauce - 4 fl oz,145,270,0.1,0,0,0,720,65,0,59,1,10,75,0.2,,,"Soy, Wheat",
+Sauces & Dressings,Mild Wing Sauce - 1 fl oz,35,60,1,0.1,0,0,330,12,0,11,0.4,0,75,0.1,,,"Mustard, Soy",
+Sauces & Dressings,Mild Wing Sauce - 2 fl oz,69,120,2.5,0.2,0,0,670,25,1,23,1,10,150,0.3,,,"Mustard, Soy",
+Sauces & Dressings,Mild Wing Sauce - 4 fl oz,138,250,4.5,0.4,0,0,1340,50,2,45,2,20,300,0.5,,,"Mustard, Soy",
+Sauces & Dressings,Medium Wing Sauce - 1 fl oz,33,50,2,0.4,0,0,550,8,0,7,0.2,0,50,0,,,"Mustard, Soy",
+Sauces & Dressings,Medium Wing Sauce - 2 fl oz,67,100,4,1,0,0,1100,16,0,14,0.4,0,100,0,,,"Mustard, Soy",
+Sauces & Dressings,Medium Wing Sauce - 4 fl oz,134,200,8,1.5,0,0,2210,32,0,28,1,0,200,0,,,"Mustard, Soy",
+Sauces & Dressings,Hot Wing Sauce - 1 fl oz,32,40,2.5,0.4,0,5,510,5,0,4,0.3,0,50,0,,,"Mustard, Soy",
+Sauces & Dressings,Hot Wing Sauce - 2 fl oz,64,80,5,1,0,10,1030,10,0,8,1,0,100,0,,,"Mustard, Soy",
+Sauces & Dressings,Hot Wing Sauce - 4 fl oz,129,160,10,1.5,0,25,2050,20,0,16,1,0,175,0,,,"Mustard, Soy",
+Sauces & Dressings,Chipotle Ranch Dressing - 1 fl oz,29,110,11,2,0.2,10,240,2,0,2,0.4,10,40,0.1,,,"Egg, Milk",
+Daily Deals,Tacos on Tuesday - Chicken,209,320,15,5,0.2,45,1010,29,3,8,18,175,350,1.75,,,"Egg, Fish, Milk, Mustard, Soy, Wheat",The page doesn't say how many tacos this is.
+Daily Deals,Tacos on Tuesday - Beef,201,330,18,6,0.5,35,930,31,3,9,12,175,300,2,,,"Egg, Fish, Milk, Mustard, Wheat",The page doesn't say how many tacos this is.
+Daily Deals,Tacos on Tuesday - Shrimp,183,300,14,4,0.2,25,970,36,3,9,10,200,200,1.5,,,"Crustaceans, Egg, Fish, Milk, Mustard, Shellfish, Wheat",The page doesn't say how many tacos this is.
+Daily Deals,Tacos on Tuesday - Veggie,203,260,8,3.5,0.1,10,980,41,5,13,8,175,350,1.25,,,"Milk, Soy, Sulphites, Wheat",The page doesn't say how many tacos this is.
+Daily Deals,"Tacos on Tuesday - BBQ Brisket ""Burnt Ends""",190,400,26,9,0.2,45,1000,31,3,10,13,175,300,2,,,"Egg, Fish, Milk, Mustard, Soy, Sulphites, Wheat",The page doesn't say how many tacos this is.
+Surf & Turf 2026,Lobster Bisque,293,370,24,10,0.5,105,1660,26,1,9,12,150,300,1,,,"Crustaceans, Milk, Soy, Wheat",
+Surf & Turf 2026,Lobster Bisque Trio Upgrade,166,220,14,6,0.3,60,960,16,1,5,7,75,175,0.75,,,"Crustaceans, Milk, Soy, Wheat",
+Surf & Turf 2026,Lobster Antojitos,426,960,57,32,1.5,155,1930,75,4,14,38,550,650,5,,,"Crustaceans, Milk, Mustard, Soy, Sulphites, Wheat",
+Surf & Turf 2026,Four Cheese Lobster Spinach Dip,504,1260,65,28,1.5,155,2160,127,5,11,45,450,850,7,,,"Crustaceans, Milk, Mustard, Sulphites, Wheat",
+Surf & Turf 2026,Lobster Mac & Cheese,652,1070,53,27,1.5,215,2440,93,5,20,57,950,650,4,,,"Crustaceans, Egg, Milk, Soy, Sulphites, Wheat",
+Surf & Turf 2026,Ribs & Lobster Tail,307,870,58,23,1,245,2010,40,4,20,48,175,700,4.5,,,"Crustaceans, Egg, Milk, Soy, Sulphites, Wheat",
+Surf & Turf 2026,Lobster Tail (add-on),86,230,20,9,0.5,105,430,4,2,0,10,75,225,1.25,,,"Crustaceans, Milk, Soy, Sulphites",
+Surf & Turf 2026,Creamy Lobster Topper (add-on),124,130,6,2,0.1,65,610,6,0,2,14,75,250,0.75,,,"Crustaceans, Milk, Soy, Wheat",
+Surf & Turf 2026,Shrimp Skewers - 2 pc (add-on),106,120,7,2,0,180,660,2,1,0,13,50,20,0.5,,,"Crustaceans, Milk, Soy, Sulphites",
+Surf & Turf 2026,Apple Blossom,205,530,22,11,0,10,400,80,2,44,5,75,75,1.75,,,"Egg, Milk, Wheat",

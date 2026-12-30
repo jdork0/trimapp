@@ -30,7 +30,7 @@ protocol OFFLookup: Sendable {
 /// is sent. The User-Agent says which app is asking and where to reach its
 /// author, as Open Food Facts asks; nothing in it is about the user.
 struct OFFClient: OFFLookup {
-    static let userAgent = "Trim/1.0 (+https://github.com/jdork0/trimapp)"
+    static let userAgent = "Trim/1.1.0 (+https://github.com/jdork0/trimapp)"
     static let fields = [
         "code", "product_name", "brands", "nutriments", "serving_size", "serving_quantity",
         "quantity", "product_quantity_unit", "serving_quantity_unit",

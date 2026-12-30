@@ -23,6 +23,8 @@ struct MealEditorView: View {
     @State private var isConfirmingDelete = false
     /// The number of meals that deleting this recipe removes it from.
     @State private var deleteMealCount = 0
+    /// Whether deleting this recipe removes it from an everyday list.
+    @State private var deleteIsEveryday = false
     @State private var servingsText = ""
     @FocusState private var isEditingServings: Bool
     @State private var isNamingRecipe = false
@@ -173,7 +175,7 @@ struct MealEditorView: View {
             }
         }
         .confirmationDialog(
-            "Delete “\(detail?.meal.name ?? "")”? Entries already logged stay." + Format.removedFromMeals(deleteMealCount),
+            "Delete “\(detail?.meal.name ?? "")”? Entries already logged stay." + Format.removedFromMeals(deleteMealCount, everyday: deleteIsEveryday),
             isPresented: $isConfirmingDelete, titleVisibility: .visible
         ) {
             Button("Delete \(kind)", role: .destructive) {
@@ -321,6 +323,7 @@ struct MealEditorView: View {
 
     private func askToDelete(_ detail: MealDetail) {
         deleteMealCount = detail.meal.recipeFoodId.flatMap { try? database.mealCount(usingFoodID: $0) } ?? 0
+        deleteIsEveryday = detail.meal.recipeFoodId.flatMap { try? database.isInEverydayMeal(foodID: $0) } ?? false
         isConfirmingDelete = true
     }
 
@@ -434,12 +437,15 @@ struct RecipeRow: View {
 }
 
 extension Format {
-    /// Added to a delete confirmation when meals lose the deleted food.
-    static func removedFromMeals(_ count: Int) -> String {
-        switch count {
-        case 0: ""
-        case 1: " Also removed from 1 meal."
-        default: " Also removed from \(count) meals."
+    /// Added to a delete confirmation when saved meals or everyday lists lose
+    /// the deleted food.
+    static func removedFromMeals(_ count: Int, everyday: Bool) -> String {
+        let meals = count == 1 ? "1 meal" : "\(count) meals"
+        return switch (count > 0, everyday) {
+        case (false, false): ""
+        case (true, false): " Also removed from \(meals)."
+        case (false, true): " Also removed from your everyday meals."
+        case (true, true): " Also removed from \(meals) and your everyday meals."
         }
     }
 }

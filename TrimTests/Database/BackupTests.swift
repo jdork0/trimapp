@@ -41,6 +41,9 @@ final class BackupTests: XCTestCase {
         try database.addMealItem(
             mealID: meal.id!, foodID: food.id!, quantity: 1, unit: .portion(label: "1 medium", amount: 182))
         try database.addMealItem(mealID: meal.id!, foodID: food.id!, quantity: 50, unit: .base)
+        let everydayID = try database.everydayMealID(slot: .breakfast, today: day)
+        try database.addMealItem(mealID: everydayID, foodID: food.id!, quantity: 100, unit: .base)
+        try database.setFillsMissedDays(true, slot: .breakfast, today: day)
         try database.addDrink(date: day, type: .wine, subtype: "red", abv: 12.5, volume: 150, count: 1)
         try database.setAlcoholEnabled(true)
         try database.writer.write {
@@ -51,7 +54,7 @@ final class BackupTests: XCTestCase {
     private func allRows() throws -> [String: [Row]] {
         try database.reader.read { db in
             var result: [String: [Row]] = [:]
-            for table in ["food", "portion", "log_entry", "exercise_entry", "setting", "meal", "meal_item", "drink_entry", "meal_slot", "goal_change", "macro_goal_change", "day_steps", "health_deleted", "weight_reading", "weight_deleted"] {
+            for table in ["food", "portion", "log_entry", "exercise_entry", "setting", "meal", "meal_item", "everyday_day", "drink_entry", "meal_slot", "goal_change", "macro_goal_change", "day_steps", "health_deleted", "weight_reading", "weight_deleted"] {
                 result[table] = try Row.fetchAll(db, sql: "SELECT * FROM \(table) ORDER BY 1")
             }
             return result
@@ -910,6 +913,37 @@ final class BackupTests: XCTestCase {
         XCTAssertEqual(next.startDate, LocalDate(year: 2026, month: 12, day: 14))
         XCTAssertEqual(next.countedDays, 1, "the pre-logged Tuesday counts")
         XCTAssertEqual(next.avgFoodKcal, 390)
+    }
+
+    /// The v17 export from the Simulator, saved 2026-12-30 with `VACUUM INTO`:
+    /// the v16 fixture opened by a v17 build. In the app, today's Lunch was
+    /// saved as an everyday meal, an apple added to it in Settings with missed
+    /// days on, and a wrap added to Dinner. The handled day was then set to
+    /// 2026-12-27 with SQL, Trim reopened, and today's wrap deleted.
+    func testV17FixtureKeepsEverydayMeals() async throws {
+        let url = try XCTUnwrap(try Self.fixtureURLs().first { $0.lastPathComponent == "v17.sqlite" })
+        try await importFixture(url)
+
+        func december(_ day: Int) -> LocalDate { LocalDate(year: 2026, month: 12, day: day) }
+        func names(_ day: Int, _ slot: Slot) throws -> [String] {
+            try dayData(december(day)).entries(in: slot).map(\.name)
+        }
+        let lists = try await database.reader.read { try EverydayMealsRequest().fetch($0) }
+        XCTAssertEqual(lists.map(\.id), [.lunch, .dinner])
+        XCTAssertEqual(lists.map(\.fillsMissedDays), [true, false])
+        XCTAssertEqual(lists.map { $0.items.map(\.food.name) }, [["Granola bar", "Apple"], ["Veggie Delite® Wrap"]])
+        let handled = try await database.reader.read {
+            try LocalDate.fetchAll($0, sql: "SELECT date FROM everyday_day ORDER BY date, meal_id")
+        }
+        XCTAssertEqual(handled, [27, 27, 28, 28, 29, 29, 30, 30].map(december))
+        XCTAssertEqual(try names(29, .lunch), ["Granola bar", "Apple"])
+        XCTAssertEqual(try names(29, .dinner), [])
+
+        // The wrap deleted that day stays deleted; the next day has it.
+        try database.addEverydayMeals(today: december(30))
+        XCTAssertEqual(try names(30, .dinner), [])
+        try database.addEverydayMeals(today: december(31))
+        XCTAssertEqual(try names(31, .dinner), ["Veggie Delite® Wrap"])
     }
 
     /// The v16 export from the Simulator, saved 2026-12-26 with `VACUUM INTO`:

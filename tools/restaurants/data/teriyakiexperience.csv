@@ -1,0 +1,43 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Signature Meals,Classic Chicken Teriyaki,,640,6,1,0,35,2410,109,6,29,41,,,,,,,With steamed rice.
+Signature Meals,"Classic Chicken Teriyaki, Salmon instead of Chicken",,660,7.5,1.3,0,,2230,107,6,28,42,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,"Classic Chicken Teriyaki, Shrimp instead of Chicken",,630,5.2,0.8,0,,2320,107,6,28,41,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,"Classic Chicken Teriyaki, Tofu instead of Chicken",,680,10,1.3,0,,2173,109,6,29,40,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Bento Box with Chicken,,580,11,2,0,35,1720,90,8,25,33,,,,,,,With steamed rice.
+Signature Meals,Bento Box with Beef,,600,12,2.8,0.1,,1630,90,8,25,33,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Bento Box with Salmon,,600,12.5,2.3,0,,1540,88,8,24,34,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Bento Box with Shrimp,,570,10.2,1.8,0,,1630,88,8,24,33,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Bento Box with Tofu,,620,15,2.3,0,,1483,90,8,25,32,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Classic Beef Teriyaki,,670,9,2.5,0.1,,2270,110,6,29,41,,,,,,,"With steamed rice. The site gives two values for cholesterol, so it's left out."
+Signature Meals,Pineapple Chicken,,600,3,0.5,0,35,1920,114,5,40,31,,,,,,,With steamed rice.
+Signature Meals,"Pineapple Chicken, Beef instead of Chicken",,620,4,1.3,0.1,,1830,114,5,40,31,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pineapple Chicken, Salmon instead of Chicken",,620,4.5,0.8,0,,1740,112,5,39,32,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pineapple Chicken, Shrimp instead of Chicken",,590,2.2,0.3,0,,1830,112,5,39,31,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pineapple Chicken, Tofu instead of Chicken",,640,7,0.8,0,,1683,114,5,40,30,,,,,,,With steamed rice. The site works these values out by changing the protein; approximate.
+Signature Meals,Hot Spicy Chicken,,590,10,1.5,0,35,1710,89,6,31,38,,,,,,,With yakisoba noodles.
+Signature Meals,"Hot Spicy Chicken, Beef instead of Chicken",,610,11,2.3,0.1,,1620,89,6,31,38,,,,,,,With yakisoba noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Hot Spicy Chicken, Salmon instead of Chicken",,610,11.5,1.8,0,,1530,87,6,30,39,,,,,,,With yakisoba noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Hot Spicy Chicken, Shrimp instead of Chicken",,580,9.2,1.3,0,,1620,87,6,30,38,,,,,,,With yakisoba noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Hot Spicy Chicken, Tofu instead of Chicken",,630,14,1.8,0,,1473,89,6,31,37,,,,,,,With yakisoba noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Ginger Sesame Beef,,580,12,2.5,0.1,,1590,82,5,28,39,,,,,,,"With udon noodles. The site gives two values for cholesterol, so it's left out."
+Signature Meals,"Ginger Sesame Beef, Chicken instead of Beef",,560,11,1.7,0,,1680,82,5,28,39,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Ginger Sesame Beef, Salmon instead of Beef",,580,12.5,2,0,,1500,80,5,27,40,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Ginger Sesame Beef, Shrimp instead of Beef",,550,10.2,1.5,0,,1590,80,5,27,39,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Ginger Sesame Beef, Tofu instead of Beef",,600,15,2,0,,1443,82,5,28,38,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Protein Bowl with Chicken,,510,12,2,0,35,1580,67,7,34,38,,,,,,,Without rice or noodles.
+Signature Meals,Protein Bowl with Beef,,530,13,2.8,0.1,,1490,67,7,34,38,,,,,,,Without rice or noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Protein Bowl with Salmon,,530,13.5,2.3,0,,1400,65,7,33,39,,,,,,,Without rice or noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Protein Bowl with Shrimp,,500,11.2,1.8,0,,1490,65,7,33,38,,,,,,,Without rice or noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Protein Bowl with Tofu,,550,16,2.3,0,,1343,67,7,34,37,,,,,,,Without rice or noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,Pan-Asian Shrimp,,490,9,1.5,0,160,1430,67,4,20,37,,,,,,,With udon noodles.
+Signature Meals,"Pan-Asian Shrimp, Beef instead of Shrimp",,520,10.8,2.5,0.1,,1430,69,4,21,37,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pan-Asian Shrimp, Chicken instead of Shrimp",,500,9.8,1.7,0,,1520,69,4,21,37,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pan-Asian Shrimp, Salmon instead of Shrimp",,520,11.3,2,0,,1340,67,4,20,38,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Signature Meals,"Pan-Asian Shrimp, Tofu instead of Shrimp",,540,13.8,2,0,,1283,69,4,21,36,,,,,,,With udon noodles. The site works these values out by changing the protein; approximate.
+Sides,Side Yakisoba Noodles,,200,0.5,0,0,0,85,43,2,1,6,,,,,,,"The site says ""Serving size 2 - 3 portions"", not whether the values are for one."
+Sides,Side Udon Noodles,,160,0.2,0,0,0,15,34,1,0,6,,,,,,,"The site says ""Serving size 2 - 3 portions"", not whether the values are for one."
+Sauces,Pan Asian Sauce,,110,2,0.5,0,0,960,21,0,16,1,,,,,,,The site doesn't say how much sauce this is. Meals already include theirs.
+Sauces,Sweet Chili Sauce,,70,0,0,0,0,400,18,0,16,0.1,,,,,,,The site doesn't say how much sauce this is. Meals already include theirs.
+Sauces,Ginger Sesame Sauce,,130,1.5,0,0,0,1070,27,0,21,2,,,,,,,The site doesn't say how much sauce this is. Meals already include theirs.
+Sauces,Hot Spicy Sauce,,120,1.5,0.1,0,0,1010,25,0,21,1,,,,,,,The site doesn't say how much sauce this is. Meals already include theirs.
+Sauces,Famous Teriyaki Sauce,,130,0,0,0,0,1870,27,0,21,5,,,,,,,The site doesn't say how much sauce this is. Meals already include theirs.

@@ -165,7 +165,7 @@ final class AppDatabase: Sendable {
         try AppDatabase(writer: DatabaseQueue())
     }
 
-    private static var now: Double { Date().timeIntervalSince1970 }
+    static var now: Double { Date().timeIntervalSince1970 }
 
     // MARK: Foods
 
@@ -231,6 +231,8 @@ final class AppDatabase: Sendable {
             let recipes = try Self.recipes(db, usingFoodID: id)
             guard recipes.isEmpty else { throw AppDatabaseError.usedInRecipes(names: recipes.map(\.name)) }
             try Food.deleteOne(db, key: id)
+            // It may have been the last everyday food of a removed slot.
+            try Self.deleteEmptyHiddenSlots(db)
         }
     }
 
@@ -412,16 +414,21 @@ final class AppDatabase: Sendable {
         }
     }
 
-    /// Copies every entry and drink of one slot to another, each in the
+    /// Copies the entries and drinks of one slot to another, each in the
     /// source order, with one shared `created_at`. Copies keep their stored
-    /// values. Returns the number of entries and drinks copied.
+    /// values. With `items`, copies only those; ids from outside the source
+    /// slot are ignored. Returns the number of entries and drinks copied.
     @discardableResult
-    func copySlot(from source: (LocalDate, Slot), to target: (LocalDate, Slot)) throws -> Int {
+    func copySlot(
+        from source: (LocalDate, Slot), to target: (LocalDate, Slot), only items: Set<SlotItemID>? = nil
+    ) throws -> Int {
         guard source != target else { throw AppDatabaseError.sameSlot }
         return try writer.write { db in
             let inSource = Column("date") == source.0 && Column("slot") == source.1.rawValue
             let entries = try LogEntry.filter(inSource).order(Column("created_at"), Column("id")).fetchAll(db)
+                .filter { items?.contains($0.slotItemID) ?? true }
             let drinks = try DrinkEntry.filter(inSource).order(Column("created_at"), Column("id")).fetchAll(db)
+                .filter { items?.contains($0.slotItemID) ?? true }
             let now = Self.now
             for var copy in entries {
                 copy.id = nil
@@ -475,9 +482,11 @@ final class AppDatabase: Sendable {
     /// recipe it deletes the linked food, and the foreign keys remove the
     /// recipe, its ingredients, and the recipe from any meal.
     func deleteMeal(id: Int64) throws {
-        _ = try writer.write { db in
+        try writer.write { db in
             if let foodID = try Meal.fetchOne(db, key: id)?.recipeFoodId {
                 try Food.deleteOne(db, key: foodID)
+                // It may have been the last everyday food of a removed slot.
+                try Self.deleteEmptyHiddenSlots(db)
             } else {
                 try Meal.deleteOne(db, key: id)
             }
@@ -559,30 +568,7 @@ final class AppDatabase: Sendable {
     func saveSlotAsMeal(name: String, date: LocalDate, slot: Slot) throws -> (meal: Meal, skipped: Int) {
         let name = try Self.mealName(name)
         return try writer.write { db in
-            let entries = try LogEntry
-                .filter(Column("date") == date && Column("slot") == slot.rawValue)
-                .order(Column("created_at"), Column("id"))
-                .fetchAll(db)
-            var items: [MealItem] = []
-            for entry in entries {
-                guard entry.kind == .food, let foodID = entry.foodId,
-                      let food = try Food.fetchOne(db, key: foodID),
-                      try !Meal.isEmptyRecipe(db, foodID: foodID),
-                      let unit = AmountMath.resolve(
-                        unit: entry.amountUnit, itemBasis: entry.basis, foodBasis: food.basis,
-                        portions: try Self.portions(db, foodID: foodID).map(\.value))
-                else { continue }
-                var item = MealItem(
-                    mealId: 0, foodId: foodID, quantity: entry.quantity, unitCode: unit.code,
-                    basis: food.basis, sortOrder: items.count)
-                item.amountUnit = unit
-                items.append(item)
-            }
-            guard !items.isEmpty else { throw AppDatabaseError.nothingToSave }
-            let drinks = try DrinkEntry
-                .filter(Column("date") == date && Column("slot") == slot.rawValue)
-                .fetchCount(db)
-
+            let (items, skipped) = try Self.slotItems(db, date: date, slot: slot)
             let now = Self.now
             var meal = Meal(name: name, createdAt: now, updatedAt: now)
             try meal.insert(db)
@@ -590,8 +576,38 @@ final class AppDatabase: Sendable {
                 item.mealId = meal.id!
                 try item.insert(db)
             }
-            return (meal, entries.count - items.count + drinks)
+            return (meal, skipped)
         }
+    }
+
+    /// A slot's entries as meal items, in their logged order, without a meal
+    /// ID, and the number of entries and drinks that can't be one
+    /// (`saveSlotAsMeal`).
+    static func slotItems(_ db: Database, date: LocalDate, slot: Slot) throws -> (items: [MealItem], skipped: Int) {
+        let entries = try LogEntry
+            .filter(Column("date") == date && Column("slot") == slot.rawValue)
+            .order(Column("created_at"), Column("id"))
+            .fetchAll(db)
+        var items: [MealItem] = []
+        for entry in entries {
+            guard entry.kind == .food, let foodID = entry.foodId,
+                  let food = try Food.fetchOne(db, key: foodID),
+                  try !Meal.isEmptyRecipe(db, foodID: foodID),
+                  let unit = AmountMath.resolve(
+                    unit: entry.amountUnit, itemBasis: entry.basis, foodBasis: food.basis,
+                    portions: try Self.portions(db, foodID: foodID).map(\.value))
+            else { continue }
+            var item = MealItem(
+                mealId: 0, foodId: foodID, quantity: entry.quantity, unitCode: unit.code,
+                basis: food.basis, sortOrder: items.count)
+            item.amountUnit = unit
+            items.append(item)
+        }
+        guard !items.isEmpty else { throw AppDatabaseError.nothingToSave }
+        let drinks = try DrinkEntry
+            .filter(Column("date") == date && Column("slot") == slot.rawValue)
+            .fetchCount(db)
+        return (items, entries.count - items.count + drinks)
     }
 
     /// Logs every item of a meal into a slot, in item order, with one shared
@@ -636,11 +652,15 @@ final class AppDatabase: Sendable {
         }
     }
 
-    /// The number of meals, not items, that use a food.
+    /// The number of saved meals, not items, that use a food. Everyday lists
+    /// aren't counted (`isInEverydayMeal`).
     func mealCount(usingFoodID foodID: Int64) throws -> Int {
         try reader.read { db in
             try Int.fetchOne(
-                db, sql: "SELECT COUNT(DISTINCT meal_id) FROM meal_item WHERE food_id = ?",
+                db, sql: """
+                    SELECT COUNT(DISTINCT meal_id) FROM meal_item JOIN meal ON meal.id = meal_item.meal_id
+                    WHERE meal_item.food_id = ? AND meal.everyday_slot IS NULL
+                    """,
                 arguments: [foodID]) ?? 0
         }
     }
@@ -1165,18 +1185,20 @@ final class AppDatabase: Sendable {
     // MARK: Meal slots
 
     enum SlotRemoval: Equatable {
-        /// The slot had no entries or drinks, so its row was deleted.
+        /// The slot had no entries, drinks or everyday foods, so its row was
+        /// deleted.
         case deleted
-        /// The slot has entries or drinks, so it was hidden and they were kept.
+        /// The slot has some, so it was hidden and they were kept.
         case hidden
     }
 
-    /// How much a slot is used: its entries and drinks together, and the
-    /// days they are on.
+    /// How much a slot is used: its entries and drinks together, the days
+    /// they are on, and whether it has everyday foods.
     struct SlotUsage: Equatable, Sendable {
         /// Entries plus drinks.
         var entries: Int
         var days: Int
+        var hasEverydayMeal = false
     }
 
     func mealSlots() throws -> MealSlots {
@@ -1241,7 +1263,8 @@ final class AppDatabase: Sendable {
         }
     }
 
-    /// Deletes a slot with no entries or drinks, or hides one that has some.
+    /// Deletes a slot with no entries, drinks or everyday foods, or hides one
+    /// that has some.
     /// The last visible slot can't be removed.
     @discardableResult
     func removeSlot(_ slot: Slot) throws -> SlotRemoval {
@@ -1251,7 +1274,7 @@ final class AppDatabase: Sendable {
             if !target.hidden && slots.visible.count == 1 { throw AppDatabaseError.lastVisibleSlot }
             let inSlot = Column("slot") == slot.rawValue
             let used = try LogEntry.filter(inSlot).fetchCount(db) + DrinkEntry.filter(inSlot).fetchCount(db) > 0
-            if used {
+            if try used || Self.hasEverydayMeal(db, slot: slot) {
                 target.hidden = true
                 try target.update(db)
                 try Self.writeOrder(
@@ -1277,15 +1300,17 @@ final class AppDatabase: Sendable {
                         SELECT date FROM drink_entry WHERE slot = ?)
                     """,
                 arguments: [slot.rawValue, slot.rawValue])
-            return SlotUsage(entries: row?[0] ?? 0, days: row?[1] ?? 0)
+            return SlotUsage(
+                entries: row?[0] ?? 0, days: row?[1] ?? 0,
+                hasEverydayMeal: try Self.hasEverydayMeal(db, slot: slot))
         }
     }
 
     /// Deletes a removed (hidden) slot and every entry and drink logged in
     /// it, and returns the number of entries and drinks deleted. It can't be
-    /// undone. Only entries and drinks go: foods, meals and recipes are
-    /// kept. A visible slot is refused, so its entries can't be deleted this
-    /// way.
+    /// undone. The slot's everyday list goes too, by its foreign key. Foods,
+    /// saved meals and recipes are kept. A visible slot is refused, so its
+    /// entries can't be deleted this way.
     @discardableResult
     func deleteRemovedSlot(_ slot: Slot) throws -> Int {
         try writer.write { db in
@@ -1333,7 +1358,8 @@ final class AppDatabase: Sendable {
 
     /// Deletes every hidden slot that no entry or drink uses any more, so a
     /// removed slot goes away once its last entry or drink is deleted or
-    /// moved.
+    /// moved. One with everyday foods stays, so restoring it brings them back,
+    /// until the last of those foods is deleted.
     private static func deleteEmptyHiddenSlots(_ db: Database) throws {
         // `WHERE slot IS NOT NULL` is required: a drink with no slot has a
         // NULL slot, and `x NOT IN (…, NULL)` is never true, so without it no
@@ -1343,6 +1369,9 @@ final class AppDatabase: Sendable {
             WHERE hidden = 1
                 AND key NOT IN (SELECT slot FROM log_entry)
                 AND key NOT IN (SELECT slot FROM drink_entry WHERE slot IS NOT NULL)
+                AND key NOT IN (
+                    SELECT everyday_slot FROM meal
+                    WHERE everyday_slot IS NOT NULL AND id IN (SELECT meal_id FROM meal_item))
             """)
     }
 
@@ -1486,7 +1515,7 @@ final class AppDatabase: Sendable {
     // MARK: Helpers
 
     /// A food entry with every value copied from the food.
-    private static func foodEntry(
+    static func foodEntry(
         _ food: Food, date: LocalDate, slot: Slot, createdAt: Double, quantity: Double, unit: AmountUnit
     ) -> LogEntry {
         var entry = LogEntry(

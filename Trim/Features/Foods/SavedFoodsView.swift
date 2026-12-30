@@ -155,28 +155,32 @@ private struct SavedFoodsList: View {
                 Section {
                     if meals.isEmpty {
                         Text("No saved meals.").foregroundStyle(.secondary)
+                            .boxedRow(isFirst: true, isLast: true)
                     }
                     ForEach(meals) { meal in
                         NavigationLink(value: MealRoute(id: meal.id)) {
                             MealRow(meal: meal)
                         }
+                        .boxedRow(isFirst: meal.id == meals.first?.id, isLast: meal.id == meals.last?.id)
                     }
                 } header: {
-                    if isSearching { Text("Meals") }
+                    header(isSearching ? "Meals" : nil)
                 }
             }
             if isSearching ? !recipes.isEmpty : segment == .recipes {
                 Section {
                     if recipes.isEmpty {
                         Text("No saved recipes.").foregroundStyle(.secondary)
+                            .boxedRow(isFirst: true, isLast: true)
                     }
                     ForEach(recipes) { recipe in
                         NavigationLink(value: MealRoute(id: recipe.id)) {
                             RecipeRow(recipe: recipe)
                         }
+                        .boxedRow(isFirst: recipe.id == recipes.first?.id, isLast: recipe.id == recipes.last?.id)
                     }
                 } header: {
-                    if isSearching { Text("Recipes") }
+                    header(isSearching ? "Recipes" : nil)
                 }
             }
             if isSearching || segment == .foods {
@@ -184,12 +188,14 @@ private struct SavedFoodsList: View {
                     if foods.isEmpty {
                         Text(isSearching ? "No saved food matches." : "Foods you create appear here.")
                             .foregroundStyle(.secondary)
+                            .boxedRow(isFirst: true, isLast: true)
                     }
                     ForEach(foods) { use in
                         SavedFoodRow(use: use, detail: details(use), action: $action)
+                            .boxedRow(isFirst: use.id == foods.first?.id, isLast: use.id == foods.last?.id)
                     }
                 } header: {
-                    if isSearching && (!meals.isEmpty || !recipes.isEmpty) { Text("Foods") }
+                    header(isSearching && (!meals.isEmpty || !recipes.isEmpty) ? "Foods" : nil)
                 }
             }
             if !isSearching && segment == .foods && !logged.isEmpty {
@@ -197,10 +203,21 @@ private struct SavedFoodsList: View {
                     NavigationLink(value: LoggedFoodsRoute()) {
                         LabeledContent("Logged foods", value: logged.count.formatted())
                     }
+                    .boxedRow(isFirst: true, isLast: true)
+                } header: {
+                    header(nil)
                 }
             }
         }
         .savedFoodActions($action)
+    }
+
+    @ViewBuilder private func header(_ title: String?) -> some View {
+        if let title {
+            BoxedSectionHeader { Text(title).fontWeight(.bold) }
+        } else {
+            UntitledBoxHeader()
+        }
     }
 
     /// While searching, a food from Logged foods says so first.
@@ -299,6 +316,8 @@ private struct SavedFoodActions: ViewModifier {
     @State private var pendingDelete: Food?
     /// The number of meals the pending delete removes the food from.
     @State private var pendingDeleteMealCount = 0
+    /// Whether deleting it removes it from an everyday list.
+    @State private var pendingDeleteIsEveryday = false
     @State private var alert: AlertMessage?
 
     func body(content: Content) -> some View {
@@ -313,7 +332,7 @@ private struct SavedFoodActions: ViewModifier {
             }
             .confirmationDialog(
                 "Delete “\(pendingDelete?.name ?? "")”? Past entries keep their values."
-                    + Format.removedFromMeals(pendingDeleteMealCount),
+                    + Format.removedFromMeals(pendingDeleteMealCount, everyday: pendingDeleteIsEveryday),
                 isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } }),
                 titleVisibility: .visible
             ) {
@@ -347,6 +366,7 @@ private struct SavedFoodActions: ViewModifier {
             return
         }
         pendingDeleteMealCount = food.id.flatMap { try? database.mealCount(usingFoodID: $0) } ?? 0
+        pendingDeleteIsEveryday = food.id.flatMap { try? database.isInEverydayMeal(foodID: $0) } ?? false
         pendingDelete = food
     }
 

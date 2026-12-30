@@ -2,8 +2,9 @@ import SwiftUI
 import UIKit
 
 /// The look of the whole app, picked in Settings. `lineArt` follows the app
-/// icon: one thin ink line on paper, with open ends and loops, and no fills.
-/// `standard` is the system look.
+/// icon: one thin ink line, with open ends and loops. Its boxes are filled, and
+/// stand out from the page by `BoxContrast`; at 0, both are paper. `standard`
+/// is the system look.
 enum AppTheme: String, CaseIterable, Identifiable {
     case lineArt, standard
 
@@ -31,6 +32,7 @@ enum AppTheme: String, CaseIterable, Identifiable {
 /// and dark app icons.
 enum LineArt {
     static let ink = dynamic(light: RGB(hex: 0x1C1C1A), dark: RGB(hex: 0xF3F0E6))
+    /// Text on a filled button. `page` and `box` are the backgrounds.
     static let paper = dynamic(light: AccentColour.paper.light, dark: AccentColour.paper.dark)
     /// A line not drawn yet: the rest of the plate's rim, the days to come.
     static let faint = ink.opacity(0.2)
@@ -77,6 +79,7 @@ extension View {
 private struct ThemeModifier: ViewModifier {
     @AppStorage(AppTheme.key) private var theme = AppTheme.initial
     @AppStorage(AccentColour.key) private var accent = ""
+    @AppStorage(BoxContrast.key) private var boxContrast = BoxContrast.standard
     @Environment(\.dynamicTypeSize) private var textSize
 
     func body(content: Content) -> some View {
@@ -89,7 +92,8 @@ private struct ThemeModifier: ViewModifier {
             case .lineArt:
                 content
                     .environment(\.lineArt, true)
-                    .tint(AccentColour.color(for: accent))
+                    .environment(\.boxContrast, boxContrast)
+                    .tint(AccentColour.color(for: accent, boxContrast: boxContrast))
                     .fontDesign(.rounded)
                     .toggleStyle(LineArtToggleStyle())
             }
@@ -117,7 +121,8 @@ private struct ThemeModifier: ViewModifier {
 }
 
 /// The Settings rows for the look of the app: the theme and, for line art,
-/// its accent colour and whether Day shows the plate.
+/// its accent colour, the contrast of its boxes and whether Day shows the
+/// plate. The rows fill a boxed section.
 struct ThemePicker: View {
     @AppStorage(AppTheme.key) private var theme = AppTheme.initial
     @AppStorage(AppTheme.showPlateKey) private var showPlate = true
@@ -127,41 +132,45 @@ struct ThemePicker: View {
             ForEach(AppTheme.allCases) { Text($0.title).tag($0) }
         }
         .redrawnWithAccent()
+        .boxedRow(isFirst: true, isLast: false)
         if theme == .lineArt {
             AccentColourPicker()
+            BoxContrastSlider()
             Toggle("Show plate", isOn: $showPlate)
+                .boxedRow(isFirst: false, isLast: true)
         }
     }
 }
 
 // MARK: Containers
 
-/// A `List` that lies flat on the paper in the line-art theme.
+/// A `List` in the page and box colours of the line-art theme.
 struct ThemedList<Content: View>: View {
     @ViewBuilder let content: Content
 
     var body: some View {
-        List { ThemedRows { content } }.modifier(PaperBackground())
+        List { ThemedRows { content } }.modifier(PageBackground())
     }
 }
 
-/// A `Form` that lies flat on the paper in the line-art theme.
+/// A `Form` in the page and box colours of the line-art theme.
 struct ThemedForm<Content: View>: View {
     @ViewBuilder let content: Content
 
     var body: some View {
-        Form { ThemedRows { content } }.modifier(PaperBackground())
+        Form { ThemedRows { content } }.modifier(PageBackground())
     }
 }
 
 private struct ThemedRows<Content: View>: View {
     @Environment(\.lineArt) private var lineArt
+    @Environment(\.boxContrast) private var boxContrast
     @ViewBuilder let content: Content
 
     var body: some View {
         if lineArt {
             Group { content }
-                .listRowBackground(LineArt.paper)
+                .listRowBackground(LineArt.box(boxContrast))
                 .listRowSeparatorTint(LineArt.hairline)
         } else {
             content
@@ -202,14 +211,15 @@ private struct FilledLabel: ViewModifier {
     }
 }
 
-private struct PaperBackground: ViewModifier {
+private struct PageBackground: ViewModifier {
     @Environment(\.lineArt) private var lineArt
+    @Environment(\.boxContrast) private var boxContrast
 
     func body(content: Content) -> some View {
         if lineArt {
             content
                 .scrollContentBackground(.hidden)
-                .background(LineArt.paper)
+                .background(LineArt.page(boxContrast))
                 .listSectionSpacing(.compact)
                 .contentMargins(.top, 8, for: .scrollContent)
         } else {

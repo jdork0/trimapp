@@ -8,6 +8,7 @@ struct SharedItemSheet: View {
     @Environment(\.appDatabase) private var database
     @Environment(\.dismiss) private var dismiss
     @Environment(\.lineArt) private var lineArt
+    @Environment(\.boxContrast) private var boxContrast
     @State private var isAdded = false
     @State private var alert: AlertMessage?
 
@@ -29,7 +30,7 @@ struct SharedItemSheet: View {
                         description: Text(error.localizedDescription))
                 }
             }
-            .background { if lineArt { LineArt.paper.ignoresSafeArea() } }
+            .background { if lineArt { LineArt.page(boxContrast).ignoresSafeArea() } }
             .navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { toolbar }

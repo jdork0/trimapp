@@ -3,9 +3,9 @@ import SwiftUI
 
 /// Settings → Meal slots: rename a slot in place, drag to reorder (in edit
 /// mode), swipe to remove, + to add, and restore a removed slot. Removing a
-/// slot that has entries or drinks hides it instead of deleting it
-/// (`removeSlot`). Swiping a removed slot deletes it and its entries and
-/// drinks, after a warning
+/// slot that has entries, drinks or everyday foods hides it instead of
+/// deleting it (`removeSlot`). Swiping a removed slot deletes it and all of
+/// those, after a warning
 /// (`deleteRemovedSlot`).
 struct MealSlotsView: View {
     @Environment(\.appDatabase) private var database
@@ -26,7 +26,7 @@ struct MealSlotsView: View {
                 .onMove(perform: move)
                 .onDelete(perform: remove)
             } footer: {
-                Text("Renaming a meal slot renames it on past days too. Removing one that has entries or drinks keeps them: the slot still shows on those days, and can be restored below. Swipe a removed slot to delete it and its entries and drinks.")
+                Text("Renaming a meal slot renames it on past days too. Removing one that has entries, drinks or everyday foods keeps them: the slot still shows on the days it has entries or drinks, and can be restored below. Swipe a removed slot to delete it and everything in it.")
             }
             if !slots.hidden.isEmpty {
                 Section("Removed") {

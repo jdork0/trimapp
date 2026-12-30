@@ -1,0 +1,697 @@
+category,item,serving_g,kcal,fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugars_g,protein_g,calcium_mg,potassium_mg,iron_mg,calcium_dv,iron_dv,allergens,note
+Hot Coffee & Espresso,Eggnog Latte - Short (236 mL),,140,3.5,2,0,5,125,25,0,23,4,,,,,,,
+Hot Coffee & Espresso,Eggnog Latte - Tall (354 mL),,220,5,3,0,10,190,38,0,35,5,,,,,,,
+Hot Coffee & Espresso,Eggnog Latte - Grande (473 mL),,280,6,3.5,0,15,240,48,0,44,7,,,,,,,
+Hot Coffee & Espresso,Eggnog Latte - Venti (591 mL),,350,8,4.5,0,15,300,61,0,56,8,,,,,,,
+Chai,Eggnog Chai Latte - Short (236 mL),,120,2.5,1.5,0,5,100,21,0,19,3,,,,,,,
+Chai,Eggnog Chai Latte - Tall (354 mL),,190,4,2.5,0,10,160,33,0,30,4,,,,,,,
+Chai,Eggnog Chai Latte - Grande (473 mL),,230,5,3,0,10,200,41,0,37,5,,,,,,,
+Chai,Eggnog Chai Latte - Venti (591 mL),,310,7,4,0,15,270,55,0,50,7,,,,,,,
+Cold Coffee & Espresso,Iced Sugar Cookie Oat Latte - Tall (354 mL),,170,4.5,0.3,0,0,90,30,1,20,2,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Sugar Cookie Oat Latte - Grande (473 mL),,230,6,0.4,0,0,120,39,2,26,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Sugar Cookie Oat Latte - Venti (709 mL),,320,8,0.5,0,0,170,57,2,38,4,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Peppermint Mocha - Short (236 mL),,240,10,6,0.3,25,70,32,2,28,7,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint Mocha - Tall (354 mL),,350,13,8,0.4,35,115,48,3,42,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint Mocha - Grande (473 mL),,440,16,10,0.5,45,140,63,4,54,13,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint Mocha - Venti (591 mL),,540,18,11,0.5,50,180,78,5,68,17,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Brûlé Latte - Short (236 mL),,220,8,5,0.3,30,160,31,0,24,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Brûlé Latte - Tall (354 mL),,310,11,7,0.4,40,250,46,0,36,9,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Brûlé Latte - Grande (473 mL),,410,14,9,0.5,50,340,61,0,48,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Brûlé Latte - Venti (591 mL),,500,15,10,0.5,55,430,76,0,60,15,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Brûlé Latte - Tall (354 mL),,300,11,7,0.4,40,220,43,0,33,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Brûlé Latte - Grande (473 mL),,400,16,10,0.5,55,290,56,0,44,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Brûlé Latte - Venti (709 mL),,520,17,11,0.5,60,420,81,0,62,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Tiramisu Velvet Latte - Short (236 mL),,300,13,9,0.4,40,100,42,4,34,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Tiramisu Velvet Latte - Tall (354 mL),,380,16,10,0.5,50,140,54,5,45,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Tiramisu Velvet Latte - Grande (473 mL),,460,19,12,0.5,60,180,65,5,55,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Tiramisu Velvet Latte - Venti (591 mL),,530,21,13,0.5,70,220,75,5,65,14,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Tiramisu Velvet Latte - Tall (354 mL),,400,18,11,0.5,55,150,57,5,47,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Tiramisu Velvet Latte - Grande (473 mL),,470,20,13,0.5,65,170,67,6,56,11,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Tiramisu Velvet Latte - Venti (709 mL),,570,22,14,1,70,220,83,6,71,14,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Tiramisu Velvet Cold Brew - Tall (354 mL),,250,13,8,0.4,35,65,34,5,27,2,,,,,,,
+Cold Coffee & Espresso,Tiramisu Velvet Cold Brew - Grande (473 mL),,330,16,10,0.5,50,80,46,6,37,3,,,,,,,
+Cold Coffee & Espresso,Tiramisu Velvet Cold Brew - Venti (709 mL),,340,15,10,0.5,45,85,50,6,40,3,,,,,,,
+Cold Coffee & Espresso,Tiramisu Velvet Cold Brew - Trenta (887 mL),,380,17,11,0.5,50,95,57,6,47,3,,,,,,,
+Matcha,Iced Sugar Cookie Cream Matcha - Tall (354 mL),,240,12,8,0,41,75,28,0,27,5,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Sugar Cookie Cream Matcha - Grande (473 mL),,330,16,10,0.5,50,125,39,1,38,9,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Sugar Cookie Cream Matcha - Venti (709 mL),,400,17,11,0.5,60,160,50,1,48,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Sugar Cookie Oat Latte - Short (236 mL),,120,3,0.2,0,0,60,20,1,13,2,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Sugar Cookie Oat Latte - Tall (354 mL),,190,6,0.4,0,0,100,32,2,21,3,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Sugar Cookie Oat Latte - Grande (473 mL),,260,7,0.5,0,0,135,43,2,27,4,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Sugar Cookie Oat Latte - Venti (709 mL),,320,9,0.5,0,0,170,53,3,34,5,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Peppermint Mocha - Tall (354 mL),,310,13,8,0.3,40,70,44,3,37,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Peppermint Mocha - Grande (473 mL),,420,17,11,0.5,50,90,57,4,49,9,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Peppermint Mocha - Venti (709 mL),,560,20,12,0.5,50,120,83,6,70,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Gingerbread Latte - Short (236 mL),,160,8,5,0.3,30,75,17,0,16,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Gingerbread Latte - Tall (354 mL),,230,11,7,0.4,40,115,25,0,24,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Gingerbread Latte - Grande (473 mL),,310,14,9,0.5,50,160,35,0,33,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Gingerbread Latte - Venti (591 mL),,380,16,10,0.5,55,210,43,0,41,15,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Gingerbread Cream Chai - Tall (354 mL),,230,9,6,0.3,30,80,32,0,31,5,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Gingerbread Cream Chai - Grande (473 mL),,310,12,7,0.4,40,110,43,0,41,7,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Gingerbread Cream Chai - Venti (709 mL),,410,15,9,0.5,50,150,60,0,57,10,,,,,,,"Made the default way, with 2% milk."
+Treats,Bearista™ Cake Pop,39,160,8,4,0,10,115,20,0,15,2,,,,,,"Barley, Egg, Milk, Soy, Wheat",
+Treats,Snowman Cookie,82,400,22,14,0.4,30,140,48,1,27,3,,,,,,"Egg, Milk, Soy, Wheat",
+Treats,Cranberry Bliss® Bar,69,290,15,10,0,45,240,39,1,28,3,,,,,,"Egg, Milk, Soy, Wheat",
+Hot Coffee & Espresso,Featured Blonde Roast - True North Blend™ - Short (236 mL),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Featured Blonde Roast - True North Blend™ - Tall (354 mL),,4,0.1,0,0,0,10,0,0,0,0.5,,,,,,,
+Hot Coffee & Espresso,Featured Blonde Roast - True North Blend™ - Grande (473 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Featured Blonde Roast - True North Blend™ - Venti (591 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Featured Medium Roast - Pike Place® Roast - Short (236 mL),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Featured Medium Roast - Pike Place® Roast - Tall (354 mL),,4,0.1,0,0,0,10,0,0,0,0.5,,,,,,,
+Hot Coffee & Espresso,Featured Medium Roast - Pike Place® Roast - Grande (473 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Featured Medium Roast - Pike Place® Roast - Venti (591 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Featured Starbucks® Dark Roast Coffee - Short (236 mL),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Featured Starbucks® Dark Roast Coffee - Tall (354 mL),,4,0.1,0,0,0,10,0,0,0,0.5,,,,,,,
+Hot Coffee & Espresso,Featured Starbucks® Dark Roast Coffee - Grande (473 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Featured Starbucks® Dark Roast Coffee - Venti (591 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Decaf Pike Place® Roast - Short (236 mL),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Decaf Pike Place® Roast - Tall (354 mL),,4,0.1,0,0,0,10,0,0,0,0.5,,,,,,,
+Hot Coffee & Espresso,Decaf Pike Place® Roast - Grande (473 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Decaf Pike Place® Roast - Venti (591 mL),,5,0.1,0,0,0,10,0,0,0,1,,,,,,,
+Hot Coffee & Espresso,Caffè Misto - Short (236 mL),,50,2,1,0.1,10,50,5,0,5,4,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Misto - Tall (354 mL),,80,3,1.5,0.1,15,80,8,0,8,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Misto - Grande (473 mL),,110,4,2,0.1,15,100,10,0,10,7,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Misto - Venti (591 mL),,130,5,2.5,0.2,20,130,13,0,13,9,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Americano - Short (236 mL),,4,0,0,0,0,5,1,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Caffè Americano - Tall (354 mL),,10,0,0,0,0,10,1,0,0,1,,,,,,,
+Hot Coffee & Espresso,Caffè Americano - Grande (473 mL),,15,0,0,0,0,10,2,0,0,1,,,,,,,
+Hot Coffee & Espresso,Caffè Americano - Venti (591 mL),,15,0,0,0,0,15,3,0,0,1,,,,,,,
+Hot Coffee & Espresso,Americano Misto - Short (236 mL),,60,2,1.5,0.1,10,55,6,0,5,4,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Americano Misto - Tall (354 mL),,90,3,2,0.1,15,80,9,0,8,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Americano Misto - Grande (473 mL),,120,4,2.5,0.2,15,105,12,0,10,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Americano Misto - Venti (591 mL),,150,5,3.5,0.2,20,130,16,0,13,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Brown Sugar Oat Americano - Short (236 mL),,70,2,0.1,0,0,75,12,1,8,1,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Brown Sugar Oat Americano - Tall (354 mL),,100,3,0.2,0,0,95,16,1,9,2,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Brown Sugar Oat Americano - Grande (473 mL),,160,4.5,0.3,0,0,160,27,2,16,3,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Brown Sugar Oat Americano - Venti (591 mL),,220,6,0.4,0,0,220,38,2,24,4,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Caffè Latte - Short (236 mL),,100,3.5,2.5,0.2,15,85,10,0,9,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Latte - Tall (354 mL),,150,6,3.5,0.2,25,135,15,0,14,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Latte - Grande (473 mL),,190,7,4.5,0.3,30,170,19,0,17,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Latte - Venti (591 mL),,250,9,6,0.4,35,220,24,0,22,16,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pumpkin Spice Latte - Short (236 mL),,210,9,5,0.3,30,120,26,0,25,7,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pumpkin Spice Latte - Tall (354 mL),,300,12,7,0.4,40,180,39,0,38,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pumpkin Spice Latte - Grande (473 mL),,390,14,9,0.5,50,230,52,0,50,14,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pumpkin Spice Latte - Venti (591 mL),,470,16,10,0.5,60,300,65,0,63,18,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pecan Crunch Latte - Short (236 mL),,120,3,2,0.1,10,120,19,0,18,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pecan Crunch Latte - Tall (354 mL),,190,4.5,3,0.2,20,190,28,0,27,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pecan Crunch Latte - Grande (473 mL),,260,6,4,0.3,25,250,39,0,37,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Pecan Crunch Latte - Venti (591 mL),,330,8,5,0.4,35,320,49,0,46,14,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Banana Bread Latte - Short (236 mL),,160,2.5,1.5,0.1,10,150,30,0,29,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Banana Bread Latte - Tall (354 mL),,230,4.5,3,0.2,20,190,39,0,38,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Banana Bread Latte - Grande (473 mL),,300,6,4,0.3,25,240,49,0,47,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Banana Bread Latte - Venti (591 mL),,360,8,5,0.3,35,280,58,0,56,14,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Lavender Latte - Short (236 mL),,100,3,2,0.1,10,110,13,0,12,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Lavender Latte - Tall (354 mL),,170,5,3,0.2,20,200,23,0,22,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Lavender Latte - Grande (473 mL),,240,7,4.5,0.3,30,280,33,0,32,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Lavender Latte - Venti (591 mL),,310,9,6,0.4,35,370,43,0,41,15,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Protein Latte - Short (236 mL),,160,3,2,0.1,10,75,18,0,17,14,,,,,,,
+Hot Coffee & Espresso,Caramel Protein Latte - Tall (354 mL),,240,4.5,3,0.2,20,125,28,0,27,23,,,,,,,
+Hot Coffee & Espresso,Caramel Protein Latte - Grande (473 mL),,310,6,4,0.3,25,170,38,0,37,27,,,,,,,
+Hot Coffee & Espresso,Caramel Protein Latte - Venti (591 mL),,380,8,5,0.4,30,210,48,0,46,29,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Caramel Syrup - Short (236 mL),,120,3,2,0.1,10,80,8,0,7,14,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Caramel Syrup - Tall (354 mL),,180,4.5,3,0.2,20,130,12,0,11,23,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Caramel Syrup - Grande (473 mL),,230,6,4,0.3,25,170,17,0,15,27,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Caramel Syrup - Venti (591 mL),,270,8,5,0.4,30,220,21,0,19,29,,,,,,,
+Hot Coffee & Espresso,Vanilla Protein Latte - Short (236 mL),,150,3,1.5,0,10,75,17,0,16,14,,,,,,,
+Hot Coffee & Espresso,Vanilla Protein Latte - Tall (354 mL),,240,4.5,3,0,20,125,26,0,25,23,,,,,,,
+Hot Coffee & Espresso,Vanilla Protein Latte - Grande (473 mL),,310,6,4,0,25,160,36,0,34,27,,,,,,,
+Hot Coffee & Espresso,Vanilla Protein Latte - Venti (591 mL),,360,8,5,0,30,200,45,0,43,29,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Vanilla Syrup - Short (236 mL),,110,3,1.5,0,10,75,8,0,7,14,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Vanilla Syrup - Tall (354 mL),,180,4.5,3,0,20,125,12,0,11,23,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Vanilla Syrup - Grande (473 mL),,230,6,4,0,25,160,17,0,15,27,,,,,,,
+Hot Coffee & Espresso,Protein Latte with Sugar-Free Vanilla Syrup - Venti (709 mL),,270,8,5,0,30,200,21,0,19,29,,,,,,,
+Hot Coffee & Espresso,Oat Latte - Short (236 mL),,90,4,0.3,0,0,60,11,1,3,2,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Oat Latte - Tall (354 mL),,130,6,0.4,0,0,90,16,2,5,3,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Oat Latte - Grande (473 mL),,190,8,0.5,0,0,125,23,2,7,4,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Oat Latte - Venti (591 mL),,240,11,1,0,0,160,30,3,9,5,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Starbucks Blonde® Vanilla Latte - Short (236 mL),,130,3.5,1.5,0.1,15,80,18,0,17,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Starbucks Blonde® Vanilla Latte - Tall (354 mL),,200,5,2.5,0.2,20,125,28,0,27,9,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Starbucks Blonde® Vanilla Latte - Grande (473 mL),,250,6,3.5,0.2,25,150,37,0,35,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Starbucks Blonde® Vanilla Latte - Venti (591 mL),,320,9,4.5,0.3,35,200,46,0,44,15,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cinnamon Dolce Latte - Short (236 mL),,190,9,5,0.3,30,85,22,0,21,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cinnamon Dolce Latte - Tall (354 mL),,270,12,7,0.4,40,130,33,0,31,9,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cinnamon Dolce Latte - Grande (473 mL),,340,14,9,0.5,50,160,43,0,40,12,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cinnamon Dolce Latte - Venti (591 mL),,420,16,10,0.5,60,210,54,0,51,15,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cappuccino - Short (236 mL),,70,2.5,1.5,0.1,10,60,7,0,6,4,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cappuccino - Tall (354 mL),,100,4,2.5,0.2,15,90,10,0,9,7,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cappuccino - Grande (473 mL),,140,5,3,0.2,20,120,14,0,12,9,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Cappuccino - Venti (591 mL),,200,8,5,0.3,30,180,20,0,19,13,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Mocha - Short (236 mL),,200,9,6,0.3,30,75,22,2,18,7,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Mocha - Tall (354 mL),,290,13,8,0.4,40,120,33,3,27,11,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Mocha - Grande (473 mL),,370,15,10,0.5,45,150,43,4,35,14,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caffè Mocha - Venti (591 mL),,450,18,11,0.5,55,190,54,5,45,18,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint White Chocolate Mocha - Short (236 mL),,250,10,7,0.3,30,105,34,0,33,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint White Chocolate Mocha - Tall (354 mL),,360,14,9,0.4,40,170,50,0,49,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint White Chocolate Mocha - Grande (473 mL),,480,18,12,0.5,50,230,68,0,66,14,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Peppermint White Chocolate Mocha - Venti (591 mL),,580,20,14,0.5,55,290,85,0,83,17,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,White Chocolate Mocha - Short (236 mL),,200,10,6,0.3,25,100,23,0,22,6,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,White Chocolate Mocha - Tall (354 mL),,290,13,9,0.4,35,160,35,0,34,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,White Chocolate Mocha - Grande (473 mL),,390,17,11,0.5,50,220,47,0,46,13,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,White Chocolate Mocha - Venti (591 mL),,480,20,13,0.5,55,280,59,0,58,17,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Espresso Macchiato - Solo (22 mL),,10,0.1,0,0,0,2,1,0,0,0.5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Espresso Macchiato - Doppio (44 mL),,15,0.1,0,0,0,2,2,0,0,1,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Espresso Macchiato - Triple (66 mL),,20,0.1,0,0,0,2,3,0,0,1,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Espresso Macchiato - Quad (88 mL),,25,0.1,0,0,0,2,4,0,0,2,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Macchiato - Short (236 mL),,120,4,2.5,0.1,15,80,16,0,15,5,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Macchiato - Tall (354 mL),,190,6,3.5,0.2,20,120,26,0,25,8,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Macchiato - Grande (473 mL),,250,7,4.5,0.2,25,150,35,0,33,10,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Caramel Macchiato - Venti (591 mL),,310,9,6,0.3,35,190,44,0,42,13,,,,,,,"Made the default way, with 2% milk."
+Hot Coffee & Espresso,Flat White - Short (236 mL),,110,5,3,0.2,15,70,9,0,8,6,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Flat White - Tall (354 mL),,170,9,5,0.3,25,115,14,0,13,9,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Flat White - Grande (473 mL),,220,11,7,0.3,35,150,18,0,17,12,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Flat White - Venti (591 mL),,290,15,9,0.4,45,200,24,0,22,15,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Cortado - Short (236 mL),,90,4.5,2.5,0.1,15,60,8,0,6,5,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Pecan Cortado - Short (236 mL),,130,4,2.5,0,10,110,19,0,17,5,,,,,,,"Made the default way, with whole milk."
+Hot Coffee & Espresso,Brown Sugar Oat Cortado - Short (236 mL),,120,3,0.2,0,0,130,22,1,15,2,,,,,,,"Made the default way, with oat beverage."
+Hot Coffee & Espresso,Espresso - Solo (22 mL),,5,0,0,0,0,0,1,0,0,0,,,,,,,
+Hot Coffee & Espresso,Espresso - Doppio (44 mL),,10,0,0,0,0,0,2,0,0,1,,,,,,,
+Hot Coffee & Espresso,Espresso - Triple (66 mL),,15,0,0,0,0,0,3,0,0,2,,,,,,,
+Hot Coffee & Espresso,Espresso - Quad (88 mL),,20,0,0,0,0,0,4,0,0,2,,,,,,,
+Hot Coffee & Espresso,Espresso Con Panna - Solo (22 mL),,30,2.5,1.5,0.1,10,2,1,0,0,0.5,,,,,,,
+Hot Coffee & Espresso,Espresso Con Panna - Doppio (44 mL),,35,2.5,1.5,0.1,10,2,2,0,0,1,,,,,,,
+Hot Coffee & Espresso,Espresso Con Panna - Triple (66 mL),,40,2.5,1.5,0.1,10,3,3,0,0,1,,,,,,,
+Hot Coffee & Espresso,Espresso Con Panna - Quad (88 mL),,45,2.5,1.5,0.1,10,3,3,0,0,1,,,,,,,
+Hot Coffee & Espresso,Coffee Traveller - Starbucks Blonde® Roast (one 236 mL cup),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Coffee Traveller - Pike Place® Roast (one 236 mL cup),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Coffee Traveller - Dark Roast (one 236 mL cup),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Hot Coffee & Espresso,Coffee Traveller - Decaf Pike Place® Roast (one 236 mL cup),,3,0.1,0,0,0,5,0,0,0,0.3,,,,,,,
+Cold Coffee & Espresso,Cold Brew - Tall (354 mL),,3,0,0,0,0,10,0,0,0,0.1,,,,,,,
+Cold Coffee & Espresso,Cold Brew - Grande (473 mL),,3,0,0,0,0,15,0,0,0,0.2,,,,,,,
+Cold Coffee & Espresso,Cold Brew - Venti (709 mL),,5,0,0,0,0,20,0,0,0,0.3,,,,,,,
+Cold Coffee & Espresso,Cold Brew - Trenta (887 mL),,5,0,0,0,0,25,0,0,0,0.3,,,,,,,
+Cold Coffee & Espresso,Pumpkin Cream Cold Brew - Tall (354 mL),,140,7,4.5,0.3,25,35,18,0,17,2,,,,,,,
+Cold Coffee & Espresso,Pumpkin Cream Cold Brew - Grande (473 mL),,250,12,8,0.4,40,55,31,0,31,3,,,,,,,
+Cold Coffee & Espresso,Pumpkin Cream Cold Brew - Venti (709 mL),,310,15,10,0.5,50,70,40,0,40,3,,,,,,,
+Cold Coffee & Espresso,Pumpkin Cream Cold Brew - Trenta (887 mL),,360,17,11,0.5,55,80,48,0,48,4,,,,,,,
+Cold Coffee & Espresso,Chocolate Protein Cream Cold Brew - Tall (354 mL),,240,12,7,0,35,45,19,1,18,15,,,,,,,
+Cold Coffee & Espresso,Chocolate Protein Cream Cold Brew - Grande (473 mL),,330,15,10,0.5,45,55,28,1,26,19,,,,,,,
+Cold Coffee & Espresso,Chocolate Protein Cream Cold Brew - Venti (709 mL),,350,16,10,0.5,45,60,33,1,31,19,,,,,,,
+Cold Coffee & Espresso,Chocolate Protein Cream Cold Brew - Trenta (887 mL),,370,16,10,0.5,45,65,38,1,36,19,,,,,,,
+Cold Coffee & Espresso,Vanilla Sweet Cream Cold Brew - Tall (354 mL),,90,5,3.5,0.2,15,20,9,0,9,1,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Vanilla Sweet Cream Cold Brew - Grande (473 mL),,110,5,3.5,0.2,15,20,14,0,14,1,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Vanilla Sweet Cream Cold Brew - Venti (709 mL),,200,11,7,0.4,35,35,23,0,23,2,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Vanilla Sweet Cream Cold Brew - Trenta (887 mL),,220,11,7,0.4,35,40,28,0,28,2,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Salted Caramel Cream Cold Brew - Tall (354 mL),,190,12,8,0.4,40,300,19,0,19,2,,,,,,,
+Cold Coffee & Espresso,Salted Caramel Cream Cold Brew - Grande (473 mL),,240,14,9,0.5,45,300,26,0,26,2,,,,,,,
+Cold Coffee & Espresso,Salted Caramel Cream Cold Brew - Venti (709 mL),,270,15,10,0.5,50,380,32,0,32,2,,,,,,,
+Cold Coffee & Espresso,Salted Caramel Cream Cold Brew - Trenta (887 mL),,300,15,10,0.5,50,390,37,0,37,2,,,,,,,
+Cold Coffee & Espresso,Chocolate Cream Cold Brew - Tall (354 mL),,190,12,7,0.4,35,25,19,1,18,2,,,,,,,
+Cold Coffee & Espresso,Chocolate Cream Cold Brew - Grande (473 mL),,250,14,9,0.5,40,30,26,1,25,3,,,,,,,
+Cold Coffee & Espresso,Chocolate Cream Cold Brew - Venti (709 mL),,270,14,9,0.5,45,35,32,1,30,3,,,,,,,
+Cold Coffee & Espresso,Chocolate Cream Cold Brew - Trenta (887 mL),,290,14,9,0.5,45,40,36,1,35,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Vanilla Cold Brew - Tall (354 mL),,80,4,0.3,0,0,20,9,0,9,1,,,,,,,
+Cold Coffee & Espresso,Nondairy Vanilla Cold Brew - Grande (473 mL),,100,4,0.3,0,0,25,14,0,13,1,,,,,,,
+Cold Coffee & Espresso,Nondairy Vanilla Cold Brew - Venti (709 mL),,170,8,0.5,0,0,40,23,0,22,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Vanilla Cold Brew - Trenta (887 mL),,190,8,0.5,0,0,45,28,0,27,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Salted Caramel Cold Brew - Tall (354 mL),,130,7,0.4,0,0,240,15,0,14,2,,,,,,,
+Cold Coffee & Espresso,Nondairy Salted Caramel Cold Brew - Grande (473 mL),,150,6,0.4,0,0,230,19,0,19,2,,,,,,,
+Cold Coffee & Espresso,Nondairy Salted Caramel Cold Brew - Venti (709 mL),,180,7,0.5,0,0,280,26,0,25,2,,,,,,,
+Cold Coffee & Espresso,Nondairy Salted Caramel Cold Brew - Trenta (887 mL),,230,9,0.5,0,0,340,33,0,32,3,,,,,,,
+Cold Coffee & Espresso,Cold Brew with Nondairy Vanilla Cold Foam - Tall (354 mL),,100,6,0.4,0,0,25,11,0,10,2,,,,,,,
+Cold Coffee & Espresso,Cold Brew with Nondairy Vanilla Cold Foam - Grande (473 mL),,160,8,0.5,0,0,35,19,0,18,3,,,,,,,
+Cold Coffee & Espresso,Cold Brew with Nondairy Vanilla Cold Foam - Venti (709 mL),,190,9,0.5,0,0,40,24,0,23,3,,,,,,,
+Cold Coffee & Espresso,Cold Brew with Nondairy Vanilla Cold Foam - Trenta (887 mL),,220,9,0.5,0,0,45,30,0,29,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Chocolate Cold Brew - Tall (354 mL),,150,8,1,0,0,30,18,1,16,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Chocolate Cold Brew - Grande (473 mL),,190,9,1,0,0,35,24,1,22,3,,,,,,,
+Cold Coffee & Espresso,Nondairy Chocolate Cold Brew - Venti (709 mL),,230,10,1,0,0,45,31,1,29,4,,,,,,,
+Cold Coffee & Espresso,Nondairy Chocolate Cold Brew - Trenta (887 mL),,250,10,1,0,0,50,36,1,33,4,,,,,,,
+Cold Coffee & Espresso,Nitro Cold Brew - Tall (354 mL),,4,0,0,0,0,10,0,0,0,0.2,,,,,,,
+Cold Coffee & Espresso,Nitro Cold Brew - Grande (473 mL),,5,0,0,0,0,10,0,0,0,0.3,,,,,,,
+Cold Coffee & Espresso,Vanilla Sweet Cream Nitro Cold Brew - Tall (354 mL),,70,5,3.5,0.2,15,15,4,0,4,1,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Vanilla Sweet Cream Nitro Cold Brew - Grande (473 mL),,70,5,3.5,0.2,15,20,4,0,4,1,,,,,,,"Made the default way, with sweet cream."
+Cold Coffee & Espresso,Starbucks® Iced Coffee Blend - Tall (354 mL),,2,0,0,0,0,10,0,0,0,0,,,,,,,
+Cold Coffee & Espresso,Starbucks® Iced Coffee Blend - Grande (473 mL),,3,0.1,0,0,0,10,0,0,0,0,,,,,,,
+Cold Coffee & Espresso,Starbucks® Iced Coffee Blend - Venti (709 mL),,4,0.1,0,0,0,15,0,0,0,0,,,,,,,
+Cold Coffee & Espresso,Starbucks® Iced Coffee Blend - Trenta (887 mL),,5,0.1,0,0,0,20,0,0,0,1,,,,,,,
+Cold Coffee & Espresso,Iced Shaken Espresso - Tall (354 mL),,70,1.5,1,0.1,5,45,11,0,9,3,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Shaken Espresso - Grande (473 mL),,100,2,1,0.1,5,50,17,0,14,4,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Shaken Espresso - Venti (709 mL),,160,3,2,0.1,15,85,25,0,22,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pumpkin Cream Shaken Espresso - Tall (354 mL),,220,10,6,0.3,30,100,29,0,26,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Pumpkin Cream Shaken Espresso - Grande (473 mL),,310,14,8,0.4,40,160,43,1,38,4,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Pumpkin Cream Shaken Espresso - Venti (709 mL),,370,15,9,0.5,40,230,54,1,46,5,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Shaken Espresso - Tall (354 mL),,300,15,8,0.4,40,125,26,1,19,15,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Shaken Espresso - Grande (473 mL),,400,19,11,0.5,50,190,38,2,29,19,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Shaken Espresso - Venti (709 mL),,480,22,11,0.5,50,260,50,2,37,21,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Brown Sugar Oat Shaken Espresso - Tall (354 mL),,100,3,0.2,0,0,95,16,1,9,2,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Brown Sugar Oat Shaken Espresso - Grande (473 mL),,140,3.5,0.3,0,0,150,25,1,16,2,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Brown Sugar Oat Shaken Espresso - Venti (709 mL),,200,5,0.4,0,0,220,36,2,23,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Hazelnut Oat Shaken Espresso - Tall (354 mL),,100,3,0.2,0,0,50,16,1,9,2,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Hazelnut Oat Shaken Espresso - Grande (473 mL),,140,3.5,0.3,0,0,65,25,1,16,2,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Hazelnut Oat Shaken Espresso - Venti (709 mL),,200,5,0.4,0,0,90,36,1,24,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Espresso - Solo (22 mL),,5,0,0,0,0,0,1,0,0,0,,,,,,,
+Cold Coffee & Espresso,Iced Espresso - Doppio (44 mL),,10,0,0,0,0,0,2,0,0,1,,,,,,,
+Cold Coffee & Espresso,Iced Espresso - Triple (68 mL),,15,0,0,0,0,0,3,0,0,2,,,,,,,
+Cold Coffee & Espresso,Iced Espresso - Quad (88 mL),,20,0,0,0,0,0,4,0,0,2,,,,,,,
+Cold Coffee & Espresso,Iced Caffè Americano - Tall (354 mL),,10,0,0,0,0,10,1,0,0,1,,,,,,,
+Cold Coffee & Espresso,Iced Caffè Americano - Grande (473 mL),,15,0,0,0,0,15,2,0,0,1,,,,,,,
+Cold Coffee & Espresso,Iced Caffè Americano - Venti (709 mL),,15,0,0,0,0,20,3,0,0,1,,,,,,,
+Cold Coffee & Espresso,Aerocano - Tall (354 mL),,10,0,0,0,0,10,1,0,0,1,,,,,,,
+Cold Coffee & Espresso,Aerocano - Grande (473 mL),,15,0,0,0,0,10,2,0,0,1,,,,,,,
+Cold Coffee & Espresso,Aerocano - Venti (709 mL),,15,0,0,0,0,15,3,0,0,1,,,,,,,
+Cold Coffee & Espresso,Caramel Aerocano - Tall (354 mL),,50,0,0,0,0,10,12,0,11,1,,,,,,,
+Cold Coffee & Espresso,Caramel Aerocano - Grande (473 mL),,80,0,0,0,0,10,18,0,16,1,,,,,,,
+Cold Coffee & Espresso,Caramel Aerocano - Venti (709 mL),,100,0,0,0,0,15,25,0,22,1,,,,,,,
+Cold Coffee & Espresso,Iced Caffè Latte - Tall (354 mL),,100,3.5,2,0.1,15,90,10,0,9,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caffè Latte - Grande (473 mL),,130,4.5,2.5,0.1,20,115,13,0,11,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caffè Latte - Venti (709 mL),,180,6,3,0.2,25,160,18,0,15,12,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Eggnog Latte - Tall (354 mL),,180,4,2.5,0,10,170,32,0,30,4,,,,,,,
+Cold Coffee & Espresso,Iced Eggnog Latte - Grande (473 mL),,240,5,3,0,10,210,42,0,38,6,,,,,,,
+Cold Coffee & Espresso,Iced Eggnog Latte - Venti (709 mL),,340,7,4.5,0,15,300,59,0,53,8,,,,,,,
+Cold Coffee & Espresso,Iced Gingerbread Latte - Tall (354 mL),,220,12,7,0.4,40,95,23,0,21,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Gingerbread Latte - Grande (473 mL),,300,16,10,0.5,55,120,30,0,28,9,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Gingerbread Latte - Venti (709 mL),,380,18,11,0.5,60,160,43,0,40,12,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Cinnamon Dolce Latte - Tall (354 mL),,240,12,7,0.4,40,90,29,0,27,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Cinnamon Dolce Latte - Grande (473 mL),,300,13,8,0.5,45,115,38,0,35,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Cinnamon Dolce Latte - Venti (709 mL),,420,18,11,0.5,60,160,55,0,51,12,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pumpkin Spice Latte - Tall (354 mL),,270,12,7,0.4,40,150,35,0,34,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pumpkin Spice Latte - Grande (473 mL),,370,16,10,0.5,55,190,47,0,45,11,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pumpkin Spice Latte - Venti (709 mL),,480,18,11,0.5,60,270,68,0,65,15,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pecan Crunch Latte - Tall (354 mL),,300,15,10,0.5,50,180,35,0,34,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pecan Crunch Latte - Grande (473 mL),,380,19,12,0.5,60,230,45,0,43,10,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Pecan Crunch Latte - Venti (709 mL),,480,21,13,1,70,310,61,0,58,13,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Banana Bread Latte - Tall (354 mL),,290,12,8,0.5,40,150,38,0,37,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Banana Bread Latte - Grande (473 mL),,360,15,9,0.5,50,180,49,0,47,9,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Banana Bread Latte - Venti (709 mL),,470,18,11,0.5,60,230,66,0,63,12,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Lavender Latte - Tall (354 mL),,130,3.5,2,0.1,15,170,19,0,18,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Lavender Latte - Grande (473 mL),,180,4.5,3,0.2,20,230,27,0,25,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Lavender Latte - Venti (709 mL),,250,6,4,0.3,25,320,37,0,35,11,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Protein Latte - Tall (354 mL),,220,3.5,2,0.1,15,100,25,0,24,22,,,,,,,
+Cold Coffee & Espresso,Iced Caramel Protein Latte - Grande (473 mL),,280,4,2.5,0.2,15,125,33,0,31,29,,,,,,,
+Cold Coffee & Espresso,Iced Caramel Protein Latte - Venti (709 mL),,410,6,3.5,0.3,20,180,48,0,45,40,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Caramel Syrup - Tall (354 mL),,160,3.5,2,0.1,15,105,9,0,7,22,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Caramel Syrup - Grande (473 mL),,200,4,2.5,0.2,15,130,12,0,9,29,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Caramel Syrup - Venti (709 mL),,280,6,3.5,0.3,20,180,16,0,13,40,,,,,,,
+Cold Coffee & Espresso,Iced Vanilla Protein Latte - Tall (354 mL),,210,3.5,2,0,15,100,23,0,22,22,,,,,,,
+Cold Coffee & Espresso,Iced Vanilla Protein Latte - Grande (473 mL),,270,4,2.5,0,15,125,31,0,29,29,,,,,,,
+Cold Coffee & Espresso,Iced Vanilla Protein Latte - Venti (709 mL),,390,6,3.5,0,20,180,45,0,42,40,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Vanilla Syrup - Tall (354 mL),,150,3.5,2,0,15,100,9,0,7,22,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Vanilla Syrup - Grande (473 mL),,200,4,2.5,0,15,125,12,0,9,29,,,,,,,
+Cold Coffee & Espresso,Iced Protein Latte with Sugar-Free Vanilla Syrup - Venti (709 mL),,280,6,3.5,0,20,180,17,0,13,40,,,,,,,
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Latte - Tall (354 mL),,300,16,10,0.5,55,125,20,0,19,20,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Latte - Grande (473 mL),,390,21,13,1,70,160,27,0,25,26,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Vanilla Protein Cream Latte - Venti (709 mL),,460,23,15,1,80,210,33,0,30,30,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Starbucks Blonde® Vanilla Latte - Tall (354 mL),,140,3,1.5,0.1,15,80,23,0,22,6,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Starbucks Blonde® Vanilla Latte - Grande (473 mL),,190,4,2,0.1,15,100,30,0,28,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Starbucks Blonde® Vanilla Latte - Venti (709 mL),,270,5,3,0.2,20,140,45,0,41,10,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Oat Latte - Tall (354 mL),,120,5,0.4,0,0,85,14,2,5,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Oat Latte - Grande (473 mL),,150,7,0.5,0,0,110,19,2,6,3,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Oat Latte - Venti (709 mL),,220,10,0.5,0,0,150,27,3,8,5,,,,,,,"Made the default way, with oat beverage."
+Cold Coffee & Espresso,Iced Caffè Mocha - Tall (354 mL),,260,13,8,0.4,35,80,29,3,23,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caffè Mocha - Grande (473 mL),,350,17,11,0.5,50,100,38,4,30,10,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caffè Mocha - Venti (709 mL),,450,20,13,0.5,55,130,55,6,43,14,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Peppermint White Chocolate Mocha - Tall (354 mL),,340,14,10,0.4,40,135,47,0,46,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Peppermint White Chocolate Mocha - Grande (473 mL),,460,20,13,0.5,50,180,63,0,61,10,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Peppermint White Chocolate Mocha - Venti (709 mL),,620,23,15,0.5,60,250,92,0,89,14,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced White Chocolate Mocha - Tall (354 mL),,290,14,10,0.4,40,140,33,0,32,8,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced White Chocolate Mocha - Grande (473 mL),,390,20,13,0.5,55,190,44,0,42,11,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced White Chocolate Mocha - Venti (709 mL),,520,23,16,0.5,60,260,64,0,61,15,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Macchiato - Tall (354 mL),,180,5,3.5,0.2,20,110,26,0,24,7,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Macchiato - Grande (473 mL),,250,7,4.5,0.2,25,150,37,0,34,10,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Caramel Macchiato - Venti (709 mL),,350,9,6,0.3,35,200,53,0,49,13,,,,,,,"Made the default way, with 2% milk."
+Cold Coffee & Espresso,Iced Flat White - Tall (354 mL),,110,6,3.5,0.2,20,80,10,0,8,6,,,,,,,"Made the default way, with whole milk."
+Cold Coffee & Espresso,Iced Flat White - Grande (473 mL),,150,8,4.5,0.2,25,110,13,0,11,8,,,,,,,"Made the default way, with whole milk."
+Cold Coffee & Espresso,Iced Flat White - Venti (709 mL),,220,11,6,0.3,35,160,19,0,16,12,,,,,,,"Made the default way, with whole milk."
+Protein Beverages,Iced Protein Matcha - Tall (354 mL),,150,3,1.5,0.1,10,80,14,1,13,18,,,,,,,
+Protein Beverages,Iced Protein Matcha - Grande (473 mL),,260,4.5,2.5,0.2,15,135,25,1,23,31,,,,,,,
+Protein Beverages,Iced Protein Matcha - Venti (709 mL),,420,7,4.5,0.3,30,220,38,2,36,50,,,,,,,
+Protein Beverages,Iced Caramel Protein Matcha - Tall (354 mL),,160,3,1.5,0.1,10,80,15,1,14,18,,,,,,,
+Protein Beverages,Iced Caramel Protein Matcha - Grande (473 mL),,270,4.5,2.5,0.2,15,135,26,1,24,31,,,,,,,
+Protein Beverages,Iced Caramel Protein Matcha - Venti (709 mL),,420,7,4.5,0.3,30,220,40,2,38,50,,,,,,,
+Protein Beverages,Protein Matcha - Short (236 mL),,130,3,2,0,10,75,12,0,12,14,,,,,,,
+Protein Beverages,Protein Matcha - Tall (354 mL),,220,4.5,3,0,20,120,22,1,20,22,,,,,,,
+Protein Beverages,Protein Matcha - Grande (473 mL),,300,7,4,0,25,170,32,1,30,28,,,,,,,
+Protein Beverages,Protein Matcha - Venti (709 mL),,370,9,5,0,35,220,42,1,40,31,,,,,,,
+Protein Beverages,Caramel Protein Matcha - Short (236 mL),,140,3,2,0.1,10,80,13,0,12,14,,,,,,,
+Protein Beverages,Caramel Protein Matcha - Tall (354 mL),,220,4.5,3,0.2,20,125,23,1,22,22,,,,,,,
+Protein Beverages,Caramel Protein Matcha - Grande (473 mL),,310,7,4.5,0.3,25,180,34,1,32,28,,,,,,,
+Protein Beverages,Caramel Protein Matcha - Venti (591 mL),,390,9,6,0.4,35,230,45,1,43,32,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Vanilla Syrup - Tall (354 mL),,130,3,1.5,0.1,10,80,7,1,6,18,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Vanilla Syrup - Grande (473 mL),,210,4.5,2.5,0.2,15,135,12,1,10,31,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Vanilla Syrup - Venti (709 mL),,340,7,4.5,0.3,30,220,20,2,17,50,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Caramel Syrup - Tall (354 mL),,130,3,1.5,0.1,10,85,7,1,6,18,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Caramel Syrup - Grande (473 mL),,210,4.5,2.5,0.2,15,140,12,1,10,31,,,,,,,
+Protein Beverages,Iced Protein Matcha with Sugar-Free Caramel Syrup - Venti (709 mL),,340,7,4.5,0.3,30,220,19,2,17,50,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Vanilla Syrup - Short (236 mL),,110,3,2,0,10,75,7,0,7,14,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Vanilla Syrup - Tall (354 mL),,180,4.5,3,0,20,120,12,1,11,22,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Vanilla Syrup - Grande (473 mL),,240,7,4,0,25,170,18,1,16,28,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Vanilla Syrup - Venti (709 mL),,300,9,5,0,35,220,23,1,20,31,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Caramel Syrup - Short (236 mL),,110,3,2,0.1,10,80,7,0,7,14,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Caramel Syrup - Tall (354 mL),,170,4.5,3,0.2,20,125,12,1,11,22,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Caramel Syrup - Grande (473 mL),,250,7,4.5,0.3,25,180,18,1,16,28,,,,,,,
+Protein Beverages,Protein Matcha with Sugar-Free Caramel Syrup - Venti (591 mL),,300,9,6,0.4,35,230,23,1,21,32,,,,,,,
+Protein Beverages,Iced Brown Sugar Cream Protein Matcha - Tall (354 mL),,360,16,10,0.5,50,170,34,1,33,20,,,,,,,"Made the default way, with 2% milk."
+Protein Beverages,Iced Brown Sugar Cream Protein Matcha - Grande (473 mL),,430,18,11,0.5,60,210,44,1,42,24,,,,,,,"Made the default way, with 2% milk."
+Protein Beverages,Iced Brown Sugar Cream Protein Matcha - Venti (709 mL),,500,20,12,0.5,65,260,54,1,52,27,,,,,,,"Made the default way, with 2% milk."
+Protein Beverages,Iced Banana Protein Cream Matcha - Tall (354 mL),,350,16,10,0.5,50,100,31,1,30,21,,,,,,,"Made the default way, with 2% milk."
+Protein Beverages,Iced Banana Protein Cream Matcha - Grande (473 mL),,400,17,11,0.5,55,135,40,1,38,23,,,,,,,"Made the default way, with 2% milk."
+Protein Beverages,Iced Banana Protein Cream Matcha - Venti (709 mL),,510,21,13,1,70,190,53,1,51,29,,,,,,,"Made the default way, with 2% milk."
+Chai,Chai Latte - Short (236 mL),,80,2,1,0.1,5,45,14,0,13,3,,,,,,,"Made the default way, with 2% milk."
+Chai,Chai Latte - Tall (354 mL),,130,3,2,0.1,10,75,21,0,20,5,,,,,,,"Made the default way, with 2% milk."
+Chai,Chai Latte - Grande (473 mL),,200,4.5,2.5,0.2,15,110,33,0,31,7,,,,,,,"Made the default way, with 2% milk."
+Chai,Chai Latte - Venti (591 mL),,270,6,4,0.3,25,160,44,0,42,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Chai Latte - Tall (354 mL),,130,2.5,1.5,0.1,10,75,24,0,23,4,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Chai Latte - Grande (473 mL),,180,3.5,2,0.2,15,100,32,0,31,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Chai Latte - Venti (709 mL),,270,5,3,0.2,20,140,47,0,45,8,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Eggnog Chai Latte - Tall (354 mL),,160,3.5,2,0,5,140,28,0,25,3,,,,,,,
+Chai,Iced Eggnog Chai Latte - Grande (473 mL),,210,4.5,2.5,0,10,190,38,0,35,5,,,,,,,
+Chai,Iced Eggnog Chai Latte - Venti (709 mL),,300,6,3.5,0,15,270,53,0,48,7,,,,,,,
+Chai,Caramel Brûlé Chai Latte - Short (236 mL),,140,1.5,1,0.1,5,120,26,0,26,3,,,,,,,"Made the default way, with 2% milk."
+Chai,Caramel Brûlé Chai Latte - Tall (354 mL),,210,3,2,0.1,10,190,40,0,39,5,,,,,,,"Made the default way, with 2% milk."
+Chai,Caramel Brûlé Chai Latte - Grande (473 mL),,280,3.5,2,0.1,15,240,53,0,51,7,,,,,,,"Made the default way, with 2% milk."
+Chai,Caramel Brûlé Chai Latte - Venti (591 mL),,350,4.5,3,0.2,20,310,67,0,65,9,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Caramel Brûlé Cream Chai - Tall (354 mL),,310,11,7,0.4,35,135,47,0,46,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Caramel Brûlé Cream Chai - Grande (473 mL),,400,14,9,0.5,45,180,61,0,58,8,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Caramel Brûlé Cream Chai - Venti (709 mL),,510,16,10,0.5,55,230,79,0,76,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Gingerbread Chai - Short (236 mL),,90,2,1.5,0.1,10,55,14,0,13,3,,,,,,,"Made the default way, with 2% milk."
+Chai,Gingerbread Chai - Tall (354 mL),,140,3.5,2,0.1,15,90,22,0,21,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Gingerbread Chai - Grande (473 mL),,200,4.5,3,0.2,20,120,31,0,29,8,,,,,,,"Made the default way, with 2% milk."
+Chai,Gingerbread Chai - Venti (591 mL),,260,6,4,0.3,25,160,40,0,37,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Pumpkin Spice Chai Latte - Short (236 mL),,60,1,0.5,0,5,40,11,0,10,2,,,,,,,"Made the default way, with 2% milk."
+Chai,Pumpkin Spice Chai Latte - Tall (354 mL),,170,3,2,0.1,10,120,29,0,28,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Pumpkin Spice Chai Latte - Grande (473 mL),,260,4.5,2.5,0.2,20,180,45,0,43,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Pumpkin Spice Chai Latte - Venti (591 mL),,350,6,4,0.3,25,250,60,0,58,13,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Pumpkin Cream Chai - Tall (354 mL),,310,12,8,0.4,40,110,43,0,41,7,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Pumpkin Cream Chai - Grande (473 mL),,400,16,10,0.5,55,150,57,0,55,9,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Pumpkin Cream Chai - Venti (709 mL),,490,18,11,0.5,60,190,73,0,70,11,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Banana Bread Chai - Tall (354 mL),,280,12,7,0.4,40,135,39,0,37,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Banana Bread Chai - Grande (473 mL),,350,14,9,0.5,50,170,50,0,48,8,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Banana Bread Chai - Venti (709 mL),,460,17,11,0.5,55,220,66,0,64,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Mango Cream Chai - Tall (354 mL),,230,9,5,0.3,30,80,32,0,31,5,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Mango Cream Chai - Grande (473 mL),,310,12,7,0.4,40,110,43,0,41,7,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Mango Cream Chai - Venti (709 mL),,410,14,9,0.5,50,150,60,0,57,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Lavender Cream Chai - Tall (354 mL),,320,15,10,0.5,50,140,41,0,40,6,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Lavender Cream Chai - Grande (473 mL),,380,16,10,0.5,55,170,50,0,48,8,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Lavender Cream Chai - Venti (709 mL),,510,21,13,0.5,70,230,69,0,66,10,,,,,,,"Made the default way, with 2% milk."
+Chai,Iced Chaider - Tall (354 mL),,60,0,0,0,0,15,16,0,15,0.1,,,,,,,
+Chai,Iced Chaider - Grande (473 mL),,90,0,0,0,0,20,21,0,20,0.2,,,,,,,
+Chai,Iced Chaider - Venti (709 mL),,130,0,0,0,0,30,32,0,30,0.2,,,,,,,
+Chai,Iced Chaider - Trenta (887 mL),,180,0,0,0,0,35,43,0,40,0.3,,,,,,,
+Matcha,Iced Matcha Latte - Tall (354 mL),,120,3.5,2,0.1,15,80,17,1,16,6,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Matcha Latte - Grande (473 mL),,190,5,3,0.2,20,120,27,1,25,9,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Matcha Latte - Venti (709 mL),,230,6,4,0.3,25,150,34,1,33,11,,,,,,,"Made the default way, with 2% milk."
+Matcha,Matcha Latte - Short (236 mL),,100,3,2,0.1,10,70,13,0,12,5,,,,,,,"Made the default way, with 2% milk."
+Matcha,Matcha Latte - Tall (354 mL),,160,5,3,0.2,20,115,22,1,21,8,,,,,,,"Made the default way, with 2% milk."
+Matcha,Matcha Latte - Grande (473 mL),,220,6,4,0.3,25,140,31,1,29,11,,,,,,,"Made the default way, with 2% milk."
+Matcha,Matcha Latte - Venti (591 mL),,290,8,5,0.3,30,190,41,1,39,14,,,,,,,"Made the default way, with 2% milk."
+Matcha,Matcha Crème Frappuccino® Blended Beverage - Tall (354 mL),,210,8,5,0.2,25,160,31,1,31,4,,,,,,,"Made the default way, with whole milk."
+Matcha,Matcha Crème Frappuccino® Blended Beverage - Grande (473 mL),,320,13,8,0.3,40,230,46,1,45,5,,,,,,,"Made the default way, with whole milk."
+Matcha,Matcha Crème Frappuccino® Blended Beverage - Venti (709 mL),,440,18,11,0.4,55,320,62,1,61,8,,,,,,,"Made the default way, with whole milk."
+Matcha,Iced Pumpkin Cream Matcha - Tall (354 mL),,240,12,8,0.4,40,100,28,1,27,6,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Pumpkin Cream Matcha - Grande (473 mL),,350,17,11,0.5,55,150,41,1,39,10,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Pumpkin Cream Matcha - Venti (709 mL),,430,19,12,0.5,65,210,50,1,48,14,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Lavender Cream Matcha - Tall (354 mL),,260,14,9,0.5,45,125,28,0,28,6,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Lavender Cream Matcha - Grande (473 mL),,350,17,11,0.5,60,180,40,1,38,9,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Lavender Cream Matcha - Venti (709 mL),,440,21,13,1,70,220,51,1,49,12,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Mango Cream Matcha - Tall (354 mL),,170,8,5,0.3,30,65,20,0,19,5,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Mango Cream Matcha - Grande (473 mL),,270,12,8,0.4,40,110,32,1,31,8,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Mango Cream Matcha - Venti (709 mL),,350,15,10,0.5,50,150,43,1,41,11,,,,,,,"Made the default way, with 2% milk."
+Matcha,Lavender Matcha - Short (236 mL),,120,3,2,0.1,10,105,17,0,17,5,,,,,,,"Made the default way, with 2% milk."
+Matcha,Lavender Matcha - Tall (354 mL),,200,5,3,0.2,20,180,31,1,30,8,,,,,,,"Made the default way, with 2% milk."
+Matcha,Lavender Matcha - Grande (473 mL),,270,6,4,0.3,25,250,44,1,42,11,,,,,,,"Made the default way, with 2% milk."
+Matcha,Lavender Matcha - Venti (591 mL),,360,8,5,0.3,30,330,58,1,56,14,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Banana Bread Matcha - Tall (354 mL),,280,14,9,0.5,45,140,32,0,31,6,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Banana Bread Matcha - Grande (473 mL),,330,15,10,0.5,50,180,40,1,39,8,,,,,,,"Made the default way, with 2% milk."
+Matcha,Iced Banana Bread Matcha - Venti (709 mL),,430,19,12,0.5,65,240,53,1,51,12,,,,,,,"Made the default way, with 2% milk."
+Hot Tea,Royal English Breakfast Tea - Short (236 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Royal English Breakfast Tea - Tall (354 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Royal English Breakfast Tea - Grande (473 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Royal English Breakfast Tea - Venti (591 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Earl Grey Tea - Short (236 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Earl Grey Tea - Tall (354 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Earl Grey Tea - Grande (473 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Earl Grey Tea - Venti (591 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,London Fog Latte - Short (236 mL),,90,2,1.5,0.1,10,55,15,0,15,4,,,,,,,"Made the default way, with 2% milk."
+Hot Tea,London Fog Latte - Tall (354 mL),,140,3,2,0.1,15,80,22,0,22,5,,,,,,,"Made the default way, with 2% milk."
+Hot Tea,London Fog Latte - Grande (473 mL),,180,4,2.5,0.2,15,105,29,0,29,7,,,,,,,"Made the default way, with 2% milk."
+Hot Tea,London Fog Latte - Venti (591 mL),,230,5,3.5,0.2,20,135,37,0,37,9,,,,,,,"Made the default way, with 2% milk."
+Hot Tea,Emperor’s Clouds & Mist® Tea - Short (236 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Emperor’s Clouds & Mist® Tea - Tall (354 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Emperor’s Clouds & Mist® Tea - Grande (473 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Emperor’s Clouds & Mist® Tea - Venti (591 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Chamomile Mint Blossom Tea - Short (236 mL),,0,0,0,0,0,2,0,0,0,0,,,,,,,
+Hot Tea,Chamomile Mint Blossom Tea - Tall (354 mL),,4,0,0,0,0,3,1,0,0,0,,,,,,,
+Hot Tea,Chamomile Mint Blossom Tea - Grande (473 mL),,4,0,0,0,0,5,1,0,0,0,,,,,,,
+Hot Tea,Chamomile Mint Blossom Tea - Venti (591 mL),,4,0,0,0,0,5,1,0,0,0,,,,,,,
+Hot Tea,Mint Majesty® Tea - Short (236 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Mint Majesty® Tea - Tall (354 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Mint Majesty® Tea - Grande (473 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Mint Majesty® Tea - Venti (591 mL),,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Hot Tea,Honey Citrus Mint Tea - Short (236 mL),,70,0.1,0,0,0,4,16,0,15,0.1,,,,,,,
+Hot Tea,Honey Citrus Mint Tea - Tall (354 mL),,90,0.1,0,0,0,5,22,0,20,0.1,,,,,,,
+Hot Tea,Honey Citrus Mint Tea - Grande (473 mL),,130,0.1,0,0,0,5,33,0,30,0.2,,,,,,,
+Hot Tea,Honey Citrus Mint Tea - Venti (591 mL),,150,0.2,0,0,0,10,38,0,35,0.2,,,,,,,
+Iced Tea,Iced Black Tea - Tall (354 mL),,0,0,0,0,0,5,0,0,0,0,,,,,,,
+Iced Tea,Iced Black Tea - Grande (473 mL),,0,0,0,0,0,10,0,0,0,0,,,,,,,
+Iced Tea,Iced Black Tea - Venti (709 mL),,0,0,0,0,0,15,0,0,0,0,,,,,,,
+Iced Tea,Iced Black Tea - Trenta (887 mL),,0,0,0,0,0,20,0,0,0,0,,,,,,,
+Iced Tea,Iced Black Tea Lemonade - Tall (354 mL),,35,0,0,0,0,5,9,0,8,0.1,,,,,,,
+Iced Tea,Iced Black Tea Lemonade - Grande (473 mL),,50,0.1,0,0,0,10,12,0,11,0.1,,,,,,,
+Iced Tea,Iced Black Tea Lemonade - Venti (709 mL),,70,0.1,0,0,0,15,18,0,17,0.1,,,,,,,
+Iced Tea,Iced Black Tea Lemonade - Trenta (887 mL),,100,0.1,0,0,0,15,24,0,22,0.2,,,,,,,
+Iced Tea,Iced London Fog Latte - Tall (354 mL),,100,2,1,0.1,5,50,19,0,19,3,,,,,,,"Made the default way, with 2% milk."
+Iced Tea,Iced London Fog Latte - Grande (473 mL),,140,2.5,1.5,0.1,10,70,25,0,25,4,,,,,,,"Made the default way, with 2% milk."
+Iced Tea,Iced London Fog Latte - Venti (709 mL),,210,3.5,2.5,0.2,15,100,37,0,37,6,,,,,,,"Made the default way, with 2% milk."
+Iced Tea,Iced Green Tea - Tall (354 mL),,0,0,0,0,0,5,0,0,0,0,,,,,,,
+Iced Tea,Iced Green Tea - Grande (473 mL),,0,0,0,0,0,10,0,0,0,0,,,,,,,
+Iced Tea,Iced Green Tea - Venti (709 mL),,0,0,0,0,0,15,0,0,0,0,,,,,,,
+Iced Tea,Iced Green Tea - Trenta (887 mL),,0,0,0,0,0,20,0,0,0,0,,,,,,,
+Iced Tea,Iced Green Tea Lemonade - Tall (354 mL),,35,0,0,0,0,5,9,0,8,0.1,,,,,,,
+Iced Tea,Iced Green Tea Lemonade - Grande (473 mL),,50,0.1,0,0,0,10,12,0,11,0.1,,,,,,,
+Iced Tea,Iced Green Tea Lemonade - Venti (709 mL),,70,0.1,0,0,0,15,18,0,17,0.1,,,,,,,
+Iced Tea,Iced Green Tea Lemonade - Trenta (887 mL),,100,0.1,0,0,0,15,24,0,22,0.2,,,,,,,
+Iced Tea,Iced Peach Green Tea - Tall (354 mL),,45,0,0,0,0,15,11,0,9,0.1,,,,,,,
+Iced Tea,Iced Peach Green Tea - Grande (473 mL),,60,0,0,0,0,20,15,0,12,0.1,,,,,,,
+Iced Tea,Iced Peach Green Tea - Venti (709 mL),,90,0,0,0,0,30,22,0,19,0.2,,,,,,,
+Iced Tea,Iced Peach Green Tea - Trenta (887 mL),,120,0,0,0,0,35,30,0,25,0.2,,,,,,,
+Iced Tea,Iced Peach Green Tea Lemonade - Tall (354 mL),,60,0,0,0,0,15,16,0,14,0.1,,,,,,,
+Iced Tea,Iced Peach Green Tea Lemonade - Grande (473 mL),,80,0,0,0,0,20,21,0,18,0.2,,,,,,,
+Iced Tea,Iced Peach Green Tea Lemonade - Venti (709 mL),,130,0.1,0,0,0,30,31,0,27,0.2,,,,,,,
+Iced Tea,Iced Peach Green Tea Lemonade - Trenta (887 mL),,170,0.1,0,0,0,35,42,0,36,0.3,,,,,,,
+Iced Tea,Iced Passion Tango™ Tea - Tall (354 mL),,3,0,0,0,0,5,0,0,0,0,,,,,,,
+Iced Tea,Iced Passion Tango™ Tea - Grande (473 mL),,4,0,0,0,0,10,1,0,0,0,,,,,,,
+Iced Tea,Iced Passion Tango™ Tea - Venti (709 mL),,5,0,0,0,0,15,1,0,0,0,,,,,,,
+Iced Tea,Iced Passion Tango™ Tea - Trenta (887 mL),,10,0,0,0,0,20,1,0,0,0.1,,,,,,,
+Iced Tea,Iced Passion Tango® Tea Lemonade - Tall (354 mL),,40,0,0,0,0,5,9,0,8,0.1,,,,,,,
+Iced Tea,Iced Passion Tango® Tea Lemonade - Grande (473 mL),,50,0.1,0,0,0,10,13,0,11,0.1,,,,,,,
+Iced Tea,Iced Passion Tango® Tea Lemonade - Venti (709 mL),,80,0.1,0,0,0,15,19,0,17,0.2,,,,,,,
+Iced Tea,Iced Passion Tango® Tea Lemonade - Trenta (887 mL),,110,0.1,0,0,0,15,25,0,22,0.2,,,,,,,
+Refreshers,Strawberry Açaí Lemonade Refresher - Tall (354 mL),,110,0.2,0,0,0,20,27,1,24,0.3,,,,,,,
+Refreshers,Strawberry Açaí Lemonade Refresher - Grande (473 mL),,140,0.2,0,0,0,35,35,1,32,0.3,,,,,,,
+Refreshers,Strawberry Açaí Lemonade Refresher - Venti (709 mL),,210,0.3,0,0,0,55,51,1,47,0.4,,,,,,,
+Refreshers,Strawberry Açaí Lemonade Refresher - Trenta (887 mL),,290,0.4,0,0,0,75,70,2,64,1,,,,,,,
+Refreshers,Apple Pomegranate Lemonade Refresher - Tall (354 mL),,100,0.1,0,0,0,30,23,0,21,0.1,,,,,,,
+Refreshers,Apple Pomegranate Lemonade Refresher - Grande (473 mL),,140,0.1,0,0,0,50,33,0,30,0.1,,,,,,,
+Refreshers,Apple Pomegranate Lemonade Refresher - Venti (709 mL),,210,0.1,0,0,0,75,49,0,45,0.2,,,,,,,
+Refreshers,Apple Pomegranate Lemonade Refresher - Trenta (887 mL),,260,0.2,0,0,0,95,62,0,56,0.3,,,,,,,
+Refreshers,Mango Strawberry Lemonade Refresher - Tall (354 mL),,130,0.2,0,0,0,25,31,1,28,0.3,,,,,,,
+Refreshers,Mango Strawberry Lemonade Refresher - Grande (473 mL),,170,0.2,0,0,0,40,42,1,39,0.3,,,,,,,
+Refreshers,Mango Strawberry Lemonade Refresher - Venti (709 mL),,250,0.3,0,0,0,60,62,1,58,0.4,,,,,,,
+Refreshers,Mango Strawberry Lemonade Refresher - Trenta (887 mL),,340,0.4,0,0,0,80,85,2,79,1,,,,,,,
+Refreshers,Cool Lime Lemonade Refresher - Tall (354 mL),,100,0.1,0,0,0,20,24,1,22,0.2,,,,,,,
+Refreshers,Cool Lime Lemonade Refresher - Grande (473 mL),,130,0.1,0,0,0,35,32,1,30,0.2,,,,,,,
+Refreshers,Cool Lime Lemonade Refresher - Venti (709 mL),,190,0.1,0,0,0,55,47,1,44,0.3,,,,,,,
+Refreshers,Cool Lime Lemonade Refresher - Trenta (887 mL),,260,0.2,0,0,0,75,64,1,59,0.4,,,,,,,
+Refreshers,Mango Dragonfruit Lemonade Refresher - Tall (354 mL),,110,0.4,0.1,0,0,20,27,0,24,0.4,,,,,,,
+Refreshers,Mango Dragonfruit Lemonade Refresher - Grande (473 mL),,140,0.5,0.1,0,0,35,34,1,31,0.5,,,,,,,
+Refreshers,Mango Dragonfruit Lemonade Refresher - Venti (709 mL),,200,0.5,0.1,0,0,55,50,1,45,1,,,,,,,
+Refreshers,Mango Dragonfruit Lemonade Refresher - Trenta (887 mL),,290,1,0.2,0,0,70,69,1,62,1,,,,,,,
+Refreshers,Cannon Ball Drink - Tall (354 mL),,130,0.5,0.1,0,0,25,30,1,26,1,,,,,,,
+Refreshers,Cannon Ball Drink - Grande (473 mL),,160,0.5,0.1,0,0,40,38,1,34,1,,,,,,,
+Refreshers,Cannon Ball Drink - Venti (709 mL),,220,0.5,0.1,0,0,55,54,1,48,1,,,,,,,
+Refreshers,Cannon Ball Drink - Trenta (887 mL),,320,1,0.2,0,0,75,76,3,67,1,,,,,,,
+Refreshers,Pink Drink - Tall (354 mL),,110,2,2,0,0,60,22,1,19,0.4,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Drink - Grande (473 mL),,140,2.5,2.5,0,0,85,28,1,25,0.4,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Drink - Venti (709 mL),,200,4,3.5,0,0,130,40,1,36,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Drink - Trenta (887 mL),,270,5,5,0,0,170,55,2,49,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Snowy Apple Drink - Tall (354 mL),,90,2,2,0,0,65,17,0,15,0.2,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Snowy Apple Drink - Grande (473 mL),,130,2.5,2.5,0,0,100,26,0,23,0.3,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Snowy Apple Drink - Venti (709 mL),,200,4,3.5,0,0,150,38,0,34,0.4,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Snowy Apple Drink - Trenta (887 mL),,250,5,5,0,0,190,48,0,42,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Mango Dream - Tall (354 mL),,120,2,2,0,0,60,26,1,23,0.4,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Mango Dream - Grande (473 mL),,160,2.5,2.5,0,0,90,35,1,32,0.4,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Mango Dream - Venti (709 mL),,240,4,3.5,0,0,135,51,1,48,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Mango Dream - Trenta (887 mL),,330,5,5,0,0,180,71,2,65,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Lime Coconut Drink - Tall (354 mL),,90,2,2,0,0,60,19,1,17,0.3,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Lime Coconut Drink - Grande (473 mL),,120,2.5,2.5,0,0,85,25,1,23,0.3,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Lime Coconut Drink - Venti (709 mL),,180,4,3.5,0,0,130,36,1,34,0.5,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Lime Coconut Drink - Trenta (887 mL),,240,5,5,0,0,170,50,1,45,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Dragon Drink® - Tall (354 mL),,110,2.5,2,0,0,60,21,0,19,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Dragon Drink® - Grande (473 mL),,140,3,2.5,0,0,85,27,1,24,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Dragon Drink® - Venti (709 mL),,200,4,3.5,0,0,130,39,1,35,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Dragon Drink® - Trenta (887 mL),,270,6,5,0,0,170,54,1,48,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Cannon Ball Drink - Tall (354 mL),,120,2.5,2,0,0,60,25,1,21,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Cannon Ball Drink - Grande (473 mL),,150,3,2.5,0,0,90,31,1,26,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Cannon Ball Drink - Venti (709 mL),,210,4.5,3.5,0,0,130,43,1,37,1,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Pink Cannon Ball Drink - Trenta (887 mL),,310,6,5,0,0,170,62,3,53,2,,,,,,,"Made the default way, with coconut milk."
+Refreshers,Strawberry Açaí Refresher - Tall (354 mL),,70,0.1,0,0,0,25,18,1,16,0.2,,,,,,,
+Refreshers,Strawberry Açaí Refresher - Grande (473 mL),,90,0.1,0,0,0,40,23,1,21,0.2,,,,,,,
+Refreshers,Strawberry Açaí Refresher - Venti (709 mL),,130,0.2,0,0,0,55,33,1,30,0.2,,,,,,,
+Refreshers,Strawberry Açaí Refresher - Trenta (887 mL),,190,0.3,0,0,0,75,46,2,41,0.4,,,,,,,
+Refreshers,Apple Pomegranate Refresher - Tall (354 mL),,60,0,0,0,0,30,14,0,12,0,,,,,,,
+Refreshers,Apple Pomegranate Refresher - Grande (473 mL),,90,0,0,0,0,50,21,0,19,0.1,,,,,,,
+Refreshers,Apple Pomegranate Refresher - Venti (709 mL),,140,0,0,0,0,75,31,0,28,0.1,,,,,,,
+Refreshers,Apple Pomegranate Refresher - Trenta (887 mL),,170,0.1,0,0,0,95,38,0,34,0.1,,,,,,,
+Refreshers,Mango Strawberry Refresher - Tall (354 mL),,90,0.1,0,0,0,25,22,1,20,0.2,,,,,,,
+Refreshers,Mango Strawberry Refresher - Grande (473 mL),,120,0.2,0,0,0,40,31,1,28,0.2,,,,,,,
+Refreshers,Mango Strawberry Refresher - Venti (709 mL),,180,0.2,0,0,0,65,44,1,41,0.2,,,,,,,
+Refreshers,Mango Strawberry Refresher - Trenta (887 mL),,240,0.3,0,0,0,85,61,2,56,0.4,,,,,,,
+Refreshers,Cool Lime Refresher - Tall (354 mL),,60,0,0,0,0,25,15,0,14,0.1,,,,,,,
+Refreshers,Cool Lime Refresher - Grande (473 mL),,80,0,0,0,0,40,20,0,18,0.1,,,,,,,
+Refreshers,Cool Lime Refresher - Venti (709 mL),,120,0,0,0,0,55,29,0,28,0.1,,,,,,,
+Refreshers,Cool Lime Refresher - Trenta (887 mL),,160,0.1,0,0,0,75,40,1,37,0.3,,,,,,,
+Refreshers,Mango Dragonfruit Refresher - Tall (354 mL),,80,0.4,0.1,0,0,20,18,0,16,0.4,,,,,,,
+Refreshers,Mango Dragonfruit Refresher - Grande (473 mL),,90,0.4,0.1,0,0,40,22,0,20,0.4,,,,,,,
+Refreshers,Mango Dragonfruit Refresher - Venti (709 mL),,130,0.5,0.1,0,0,55,32,0,28,0.4,,,,,,,
+Refreshers,Mango Dragonfruit Refresher - Trenta (887 mL),,190,1,0.2,0,0,75,45,1,40,1,,,,,,,
+Coffee Frappuccino®,Caramel Ribbon Crunch Frappuccino® Blended Beverage - Tall (354 mL),,330,15,10,0.5,50,200,45,0,42,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Ribbon Crunch Frappuccino® Blended Beverage - Grande (473 mL),,470,22,14,0.5,65,280,65,0,60,5,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Ribbon Crunch Frappuccino® Blended Beverage - Venti (709 mL),,570,24,15,1,75,380,84,0,78,7,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Peppermint Mocha Frappuccino® Blended Beverage - Tall (354 mL),,300,12,7,0.4,35,170,45,1,43,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Peppermint Mocha Frappuccino® Blended Beverage - Grande (473 mL),,430,16,10,0.5,45,240,67,1,63,5,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Peppermint Mocha Frappuccino® Blended Beverage - Venti (709 mL),,530,18,11,0.5,50,320,85,2,80,7,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Brûlé Frappuccino® Blended Beverage - Tall (354 mL),,270,11,7,0.4,35,190,42,0,38,3,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Brûlé Frappuccino® Blended Beverage - Grande (473 mL),,400,15,9,0.5,45,300,64,0,58,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Brûlé Frappuccino® Blended Beverage - Venti (709 mL),,490,16,10,0.5,50,380,80,0,74,6,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Sugar Cookie Oat Frappuccino® Blended Beverage - Tall (354 mL),,280,11,6,0.3,25,180,43,1,38,2,,,,,,,"Made the default way, with oat beverage."
+Coffee Frappuccino®,Sugar Cookie Oat Frappuccino® Blended Beverage - Grande (473 mL),,400,15,8,0.4,35,260,65,1,58,2,,,,,,,"Made the default way, with oat beverage."
+Coffee Frappuccino®,Sugar Cookie Oat Frappuccino® Blended Beverage - Venti (709 mL),,500,16,8,0.4,35,350,84,1,75,3,,,,,,,"Made the default way, with oat beverage."
+Coffee Frappuccino®,Pumpkin Spice Frappuccino® Blended Beverage - Tall (354 mL),,290,11,7,0.4,35,200,45,0,44,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Pumpkin Spice Frappuccino® Blended Beverage - Grande (473 mL),,420,15,9,0.5,50,280,66,0,65,6,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Pumpkin Spice Frappuccino® Blended Beverage - Venti (709 mL),,510,17,10,0.5,55,370,82,0,80,7,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Frappuccino® Blended Beverage - Tall (354 mL),,260,11,7,0.4,35,160,38,0,37,3,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Frappuccino® Blended Beverage - Grande (473 mL),,380,16,10,0.5,50,230,55,0,54,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Caramel Frappuccino® Blended Beverage - Venti (709 mL),,470,17,11,0.5,55,310,73,0,72,6,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Cookie Crumble Frappuccino® Blended Beverage - Tall (354 mL),,350,17,11,0.5,45,200,45,2,40,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Cookie Crumble Frappuccino® Blended Beverage - Grande (473 mL),,480,24,15,0.5,60,270,62,2,55,6,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Cookie Crumble Frappuccino® Blended Beverage - Venti (709 mL),,590,27,17,0.5,65,360,82,3,75,8,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Frappuccino® Blended Beverage - Tall (354 mL),,250,10,6,0.3,30,160,36,1,35,4,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Frappuccino® Blended Beverage - Grande (473 mL),,370,15,10,0.5,45,220,54,1,51,5,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Mocha Frappuccino® Blended Beverage - Venti (709 mL),,470,17,11,0.5,50,300,71,2,67,7,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Coffee Frappuccino® Blended Beverage - Tall (354 mL),,160,2.5,1.5,0.1,10,160,31,0,31,3,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Coffee Frappuccino® Blended Beverage - Grande (473 mL),,230,3,2,0.1,10,230,46,0,45,3,,,,,,,"Made the default way, with whole milk."
+Coffee Frappuccino®,Coffee Frappuccino® Blended Beverage - Venti (709 mL),,310,5,2.5,0.1,15,300,60,0,59,5,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Vanilla Bean Crème Frappuccino® Blended Beverage - Tall (354 mL),,260,12,7,0.4,35,170,35,0,35,4,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Vanilla Bean Crème Frappuccino® Blended Beverage - Grande (473 mL),,380,16,10,0.5,50,250,53,0,52,5,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Vanilla Bean Crème Frappuccino® Blended Beverage - Venti (709 mL),,470,18,11,0.5,55,330,68,0,68,7,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Sugar Cookie Oat Crème Frappuccino® Blended Beverage - Tall (354 mL),,250,11,6,0.3,25,180,34,1,28,2,,,,,,,"Made the default way, with oat beverage."
+Crème Frappuccino®,Sugar Cookie Oat Crème Frappuccino® Blended Beverage - Grande (473 mL),,360,16,8,0.4,35,270,51,1,43,3,,,,,,,"Made the default way, with oat beverage."
+Crème Frappuccino®,Sugar Cookie Oat Crème Frappuccino® Blended Beverage - Venti (709 mL),,440,18,8,0.4,35,370,67,2,55,4,,,,,,,"Made the default way, with oat beverage."
+Crème Frappuccino®,Pumpkin Spice Crème Frappuccino® Blended Beverage - Tall (354 mL),,250,12,7,0.4,35,190,31,0,31,5,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Pumpkin Spice Crème Frappuccino® Blended Beverage - Grande (473 mL),,360,16,10,0.5,50,270,47,0,47,6,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Pumpkin Spice Crème Frappuccino® Blended Beverage - Venti (709 mL),,450,19,11,0.5,60,370,62,0,61,9,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Lavender Crème Frappuccino® Blended Beverage - Tall (354 mL),,260,12,7,0.4,35,230,35,0,35,4,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Lavender Crème Frappuccino® Blended Beverage - Grande (473 mL),,370,16,10,0.5,50,330,52,0,52,5,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Lavender Crème Frappuccino® Blended Beverage - Venti (709 mL),,460,18,11,0.5,55,440,68,0,67,7,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Strawberry Crème Frappuccino® Blended Beverage - Tall (354 mL),,250,11,7,0.4,35,160,33,0,32,4,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Strawberry Crème Frappuccino® Blended Beverage - Grande (473 mL),,370,16,10,0.5,50,240,51,0,51,5,,,,,,,"Made the default way, with whole milk."
+Crème Frappuccino®,Strawberry Crème Frappuccino® Blended Beverage - Venti (709 mL),,460,17,11,0.5,55,320,66,1,65,7,,,,,,,"Made the default way, with whole milk."
+"Hot Chocolate, Lemonade & More",Hot Chocolate - Kids (236 mL),,190,9,6,0.3,25,65,21,2,18,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Hot Chocolate - Short (236 mL),,190,9,6,0.3,25,65,21,2,18,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Hot Chocolate - Tall (354 mL),,280,12,8,0.4,35,105,32,3,27,10,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Hot Chocolate - Grande (473 mL),,370,16,10,0.5,50,160,43,4,37,14,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Hot Chocolate - Venti (591 mL),,450,18,12,0.5,55,200,54,5,46,17,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate - Kids (236 mL),,230,9,6,0.3,25,65,30,2,27,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate - Short (236 mL),,230,9,6,0.3,25,65,30,2,27,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate - Tall (354 mL),,320,12,7,0.3,30,105,45,3,40,9,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate - Grande (473 mL),,440,16,10,0.5,45,150,62,4,55,13,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint Hot Chocolate - Venti (591 mL),,530,18,12,0.5,55,190,77,5,69,16,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate - Kids (236 mL),,250,10,7,0.3,30,105,33,0,33,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate - Short (236 mL),,250,10,7,0.3,30,105,33,0,33,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate - Tall (354 mL),,360,14,9,0.4,35,160,49,0,49,9,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate - Grande (473 mL),,480,18,12,0.5,50,230,67,0,67,13,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Peppermint White Hot Chocolate - Venti (709 mL),,580,21,14,0.5,55,290,83,0,83,17,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Lemonade - Kids (354 mL),,80,0.1,0,0,0,10,21,0,19,0.2,,,,,,,
+"Hot Chocolate, Lemonade & More",Lemonade - Tall (354 mL),,80,0.1,0,0,0,10,21,0,19,0.2,,,,,,,
+"Hot Chocolate, Lemonade & More",Lemonade - Grande (473 mL),,120,0.1,0,0,0,10,28,0,27,0.2,,,,,,,
+"Hot Chocolate, Lemonade & More",Lemonade - Venti (709 mL),,160,0.2,0,0,0,15,40,0,38,0.3,,,,,,,
+"Hot Chocolate, Lemonade & More",Lemonade - Trenta (887 mL),,200,0.2,0,0,0,20,48,0,45,0.4,,,,,,,
+"Hot Chocolate, Lemonade & More",Cold Milk - Tall (354 mL),,200,8,4,0.2,30,190,19,0,19,13,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Cold Milk - Grande (473 mL),,260,10,5,0.3,40,250,25,0,25,17,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Cold Milk - Venti (709 mL),,370,15,7,0.4,60,350,36,0,36,24,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Steamed Milk - Kids (236 mL),,100,4,2,0.1,15,95,10,0,10,7,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Steamed Milk - Short (236 mL),,100,4,2,0.1,15,95,10,0,10,7,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Steamed Milk - Tall (354 mL),,160,6,3,0.2,25,150,15,0,15,10,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Steamed Milk - Grande (473 mL),,200,8,4,0.2,30,190,19,0,19,13,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Steamed Milk - Venti (591 mL),,260,10,5,0.3,40,240,25,0,25,17,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Vanilla Steamer - Kids (236 mL),,130,4,2,0.1,15,90,19,0,19,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Vanilla Steamer - Short (236 mL),,130,4,2,0.1,15,90,19,0,19,6,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Vanilla Steamer - Tall (354 mL),,200,6,3,0.2,25,135,28,0,28,10,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Vanilla Steamer - Grande (473 mL),,270,7,4,0.2,30,180,37,0,37,12,,,,,,,"Made the default way, with 2% milk."
+"Hot Chocolate, Lemonade & More",Vanilla Steamer - Venti (591 mL),,340,10,5,0.3,40,230,47,0,47,16,,,,,,,"Made the default way, with 2% milk."
+Bottled Beverages,EARTH Water - 500 mL,,0,0,0,0,0,0,0,0,0,0,,,,,,,
+Bottled Beverages,Montellier Sparkling Water (355 mL),,0,0,0,0,0,5,0,0,0,0,,,,,,,
+Bottled Beverages,Montellier® Grapefruit Sparkling Water (355 mL),,0,0,0,0,0,4,0,0,0,0,,,,,,,
+Bottled Beverages,Sapsucker The Lime One Sparkling Water (355 mL),,35,0,0,0,0,0,8,0,7,0,,,,,,,
+Bottled Beverages,Sapsucker The Peach One Sparkling Water (355 mL),,35,0,0,0,0,0,8,0,7,0,,,,,,,
+Bottled Beverages,Milk2Go 1% Chocolate Milk (200 mL),,120,2,1.5,0,10,125,20,0,19,7,,,,,,,
+Bottled Beverages,Milk2Go Chocolate Protein Shake (325 mL),,200,1,0.4,0,15,210,23,1,22,26,,,,,,,
+Bottled Beverages,Milk2Go 2% Partly Skimmed (200 mL),,100,4,2.5,0.1,15,95,10,0,10,7,,,,,,,
+Bottled Beverages,Kiju® Organic Apple Juice (200 mL),,90,0,0,0,0,15,22,0,20,0,,,,,,,
+Bottled Beverages,Well Lemon + Ginger + Honey Elixir (60 mL),,40,0,0,0,0,5,,0,,0.3,,,,,,,"The site gives more sugars (8 g) than carbs (6 g), so both are left out."
+Bottled Beverages,Well Refreshed Cold Pressed Juice (333 mL),,140,0,0,0,0,24,36,0,36,0,,,,,,,
+Bottled Beverages,Well OJ Cold Pressed Juice (333 mL),,150,0.5,0,0,0,0,35,1,28,2,,,,,,,
+Bottled Beverages,Well Greens Cold Pressed Juice (333 mL),,120,0.2,0,0,0,0,27,0,23,2,,,,,,,
+Bottled Beverages,Be Well Cold Pressed Juice (333 mL),,120,0.2,0,0,0,0,27,0,24,1,,,,,,,
+Bottled Beverages,Cove Raspberry Soda (355 mL),,10,0,0,0,0,85,12,0,0,2,,,,,,,
+Bottled Beverages,RISE Kombucha Peach & Mango (414 mL),,50,0,0,0,0,0,14,0,13,0,,,,,,,
+Bottled Beverages,RISE Kombucha Fresh Ginger (414 mL),,50,0,0,0,0,0,14,0,13,0,,,,,,,
+Breakfast,"Egg, Pesto & Mozzarella Sandwich",146,370,16,6,0.2,175,850,36,1,1,21,,,,,,"Barley, Egg, Gluten, Milk, Wheat",
+Breakfast,Three Cheese & Egg Sandwich,108,330,16,6,0.1,150,560,34,1,1,15,,,,,,"Barley, Egg, Gluten, Milk, Wheat",
+Breakfast,"Bacon, Gouda & Egg Sandwich",120,360,18,6,0.1,155,710,35,1,2,18,,,,,,"Barley, Egg, Milk, Wheat",
+Breakfast,"Bacon-Style Turkey, Cheddar & Egg White Sandwich",142,260,9,3.5,0.3,25,600,30,2,2,17,,,,,,"Barley, Egg, Milk, Wheat",
+Breakfast,"Sausage, Cheddar & Egg Sandwich",157,480,29,10,0.2,165,890,34,1,2,18,,,,,,"Barley, Egg, Milk, Wheat",
+Breakfast,"Double-Smoked Bacon, Cheddar & Egg Sandwich",148,500,27,13,,225,960,43,0,8,21,,,,,,"Barley, Egg, Milk, Wheat","The site gives 4 g of trans fat, about ten times the similar sandwiches, so it's left out."
+Breakfast,Everything Croissant & Roasted Ham Sandwich,163,470,22,10,0,225,1090,46,3,8,22,,,,,,"Barley, Egg, Milk, Sesame, Wheat",
+Breakfast,Ham & Swiss Croissant,102,290,15,9,0.5,60,580,27,1,4,13,,,,,,"Barley, Egg, Milk, Wheat",
+Breakfast,Avocado Spread,57,90,8,1,0,0,0,5,4,0,1,,,,,,,
+Breakfast,"Bacon, Sausage & Egg Wrap",214,640,33,13,0.4,340,1090,58,0,2,28,,,,,,"Egg, Gluten, Milk, Soy, Wheat",
+Breakfast,"Spinach, Feta and Cage Free Egg White Wrap",159,290,8,3.5,0.2,20,840,34,1,5,20,,,,,,"Barley, Egg, Milk, Sesame, Soy, Sulphites, Wheat",
+Breakfast,Bacon & Gruyère Egg Bites,130,320,24,13,0.3,280,660,6,1,1,20,,,,,,"Egg, Milk",
+Breakfast,Egg White & Roasted Red Pepper Egg Bites,130,170,8,5,0.2,25,470,11,0,3,12,,,,,,"Egg, Milk",
+Breakfast,"Potato, Cheddar & Chive Bakes",117,210,13,7,0.4,135,410,11,0,2,12,,,,,,"Egg, Milk, Mustard, Sulphites",
+Breakfast,Rolled Steel-Cut Oatmeal,42,160,2.5,0.5,0,0,125,28,4,0,5,,,,,,Oats,
+Bakery,Cheese Danish,80,310,17,10,0.5,50,360,34,1,12,6,,,,,,"Egg, Milk, Wheat",
+Bakery,Butter Croissant,62,260,15,10,1,40,320,27,1,5,5,,,,,,"Egg, Milk, Wheat",
+Bakery,Chocolate Croissant,80,340,20,12,0.5,50,280,38,2,13,5,,,,,,"Egg, Milk, Soy, Wheat",
+Bakery,Mini Pumpkin Pie,71,210,10,5,0.1,20,220,27,1,13,4,,,,,,"Egg, Milk, Wheat",
+Bakery,Mini Apple Crumble Pie,81,290,13,7,0.3,15,210,40,2,17,3,,,,,,"Egg, Milk, Wheat",
+Bakery,Mini Pecan Pie,58,250,15,6,0.1,30,240,25,1,14,3,,,,,,"Egg, Milk, Pecans, Wheat",
+Bakery,Belgian Liège Waffle,55,220,12,7,0,40,190,26,1,12,3,,,,,,"Egg, Milk, Wheat",
+Bakery,8 Maple Mini Pancakes,68,250,13,1,0.1,20,240,30,1,13,3,,,,,,"Egg, Milk, Wheat",
+Bakery,4 Maple Mini Pancakes,34,120,6,0.5,0,10,120,15,0,7,2,,,,,,"Egg, Milk, Wheat",
+Bakery,Iced Lemon Loaf,115,430,20,6,0.3,75,290,58,1,37,6,,,,,,"Egg, Milk, Soy, Wheat",
+Bakery,Gingerbread Loaf,118,400,12,7,0,85,320,70,1,49,5,,,,,,"Barley, Egg, Milk, Mustard, Soy, Wheat",
+Bakery,Cinnamon Coffee Cake,109,460,19,10,0.1,80,330,66,2,42,6,,,,,,"Egg, Milk, Wheat",
+Bakery,Banana Loaf,115,360,17,2.5,0.3,70,320,49,2,28,5,,,,,,"Egg, Soy, Wheat",
+Bakery,Pumpkin Cream Cheese Muffin,113,350,14,4,0.3,55,430,53,1,34,5,,,,,,"Egg, Milk, Soy, Wheat",
+Bakery,Blueberry Muffin with Yogurt & Honey,105,360,16,4,0.3,40,240,49,1,28,5,,,,,,"Egg, Milk, Soy, Wheat",
+Bakery,Mini Dill & Rye Bagels,118,350,13,6,0.4,30,890,44,2,2,10,,,,,,"Barley, Milk, Rye, Sesame, Wheat",
+Bakery,Mini Everything Bagels,114,320,12,7,0.4,35,630,39,1,3,9,,,,,,"Barley, Milk, Sesame, Wheat",
+Treats,Hedgehog Cake Pop,41,160,8,4.5,0,10,105,21,1,15,2,,,,,,"Barley, Egg, Milk, Soy, Wheat",
+Treats,Birthday Cake Pop,38,170,9,5,0,10,110,23,0,18,1,,,,,,"Barley, Egg, Milk, Soy, Wheat",
+Treats,Chocolate Cake Pop,38,160,8,4.5,0.1,15,80,23,1,18,2,,,,,,"Barley, Egg, Milk, Soy, Wheat",
+Treats,Fox Cookie,64,320,18,11,0.4,25,115,36,0,18,3,,,,,,"Egg, Milk, Soy, Wheat",
+Treats,Double Chocolate Brownie,104,480,28,9,0.4,75,220,55,3,37,7,,,,,,"Egg, Milk, Soy, Wheat",
+Treats,Chocolate Chunk Cookie,70,320,16,10,0.3,35,260,42,2,25,4,,,,,,"Egg, Milk, Soy, Wheat",
+Treats,Ginger Molasses Cookie,,350,10,6,0.2,50,250,59,1,35,5,,,,,,"Egg, Milk, Wheat","The site gives 70 g, less than the cookie's fat, carbs and protein, so the weight is left out."
+Treats,Oat Bar,68,310,17,10,0.5,40,190,37,4,10,5,,,,,,"Milk, Oats",
+Lunch,Ham & Swiss on Baguette,176,510,25,10,0.3,80,1230,43,2,1,25,,,,,,"Barley, Gluten, Milk, Mustard, Wheat",
+Lunch,Chicken & Bacon on Brioche,201,620,27,7,0.2,95,1400,65,4,12,28,,,,,,"Barley, Egg, Gluten, Milk, Mustard, Wheat",
+Lunch,Crispy Grilled Cheese on Sourdough,132,450,20,10,0.5,50,950,47,4,1,20,,,,,,"Barley, Milk, Wheat",
+Lunch,Tomato & Mozzarella on Focaccia,153,380,13,5,0.3,25,770,48,3,2,17,,,,,,"Gluten, Milk, Wheat",
+Lunch,"Turkey, Provolone & Pesto on Ciabatta",201,520,18,6,0,70,1200,53,4,3,33,,,,,,"Barley, Gluten, Milk, Wheat",
+Lunch,Spicy Falafel Pocket,94,220,7,1,0,0,430,34,4,4,8,,,,,,"Barley, Gluten, Sesame, Wheat",
+Lunch,Jalapeño Chicken Pocket,84,200,7,4,0.2,30,460,23,1,3,11,,,,,,"Barley, Gluten, Milk, Wheat",
+Lunch,Artisan Charcuterie Snack Box,65,260,16,7,0,40,580,13,0,1,14,,,,,,"Milk, Sulphites, Wheat",
+Snacks,Mid-Day Squares™ Peanut Butta,33,170,13,6,0,0,60,11,4,4,6,,,,,,"Hazelnuts, Peanuts, Treenuts",
+Snacks,Mid-Day Squares™ Cookie Dough,33,170,13,6,0,0,60,11,4,5,6,,,,,,"Cashews, Treenuts",
+Snacks,Khloud™ Sweet & Salty Kettle Corn Protein Popcorn,42,220,13,5,0,0,200,16,2,7,10,,,,,,,
+Snacks,Khloud™ White Cheddar Protein Popcorn,30,160,10,1.5,0,5,160,10,2,2,7,,,,,,,
+Snacks,Perfectly Salted Kettle Potato Chips,57,280,14,1.5,0,0,240,34,2,0,5,,,,,,,
+Snacks,Squirrel™ - Classic Almonds,42,260,23,2,0,0,170,8,5,2,9,,,,,,,
+Snacks,Madeleines,51,220,11,7,0.4,65,125,28,0,17,3,,,,,,,
+Snacks,Squirrel Brand® - Crème Brûlée Almonds®,42,240,16,1,0,0,165,16,3,10,8,,,,,,,
+Snacks,Gluten-Free Marshmallow Dream Bar,,230,5,3.5,0.2,15,220,44,0,24,1,,,,,,Milk,"The site gives 28 g, less than the bar's fat, carbs and protein, so the weight is left out."
+Snacks,Justin’s® Dark Chocolate Peanut Butter Cups,40,210,14,7,0,0,120,21,1,17,4,,,,,,,
+Snacks,Crispy Apple Chips,11,45,0,0,0,0,0,11,1,7,0,,,,,,,
+Snacks,Marble Cheese Stick,21,70,6,4,0.2,15,140,0,0,0,5,,,,,,,

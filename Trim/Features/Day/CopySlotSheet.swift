@@ -1,7 +1,8 @@
 import GRDBQuery
 import SwiftUI
 
-/// Copies every entry and drink of a slot on another day into this slot.
+/// Copies entries and drinks of a slot on another day into this slot: all of
+/// them, unless the user unticks some.
 struct CopySlotSheet: View {
     @Environment(\.appDatabase) private var database
     @Environment(\.dismiss) private var dismiss
@@ -44,10 +45,11 @@ struct CopySlotSheet: View {
         }
     }
 
-    private func copy() {
+    private func copy(_ items: Set<SlotItemID>) {
         do {
             try database.copySlot(
-                from: (LocalDate(containing: sourceDay), sourceSlot), to: (targetDate, targetSlot))
+                from: (LocalDate(containing: sourceDay), sourceSlot), to: (targetDate, targetSlot),
+                only: items)
             dismiss()
         } catch {
             alert = AlertMessage(error: error)
@@ -77,48 +79,63 @@ private struct SourceSlotPicker: View {
     }
 }
 
-/// The source slot's entries and drinks, and the "Copy n items" button.
+/// The source slot's entries and drinks, each with a tick, and the "Copy n
+/// items" button, which copies the ticked ones.
 private struct SlotPreviewSection: View {
     @Query<SlotPreviewRequest> private var preview: SlotPreview
+    /// What the user unticked, on any day or slot shown so far. Another slot
+    /// therefore starts fully ticked, and going back to one keeps its ticks.
+    @State private var unticked: Set<SlotItemID> = []
     let isTarget: Bool
-    let onCopy: () -> Void
+    let onCopy: (Set<SlotItemID>) -> Void
 
-    init(date: LocalDate, slot: Slot, isTarget: Bool, onCopy: @escaping () -> Void) {
+    init(date: LocalDate, slot: Slot, isTarget: Bool, onCopy: @escaping (Set<SlotItemID>) -> Void) {
         self.isTarget = isTarget
         self.onCopy = onCopy
         _preview = Query(constant: SlotPreviewRequest(date: date, slot: slot))
     }
 
     var body: some View {
+        let all = preview.itemIDs
+        let ticked = preview.excluding(unticked)
+        let tickedIDs = ticked.itemIDs
+
         Section {
-            if itemCount == 0 {
+            if all.isEmpty {
                 Text("Nothing logged").foregroundStyle(.secondary)
             }
             ForEach(preview.entries) { entry in
-                HStack {
-                    Text(entry.name)
-                    Spacer()
-                    Text(Format.kcal(entry.totals.kcal)).monospacedDigit()
-                }
+                row(entry.slotItemID, title: entry.name, kcal: entry.totals.kcal)
             }
             ForEach(preview.drinks) { drink in
-                HStack {
-                    Text(drink.title)
-                    Spacer()
-                    Text(Format.kcal(drink.kcal)).monospacedDigit()
-                }
+                row(drink.slotItemID, title: drink.title, kcal: drink.kcal)
             }
         } header: {
-            Text("Preview")
+            HStack {
+                Text("Preview")
+                Spacer()
+                if all.count > 1 {
+                    Group {
+                        if tickedIDs == all {
+                            Button("Deselect all") { unticked.formUnion(all) }
+                        } else {
+                            Button("Select all") { unticked.subtract(all) }
+                        }
+                    }
+                    .buttonStyle(.borderless)
+                    // iOS 17 and 18 capitalize a header; only its title should be.
+                    .textCase(nil)
+                }
+            }
         } footer: {
-            if itemCount > 0 {
-                Text("\(Format.kcal(preview.totalKcal)) kcal in total")
+            if !all.isEmpty {
+                Text("\(Format.kcal(ticked.totalKcal)) kcal selected")
             }
         }
 
         Section {
-            Button(copyTitle, action: onCopy)
-                .disabled(itemCount == 0 || isTarget)
+            Button(tickedIDs.count == 1 ? "Copy 1 item" : "Copy \(tickedIDs.count) items") { onCopy(tickedIDs) }
+                .disabled(tickedIDs.isEmpty || isTarget)
         } footer: {
             if isTarget {
                 Text("Choose a different day or meal to copy from.")
@@ -126,12 +143,22 @@ private struct SlotPreviewSection: View {
         }
     }
 
-    /// Entries and drinks: what Copy copies.
-    private var itemCount: Int {
-        preview.entries.count + preview.drinks.count
-    }
-
-    private var copyTitle: String {
-        itemCount == 1 ? "Copy 1 item" : "Copy \(itemCount) items"
+    private func row(_ id: SlotItemID, title: String, kcal: Double) -> some View {
+        let isTicked = !unticked.contains(id)
+        return Button {
+            unticked.formSymmetricDifference([id])
+        } label: {
+            HStack {
+                Image(systemName: isTicked ? "checkmark.circle.fill" : "circle")
+                    .foregroundStyle(isTicked ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
+                    .accessibilityHidden(true)
+                Text(title)
+                Spacer()
+                Text(Format.kcal(kcal)).monospacedDigit()
+            }
+            .contentShape(Rectangle())
+        }
+        .foregroundStyle(.primary)
+        .accessibilityAddTraits(isTicked ? .isSelected : [])
     }
 }

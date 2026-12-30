@@ -352,6 +352,48 @@ final class AppDatabaseTests: XCTestCase {
         XCTAssertEqual(copied.map(\.kcal), [cooler.kcal])
     }
 
+    func testCopySlotCopiesOnlyTheChosenItems() throws {
+        let first = try db.quickAdd(kcal: 80, date: day, slot: .dinner)
+        try db.quickAdd(kcal: 90, date: day, slot: .dinner)
+        let third = try db.quickAdd(kcal: 100, date: day, slot: .dinner)
+        let elsewhere = try db.quickAdd(kcal: 500, date: day, slot: .lunch)
+        let beer = try db.addDrink(
+            date: day, type: .beer, subtype: "regular", abv: 5, volume: 341, count: 1, slot: .dinner)
+        try db.addDrink(date: day, type: .wine, subtype: "red", abv: 12, volume: 142, count: 1, slot: .dinner)
+        // The first entry and the beer have the same id, in separate tables.
+        XCTAssertEqual(first.id, beer.id)
+
+        func copied(_ items: Set<SlotItemID>, to date: LocalDate) throws -> (count: Int, kcal: [Double], drinks: [String]) {
+            let count = try db.copySlot(from: (day, .dinner), to: (date, .dinner), only: items)
+            return try db.reader.read { db in
+                let onDate = Column("date") == date
+                return (
+                    count,
+                    try LogEntry.filter(onDate).order(Column("created_at"), Column("id")).fetchAll(db).map(\.kcal),
+                    try DrinkEntry.filter(onDate).order(Column("created_at"), Column("id")).fetchAll(db).map(\.subtype))
+            }
+        }
+
+        let entries = try copied([.entry(third.id!), .entry(first.id!)], to: day.adding(days: 1))
+        XCTAssertEqual(entries.count, 2)
+        XCTAssertEqual(entries.kcal, [80, 100], "In the source order")
+        XCTAssertEqual(entries.drinks, [], "Not the beer, which has the first entry's id")
+
+        let drink = try copied([.drink(beer.id!)], to: day.adding(days: 2))
+        XCTAssertEqual(drink.count, 1)
+        XCTAssertEqual(drink.kcal, [])
+        XCTAssertEqual(drink.drinks, ["regular"])
+
+        let outside = try copied([.entry(elsewhere.id!)], to: day.adding(days: 3))
+        XCTAssertEqual(outside.count, 0, "Not in the source slot")
+        XCTAssertEqual(outside.kcal, [])
+
+        let none = try copied([], to: day.adding(days: 4))
+        XCTAssertEqual(none.count, 0)
+        XCTAssertEqual(none.kcal, [])
+        XCTAssertEqual(none.drinks, [])
+    }
+
     func testCopySlotOntoItselfThrows() {
         XCTAssertThrowsError(try db.copySlot(from: (day, .lunch), to: (day, .lunch))) {
             XCTAssertEqual($0 as? AppDatabaseError, .sameSlot)

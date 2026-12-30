@@ -127,6 +127,10 @@ private struct DayContent: View {
     @State private var mealName = ""
     /// Shown after "Save as meal" skipped some entries.
     @State private var skippedNotice: String?
+    /// The slot whose everyday foods are about to be replaced; non-nil asks.
+    @State private var replacingEveryday: Slot?
+    /// Shown after "Save as everyday meal".
+    @State private var everydayNotice: String?
 
     let date: LocalDate
 
@@ -185,6 +189,7 @@ private struct DayContent: View {
                         mealName = mealSlot.name
                         savingSlot = slot
                     },
+                    onSaveAsEveryday: mealSlot.hidden ? nil : { askToSaveAsEveryday(slot) },
                     onEditDrink: { sheet = .drink($0, slot: nil) },
                     onDeleteDrink: { drink in perform { try database.deleteDrink(id: drink.id!) } },
                     onAddDrink: day.settings.alcoholEnabled && !mealSlot.hidden
@@ -245,15 +250,54 @@ private struct DayContent: View {
         } message: {
             Text(skippedNotice ?? "")
         }
+        .alert(
+            "Replace \(replacingEveryday.map(day.slots.name(of:)) ?? "")'s everyday foods?",
+            isPresented: Binding(get: { replacingEveryday != nil }, set: { if !$0 { replacingEveryday = nil } }),
+            presenting: replacingEveryday
+        ) { slot in
+            Button("Cancel", role: .cancel) {}
+            Button("Replace") { saveAsEveryday(slot) }
+        } message: { _ in
+            Text("The foods here take the place of the ones added every day now. Days already logged don't change.")
+        }
+        .alert(
+            "Everyday meal saved",
+            isPresented: Binding(get: { everydayNotice != nil }, set: { if !$0 { everydayNotice = nil } })
+        ) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(everydayNotice ?? "")
+        }
+    }
+
+    /// Asks first when the slot already has everyday foods.
+    private func askToSaveAsEveryday(_ slot: Slot) {
+        perform {
+            if try database.hasEverydayMeal(slot: slot) {
+                replacingEveryday = slot
+            } else {
+                saveAsEveryday(slot)
+            }
+        }
+    }
+
+    private func saveAsEveryday(_ slot: Slot) {
+        perform {
+            let skipped = try database.saveSlotAsEveryday(date: date, slot: slot, today: appState.today)
+            let saved = "Added to \(day.slots.name(of: slot)) every day from tomorrow. Change it in Settings → Everyday meals."
+            everydayNotice = skipped > 0 ? "\(saved)\n\n\(Self.skippedText(skipped))" : saved
+        }
+    }
+
+    private static func skippedText(_ count: Int) -> String {
+        "\(count == 1 ? "1 item" : "\(count) items") skipped (quick adds, drinks, deleted foods, recipes with no ingredients, or amounts the food no longer has)."
     }
 
     private func saveAsMeal(_ slot: Slot) {
         perform {
             let skipped = try database.saveSlotAsMeal(name: mealName, date: date, slot: slot).skipped
             if skipped > 0 {
-                skippedNotice = skipped == 1
-                    ? "1 item skipped (quick adds, drinks, deleted foods, recipes with no ingredients, or amounts the food no longer has)."
-                    : "\(skipped) items skipped (quick adds, drinks, deleted foods, recipes with no ingredients, or amounts the food no longer has)."
+                skippedNotice = Self.skippedText(skipped)
             }
         }
     }
